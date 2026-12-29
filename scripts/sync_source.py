@@ -75,7 +75,7 @@ def _plus_six_months(iso: str | None) -> str | None:
 
 # 站长指定排序：rancho、EdNovas云、白月光、Bitz Net 居中（网际快车、猫猫云已剔除）；
 # 未列出的新站排在最后（保持数据源顺序）。
-SITE_ORDER = ['glados', 'tag', 'oix', 'cmy', 'jms', 'miao', 'ba', 'rancho', 'edn', 'byg', 'bitz', 'cl', 'easy', 'godetia', 'wgc', 'cherry', 'ftq', 'mesl', 'mie', 'kjx']
+SITE_ORDER = ['glados', 'tag', 'oix', 'cmy', 'jms', 'miao', 'ba', 'rancho', 'mesl', 'edn', 'byg', 'bitz', 'cl', 'easy', 'godetia', 'wgc', 'cherry', 'ftq', 'mie', 'kjx']
 
 
 def build(source: dict, details: dict, today: date) -> tuple[dict, list[dict]]:
