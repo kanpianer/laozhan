@@ -73,6 +73,11 @@ def _plus_six_months(iso: str | None) -> str | None:
     return date(year, month, day).isoformat()
 
 
+# 站长指定排序：rancho、EdNovas云、网际快车、白月光、Bitz Net 依次居中；
+# 未列出的新站排在最后（保持数据源顺序）。
+SITE_ORDER = ['glados', 'tag', 'oix', 'cmy', 'jms', 'miao', 'ba', 'rancho', 'edn', 'wjkc', 'byg', 'bitz', 'cl', 'easy', 'godetia', 'wgc', 'cherry', 'ftq', 'mmy', 'kjx']
+
+
 def build(source: dict, details: dict, today: date) -> tuple[dict, list[dict]]:
     sites, pending = [], []
     for slug, entry in source.items():
@@ -112,7 +117,8 @@ def build(source: dict, details: dict, today: date) -> tuple[dict, list[dict]]:
                     "recheckAt": detail.get("recheckAt") or _plus_six_months(detail.get("verifiedAt")),
                 }
             )
-    sites.sort(key=lambda s: (s["foundedYear"] or 9999, s["name"]))
+    rank = {slug: i for i, slug in enumerate(SITE_ORDER)}
+    sites.sort(key=lambda s: (rank.get(s["slug"], len(rank)), s["foundedYear"] or 9999, s["name"]))
     return {"updatedAt": today.isoformat(), "sites": sites}, pending
 
 
