@@ -142,12 +142,15 @@ h2{font-size:24px;margin:0 0 6px}
 .plan .p-traffic{margin-top:6px;color:var(--muted);font-size:15px}
 .plan .p-pergb{margin-top:2px;color:var(--muted);font-size:13.5px;font-variant-numeric:tabular-nums}
 .plan .p-original{color:var(--muted);font-size:13px}
-.cycle-switch{display:inline-flex;gap:2px;margin-top:14px;padding:3px;border-radius:999px;background:var(--surface2)}
+.cycle-switch{position:relative;display:inline-flex;gap:2px;margin-top:14px;padding:3px;border-radius:999px;background:var(--surface2)}
+.cycle-switch::before{content:"";position:absolute;top:3px;bottom:3px;left:0;width:var(--thumb-w,0px);
+  border-radius:999px;background:var(--ink);transform:translateX(var(--thumb-x,3px));
+  transition:transform .32s cubic-bezier(.22,.61,.36,1),width .32s cubic-bezier(.22,.61,.36,1)}
 .cycle-switch button{
-  border:0;background:transparent;color:var(--muted);padding:5px 13px;border-radius:999px;
-  font:inherit;font-size:13.5px;font-weight:650;cursor:pointer;
+  position:relative;z-index:1;border:0;background:transparent;color:var(--muted);padding:5px 13px;border-radius:999px;
+  font:inherit;font-size:13.5px;font-weight:650;cursor:pointer;transition:color .25s ease;
 }
-.cycle-switch button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.cycle-switch button[aria-pressed="true"]{color:var(--bg)}
 .plan .p-details{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:16px;cursor:auto}
 .plan.expanded .p-details{display:block}
 .plan .p-details ul{margin:0;padding-left:1.25em}
@@ -490,8 +493,15 @@ function paintCycle(card, plan, index) {
     (cycle.currency && cycle.currency !== "CNY" ? ` <span class="p-original">${esc(cycle.currency)} ${esc(cycle.price)}</span>` : "");
   card.querySelector(".p-traffic").textContent = trafficText(cycle);
   card.querySelector(".p-pergb").textContent = pg === null ? "" : `约 ¥${pg.toFixed(2)} / GB`;
-  card.querySelectorAll("[data-cycle]").forEach((b) =>
-    b.setAttribute("aria-pressed", String(Number(b.dataset.cycle) === index)));
+  const switcher = card.querySelector(".cycle-switch");
+  card.querySelectorAll("[data-cycle]").forEach((b) => {
+    const on = Number(b.dataset.cycle) === index;
+    b.setAttribute("aria-pressed", String(on));
+    if (on && switcher) {
+      switcher.style.setProperty("--thumb-x", b.offsetLeft + "px");
+      switcher.style.setProperty("--thumb-w", b.offsetWidth + "px");
+    }
+  });
 }
 
 function renderDetail() {
