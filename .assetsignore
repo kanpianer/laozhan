@@ -1,0 +1,13 @@
+.git
+.github
+scripts
+tests
+data
+README.md
+LICENSE
+pyproject.toml
+.pre-commit-config.yaml
+.editorconfig
+.gitignore
+wrangler.jsonc
+.assetsignore

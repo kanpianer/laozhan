@@ -69,9 +69,11 @@ html[data-theme]:not([data-theme="default"]){
   --green:var(--t-green);--green-soft:color-mix(in srgb,var(--t-green) 18%,var(--t-bg));
   --amber:var(--t-amber);--amber-soft:color-mix(in srgb,var(--t-amber) 20%,var(--t-bg));
   --accent:color-mix(in srgb,var(--t-green) 55%,var(--t-ink));--accent-ink:var(--t-bg);
-  --glass-bg:color-mix(in srgb,var(--surface) 55%,transparent);
-  --glass-border:color-mix(in srgb,var(--t-ink) 14%,transparent);
-  --glass-hover:color-mix(in srgb,var(--surface) 75%,transparent);
+  --glass-bg:color-mix(in srgb,var(--surface) 72%,transparent);
+  --glass-border:color-mix(in srgb,var(--t-ink) 16%,transparent);
+  --glass-highlight:inset 0 1px 0 color-mix(in srgb,#ffffff 65%,transparent),inset 0 -1px 0 color-mix(in srgb,var(--t-ink) 5%,transparent);
+  --glass-shadow:0 8px 32px -12px color-mix(in srgb,var(--t-ink) 30%,transparent),0 2px 8px color-mix(in srgb,var(--t-ink) 8%,transparent);
+  --glass-hover:var(--surface2);
   --to-top-face:var(--surface);--to-top-face-hover:var(--surface2);
 }
 html[data-theme="mono"]{--accent:var(--t-amber);--accent-ink:var(--t-ink)}
@@ -189,6 +191,7 @@ html[data-theme]:not([data-theme="default"]) .to-top{--progress-color:var(--t-in
 }
 .to-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
 .to-top:active{transform:scale(.96)}
+@media (hover:hover){.to-top:hover{--to-top-face:var(--to-top-face-hover)}}
 @supports (background-clip:border-area){
   .to-top{--to-top-face:var(--glass-bg);background-clip:padding-box,border-area}
   @media (hover:hover){.to-top:hover{--to-top-face:var(--glass-hover)}}
@@ -331,7 +334,7 @@ html[data-theme]:not([data-theme="default"]) .to-top{--progress-color:var(--t-in
     </button>
   </div>
   <button type="button" class="theme-btn" id="themeBtn" aria-label="切换主题" aria-expanded="false" aria-haspopup="true">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" stroke="none"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="8.2" cy="9.5" r="1.15" fill="currentColor" stroke="none"/><circle cx="12.4" cy="7.6" r="1.15" fill="currentColor" stroke="none"/><circle cx="16" cy="10.2" r="1.15" fill="currentColor" stroke="none"/><path d="M12 21c-1.4 0-2-1-2-2.1 0-1.3 1-1.9 2.3-1.9H15a6 6 0 0 0 6-6"/></svg>
   </button>
 </div>
 
