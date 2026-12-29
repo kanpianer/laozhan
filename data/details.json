@@ -564,10 +564,10 @@
       }
     ],
     "announcement": {
-      "title": "默认订阅改为只含 VLESS 节点",
-      "date": "2026-09-13",
-      "summary": "国内部分地区 SS 协议连接受阻，默认订阅改为只含 VLESS 节点，SS 保留约一个月后下线；旧客户端需升级，或先在官网「订阅管理」临时切回 SS。此前 9 月 4–8 日更换入口故障，全员补 5 天。",
-      "url": "https://jichangtuijian1.com/iplc/bygcloud"
+      "title": "白月光流量加油包上线了",
+      "date": "2026-12-02",
+      "summary": "流量加油包上线：流量不够时可购买加油包增加本期总流量，不改变套餐基础额度与到期日；未用完的加油流量在下次定时重置或重置包生效时清零。档位 12GB·¥5、25GB·¥10、52GB·¥20、135GB·¥50、280GB·¥100，在首页概览或订阅管理购买，限未到期且到期前仍有定时重置的套餐。（官网后台公告，2026-12-29 核实）",
+      "url": "https://www.bygcloud.com/"
     },
     "contacts": {
       "telegramChannel": "https://t.me/bygpd",
@@ -4157,10 +4157,10 @@
       }
     ],
     "announcement": {
-      "title": "oixFlow重新提交App Store审核（公告标题未核实到原文）",
-      "date": "2026-11-26",
-      "summary": "新oixFlow已重新提交、等待Apple审核，此前因审核指南4.3多次被拒；另有公告称Apple开发者账号异常后客户端暂从App Store下架。公告原文在登录后用户中心，本次未登录，仅据第三方2026-12-10转述。",
-      "url": "https://airportvpn.top/posts/dlercloud-review/"
+      "title": "oixClash 现已支持 OpenWrt",
+      "date": "2026-12-13",
+      "summary": "官方 Telegram 新闻频道公告（官网无公开公告页）：oixClash 现已正式支持 OpenWrt 路由器平台，可在兼容的 OpenWrt 设备上直接部署使用 oixCloud，下载与安装见官网客户端页 https://oixcloud.com/client#router 。",
+      "url": "https://t.me/oixcloud_news/11"
     },
     "contacts": {
       "telegramChannel": "https://t.me/oixcloud_news",
@@ -6630,10 +6630,10 @@
       }
     ],
     "announcement": {
-      "title": "官网一键客户端上线",
-      "date": "2026-12",
-      "summary": "官方频道公告（第三方镜像显示约21天前，2026-12-29核实）：基于Bettbox魔改的一键客户端上线，支持Windows/macOS/Android/Linux，登录账号自动同步节点与规则，免手动复制订阅/加白名单；同期订阅规则编排功能上线。确切日期公开镜像未显示，故只记到月。",
-      "url": "https://www.tigerfind.app/c/enet_public"
+      "title": "🎄 圣诞遇元旦，双旦特惠来啦～感谢大家一年来的陪伴与支持！",
+      "date": "2026-12-23",
+      "summary": "圣诞与元旦双旦特惠：全场套餐 8 折，优惠码 enet2027；另赠时长，买 1 年送 1 个月、2 年送一季、3 年送半年，活动至 2027-01-05 23:59。新购与续费均可，赠送时长付款后自动到账，不可与其他优惠叠加。（官网后台公告，2026-12-29 核实）",
+      "url": "https://www.omqpguha.com/#/dashboard"
     },
     "contacts": {
       "telegramChannel": "https://t.me/enet_public",
@@ -7468,7 +7468,12 @@
         "deviceLimit": "8 台设备"
       }
     ],
-    "announcement": null,
+    "announcement": {
+      "title": "重要通知",
+      "date": null,
+      "summary": "官网后台弹窗通知（未显示日期，2026-12-29 核实）：新用户先购买任意套餐，账号自动激活后即可导入节点；老用户续费到「套餐中心」选套餐付款。通知称 kjx.club 为唯一官网，并附官方 Telegram 频道链接。后台未找到带日期的公告列表。",
+      "url": "https://kjx.club/user"
+    },
     "contacts": {
       "telegramChannel": null,
       "telegramGroup": null,
