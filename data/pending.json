@@ -6,9 +6,9 @@
     "foundedDate": null,
     "predecessor": null,
     "entitySince": null,
-    "reason": "运营4年以上未证实：可查最早记录为2024年后频道，半年后再核实。",
+    "reason": "运营4年以上未证实：可查最早记录为2024年后频道。",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": null
   },
   {
     "slug": "cloudie",
@@ -17,9 +17,9 @@
     "foundedDate": null,
     "predecessor": null,
     "entitySince": null,
-    "reason": "运营4年以上未证实：无可靠开业证据，半年后再核实。",
+    "reason": "运营4年以上未证实：无可靠开业证据。",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": null
   },
   {
     "slug": "cxy",
@@ -28,9 +28,9 @@
     "foundedDate": null,
     "predecessor": null,
     "entitySince": null,
-    "reason": "2026年6月开业，未满4年，半年后再核实。",
+    "reason": "2026年6月开业，未满4年。",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2031-01-01"
   },
   {
     "slug": "cyy",
@@ -39,9 +39,9 @@
     "foundedDate": null,
     "predecessor": null,
     "entitySince": null,
-    "reason": "2023年12月开业，至2026-12约3年，未满4年，半年后再核实。",
+    "reason": "2023年12月开业，至2026-12约3年，未满4年。",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2028-01-01"
   },
   {
     "slug": "duck",
@@ -50,9 +50,9 @@
     "foundedDate": null,
     "predecessor": null,
     "entitySince": null,
-    "reason": "2023年前后开业，未满4年（且年份说法不一），半年后再核实。",
+    "reason": "2023年前后开业，未满4年（且年份说法不一）。",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2028-01-01"
   },
   {
     "slug": "eix",
@@ -63,7 +63,7 @@
     "entitySince": null,
     "reason": "2025 年 4 月开业，未满 4 年",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2030-01-01"
   },
   {
     "slug": "equal",
@@ -74,7 +74,7 @@
     "entitySince": null,
     "reason": "未满 4 年：可核实的服务公开痕迹始于 2025 年（equaldcdn.com 2025-05-12 注册）；第三方所称 2023 年新加坡主体未独立核实，不",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2030-01-01"
   },
   {
     "slug": "hp",
@@ -85,7 +85,7 @@
     "entitySince": null,
     "reason": "运营 4 年以上未证实：官方未公开开业年份，可核实的最早售卖痕迹为 2025 年（shop 子域 2025 年 3 月首见、2025 年起论坛用户使用记录）；运",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": null
   },
   {
     "slug": "jlxy",
@@ -96,7 +96,7 @@
     "entitySince": null,
     "reason": "未满 4 年：2023 年 6 月前后开业，至 2026-12-29 约三年半。官网域名多次更换，官方建议收藏跳转页 ok.riolu.work（riolu.w",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2028-01-01"
   },
   {
     "slug": "lc",
@@ -107,7 +107,7 @@
     "entitySince": null,
     "reason": "运营 4 年以上未证实（可验证下限 2024 年）",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2029-01-01"
   },
   {
     "slug": "lt",
@@ -118,7 +118,7 @@
     "entitySince": null,
     "reason": "未证实运营超过 4 年：未检索到 2022 年或更早的开业证据、公告或可信评测；现用域名 ltyun.xyz 为 2026 年 1 月新注册，另有 ltyun.",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": null
   },
   {
     "slug": "mmy",
@@ -127,9 +127,9 @@
     "foundedDate": "2022-11-07",
     "predecessor": null,
     "entitySince": null,
-    "reason": "运营时长核查：2022-11-07 后频道沉默101天删帖，连续运营可证未满4年，站长决定剔除，半年后再核实",
+    "reason": "运营时长核查：2022-11-07 后频道沉默101天删帖，连续运营可证未满4年，站长决定剔除。",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2027-02-07"
   },
   {
     "slug": "niva",
@@ -140,7 +140,7 @@
     "entitySince": null,
     "reason": "2026 年 4 月开业，未满 4 年",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2030-04-21"
   },
   {
     "slug": "ofo",
@@ -151,7 +151,7 @@
     "entitySince": null,
     "reason": "2025 年开业，未满 4 年",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2030-01-01"
   },
   {
     "slug": "ql",
@@ -162,7 +162,7 @@
     "entitySince": null,
     "reason": "未满4年/运营4年以上未证实：官网未公开开业年份；最早可验证痕迹为 2026-08-02 的 vpn.qianlink.link 历史解析记录，其后 2026-",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2031-01-01"
   },
   {
     "slug": "qyt",
@@ -173,7 +173,7 @@
     "entitySince": null,
     "reason": "运营 4 年以上未证实（官方未公开开业年份）",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": null
   },
   {
     "slug": "resip",
@@ -184,7 +184,7 @@
     "entitySince": null,
     "reason": "未满 4 年：域名 2026-03-09 才注册，未查到更早运营或前身实体的可信证据，故不收录套餐/公告/联系方式。官网现售 Pro/Max/Ultra 三档 ",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2031-01-01"
   },
   {
     "slug": "sntp",
@@ -195,7 +195,7 @@
     "entitySince": null,
     "reason": "可靠记录 2023 年 7 月开业，未满 4 年",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2028-01-01"
   },
   {
     "slug": "ssid",
@@ -206,7 +206,7 @@
     "entitySince": null,
     "reason": "2024 年开业，未满 4 年",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2029-01-01"
   },
   {
     "slug": "ssone",
@@ -217,7 +217,7 @@
     "entitySince": null,
     "reason": "运营 4 年以上未证实：官方未公开开业年份，域名 ssone.io 2023-12-13 注册（约 3 年）；一家 SEO 评测站称 2021 年成立，但无佐证",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": null
   },
   {
     "slug": "wjkc",
@@ -226,9 +226,9 @@
     "foundedDate": null,
     "predecessor": null,
     "entitySince": null,
-    "reason": "运营时长核查：2021成立说法无同期信源，可定年痕迹集中2024-12起约2年，站长决定剔除，半年后再核实",
+    "reason": "运营时长核查：2021成立说法无同期信源，可定年痕迹集中2024-12起约2年，站长决定剔除。",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2028-12-01"
   },
   {
     "slug": "xlw",
@@ -239,7 +239,7 @@
     "entitySince": null,
     "reason": "未达4年/未证实：多数记录为2024年开始运营（另有2025年说法），仅一家编辑口径记2022年且自承与gate-rank的2024-12-19冲突、证据等级低",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2029-01-01"
   },
   {
     "slug": "yf",
@@ -250,7 +250,7 @@
     "entitySince": null,
     "reason": "2026 年成立，截至 2026-12-29 运营不足 1 年，未满 4 年，不符合老站收录标准，故 packages 留空、announcement/cont",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2031-01-01"
   },
   {
     "slug": "yz",
@@ -261,6 +261,6 @@
     "entitySince": null,
     "reason": "未满 4 年/无法证实满 4 年，不符合老站收录标准，故 packages 留空、announcement/contacts 未收录。最佳口径为服务商自述 20",
     "checkedAt": "2026-12-29",
-    "recheckAt": "2027-06-29"
+    "recheckAt": "2029-01-01"
   }
 ]

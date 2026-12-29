@@ -4,7 +4,7 @@
 Source of truth for the site list: links-map.json in kanpianer/jk.bxkp.org,
 entries with category in ("noble", "airport"), excluding anchor entries.
 Curated details (founding year, packages, announcement, contacts) live in
-data/details.json and are maintained by the weekly AI verification.
+data/details.json and are maintained by the periodic AI verification.
 Only sites whose >4-year operation is verified are published; the rest are
 listed in data/pending.json so nothing unverified reaches the page.
 """
@@ -58,19 +58,29 @@ def is_verified(detail: dict, today: date) -> bool:
     return isinstance(founded, int) and today.year - founded > MIN_YEARS
 
 
-def _plus_six_months(iso: str | None) -> str | None:
-    if not iso:
-        return None
-    try:
-        d = date.fromisoformat(iso)
-    except ValueError:
-        return None
-    month = d.month + 6
-    year = d.year + (month - 1) // 12
-    month = (month - 1) % 12 + 1
-    day = min(d.day, [31, 29 if year % 4 == 0 and (year % 100 or year % 400 == 0) else 28,
-                      31, 30, 31, 30, 31, 31, 30, 31, 30, 31][month - 1])
-    return date(year, month, day).isoformat()
+def recheck_at(detail: dict) -> str | None:
+    """下次复核日期：该机场运营满 4 年之日（站长 2026-12-29 规则，取代半年复核）。
+    已核实的运营时间信息记在 details 的 foundedDate/foundedYear/verifiedAt；
+    foundedDate 精确到日 -> 满 4 年次日；只有年份 -> foundedYear+5 年 1 月 1 日
+    （与发布规则 today.year-foundedYear>4 对齐）；创立时间未知 -> None，
+    等有新证据时再核实。details 显式 recheckAt 优先。"""
+    if detail.get("recheckAt"):
+        return detail["recheckAt"]
+    founded_date = detail.get("foundedDate")
+    if founded_date:
+        try:
+            d = date.fromisoformat(founded_date)
+        except ValueError:
+            return None
+        try:
+            return date(d.year + MIN_YEARS, d.month, d.day).fromordinal(
+                date(d.year + MIN_YEARS, d.month, d.day).toordinal() + 1).isoformat()
+        except ValueError:  # 2 月 29 日创立
+            return date(d.year + MIN_YEARS, 3, 1).isoformat()
+    founded = detail.get("foundedYear")
+    if isinstance(founded, int):
+        return date(founded + MIN_YEARS + 1, 1, 1).isoformat()
+    return None
 
 
 # 站长指定排序：Miaona、rancho、魔戒、狗狗加速、MESL、EdNovas云、白月光、Bitz Net、薯条、CitrusLab、FTQ 居中；
@@ -113,9 +123,9 @@ def build(source: dict, details: dict, today: date) -> tuple[dict, list[dict]]:
             "predecessor": detail.get("predecessor"),
             "entitySince": detail.get("entitySince"),
                     "reason": detail.get("pendingReason", "运营年限未核实到 4 年以上"),
-                    # 半年内检测过且未满 4 年的，半年后再核实。
+                    # 上次核实的运营时间信息保留；满 4 年后再复核。
                     "checkedAt": detail.get("verifiedAt"),
-                    "recheckAt": detail.get("recheckAt") or _plus_six_months(detail.get("verifiedAt")),
+                    "recheckAt": recheck_at(detail),
                 }
             )
     # 站长手工收录、不在数据源名单里的机场（details 中 manual=true）。
@@ -150,7 +160,7 @@ def build(source: dict, details: dict, today: date) -> tuple[dict, list[dict]]:
                     "entitySince": detail.get("entitySince"),
                     "reason": detail.get("pendingReason", "运营年限未核实到 4 年以上"),
                     "checkedAt": detail.get("verifiedAt"),
-                    "recheckAt": detail.get("recheckAt") or _plus_six_months(detail.get("verifiedAt")),
+                    "recheckAt": recheck_at(detail),
                 }
             )
     rank = {slug: i for i, slug in enumerate(SITE_ORDER)}

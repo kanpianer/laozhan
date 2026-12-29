@@ -39,14 +39,14 @@
 ## 收录规则
 
 - 名单来源：[kanpianer/jk.bxkp.org](https://github.com/kanpianer/jk.bxkp.org) 的 `links-map.json`（`noble` 老站 + `airport` 机场分类），及站长手工收录（论坛多信源核实）。
-- 仅收录经多信源核实运营超过 4 年的机场；未达标的在 `data/pending.json`，半年后复核。
+- 仅收录经多信源核实运营超过 4 年的机场；未达标的在 `data/pending.json`，保留上次核实的运营时间信息，到该机场运营满 4 年之日（`recheckAt`）再复核。
 - 改名/换手按新主体计年限（oixCloud 为站长例外，标注前身 DlerCloud）。
 - 访问与购买链接走 `https://jiakuan.link/<slug>`；套餐价统一人民币，外币按央行中间价折算并标注。
 
 ## 自动化
 
-- GitHub Action 每 4 天同步名单（`.github/workflows/sync-source.yml`）。
-- AI 每周核实套餐、公告、联系方式与运营年限，更新后自动推送。
+- GitHub Action 每周拉取 jk 名单同步（`.github/workflows/sync-source.yml`），无新添加/变化则忽略。
+- AI 每 4 周核实套餐信息、每 2 天核实最新公告（以公告时间为标记，相同时间不更新），更新后自动推送。
 
 ## 开发
 

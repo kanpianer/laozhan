@@ -1,11 +1,11 @@
 name: Sync 老站 source data
 
-# 每 4 天从 kanpianer/jk.bxkp.org 的 links-map.json 同步「老站」(noble) 分类。
-# GitHub cron 的 */4 按每月日期重置，不是严格的 4 天间隔；这里每天触发，
-# 再用 epoch 天数取模做闸门，保证严格每 4 天真正执行一次。
+# 每周从 kanpianer/jk.bxkp.org 的 links-map.json 拉取 noble（老站）+ airport（机场）名单。
+# 没有新添加/变化时同步无 diff、不提交（忽略）；新站点未核实满 4 年只进 pending，
+# 按其运营满 4 年的日期（recheckAt）再复核。
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 3 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -23,41 +23,20 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Gate to every 4 days
-        id: gate
-        run: |
-          # 严格每 4 天：epoch 天数取模命中，或距上次数据提交已满 4 天
-          # （GitHub 延迟/漏跑时下一天自动补上，不会拖成 8 天）。
-          last=$(git log -1 --format=%ct -- data/sites.json || echo 0)
-          age_days=$(( ( $(date -u +%s) - last ) / 86400 ))
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] \
-             || [ $(( $(date -u +%s) / 86400 % 4 )) -eq 0 ] \
-             || [ "$age_days" -ge 4 ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "Not a 4-day boundary (last data commit ${age_days}d ago); skipping."
-          fi
-
       - uses: actions/setup-python@v5
-        if: steps.gate.outputs.run == 'true'
         with:
           python-version: "3.12"
 
       - name: Validate curated details
-        if: steps.gate.outputs.run == 'true'
         run: python3 scripts/validate_data.py
 
       - name: Sync source category
-        if: steps.gate.outputs.run == 'true'
         run: python3 scripts/sync_source.py
 
       - name: Run tests
-        if: steps.gate.outputs.run == 'true'
         run: python3 -m unittest discover -s tests -v
 
       - name: Commit changes
-        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
