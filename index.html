@@ -129,8 +129,11 @@ h2{font-size:24px;margin:0 0 6px}
   position:relative;will-change:transform;
   border:1.5px dashed var(--line-strong);border-radius:18px;padding:20px;background:transparent;cursor:pointer;
 }
-.plan.expanded{grid-column:1/-1;cursor:default;background:var(--surface);border-style:solid;border-color:var(--line)}
+.plan.expanded{grid-column:1/-1;cursor:default}
 .plan .p-name{font-size:19px;font-weight:760;margin:0 84px 8px 0}
+.p-restore{display:none;margin:0 auto 14px;align-items:center;gap:6px;padding:6px 18px;border-radius:999px;border:1px solid var(--line-strong);background:transparent;color:var(--muted);font-weight:700;font-size:14px;cursor:pointer}
+.p-restore:hover{color:var(--ink)}
+.plan.expanded .p-restore{display:flex}
 .buy{position:absolute;top:16px;right:16px;padding:6px 18px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;font-size:14px;z-index:1}
 .buy:hover{opacity:.88}
 .plan .p-price{font-size:30px;font-weight:820;line-height:1.15;font-variant-numeric:tabular-nums}
@@ -152,9 +155,7 @@ h2{font-size:24px;margin:0 0 6px}
 .plan th,.plan td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
 .plan th{color:var(--muted);font-weight:650}
 .plan .p-source{font-size:13.5px;color:var(--muted)}
-.plan .p-close{float:right;border:0;background:var(--surface2);color:var(--ink);width:32px;height:32px;border-radius:50%;font-size:16px;cursor:pointer;display:none}
-.plan.expanded .p-close{display:block}
-.empty{border:1.5px dashed var(--line-strong);border-radius:18px;padding:22px;color:var(--muted)}
+.plan .plan.expanded .empty{border:1.5px dashed var(--line-strong);border-radius:18px;padding:22px;color:var(--muted)}
 
 .announcement,.contacts{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px 24px;box-shadow:var(--shadow)}
 .announcement h3{margin:0 0 4px;font-size:18px}
@@ -464,7 +465,7 @@ function planCard(plan, site) {
   const buy = safeUrl(site.visitUrl);
   return `<article class="plan" tabindex="0" role="button" aria-expanded="false" aria-label="${esc(plan.name)}，点击展开完整套餐信息">
     ${buy ? `<a class="buy" href="${esc(buy)}" target="_blank" rel="noopener" aria-label="购买 ${esc(site.name)} ${esc(plan.name)}">购买</a>` : ""}
-    <button type="button" class="p-close" aria-label="收缩套餐卡">✕</button>
+    <button type="button" class="p-restore" aria-label="复原套餐卡"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v5H3M16 3v5h5M8 21v-5H3M16 21v-5h5"/></svg>复原</button>
     <h3 class="p-name">${esc(plan.name)}</h3>
     <div class="p-price"></div>
     <div class="p-traffic"></div>
@@ -519,7 +520,7 @@ function renderDetail() {
         paintCycle(card, plan, Number(b.dataset.cycle));
       }));
       card.addEventListener("click", (e) => {
-        if (e.target.closest("a, .p-close")) return;
+        if (e.target.closest("a, .p-restore")) return;
         if (!card.classList.contains("expanded")) expandPlan(card);
       });
       card.addEventListener("keydown", (e) => {
@@ -528,7 +529,7 @@ function renderDetail() {
           card.classList.contains("expanded") ? collapsePlans() : expandPlan(card);
         }
       });
-      card.querySelector(".p-close").addEventListener("click", collapsePlans);
+      card.querySelector(".p-restore").addEventListener("click", (e) => { e.stopPropagation(); collapsePlans(); });
     });
   } else {
     plansEl.innerHTML = `<div class="empty">官网套餐需登录后查看，或正在核实中。${official ? `可先到<a href="${esc(official)}" target="_blank" rel="noopener">官网</a>查看。` : ""}</div>`;
