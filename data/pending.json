@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "eix",
+    "name": "E-IX",
+    "foundedYear": 2025,
+    "foundedDate": null,
+    "predecessor": null,
+    "entitySince": null,
+    "reason": "2025 年 4 月开业，未满 4 年"
+  },
+  {
+    "slug": "lc",
+    "name": "LinkCube",
+    "foundedYear": 2024,
+    "foundedDate": null,
+    "predecessor": null,
+    "entitySince": null,
+    "reason": "运营 4 年以上未证实（可验证下限 2024 年）"
+  },
+  {
+    "slug": "qyt",
+    "name": "青云梯",
+    "foundedYear": null,
+    "foundedDate": null,
+    "predecessor": null,
+    "entitySince": null,
+    "reason": "运营 4 年以上未证实（官方未公开开业年份）"
+  },
+  {
+    "slug": "sntp",
+    "name": "SNTP（守候网络）",
+    "foundedYear": 2023,
+    "foundedDate": null,
+    "predecessor": null,
+    "entitySince": null,
+    "reason": "可靠记录 2023 年 7 月开业，未满 4 年"
+  },
+  {
+    "slug": "ssid",
+    "name": "SS-ID",
+    "foundedYear": 2024,
+    "foundedDate": null,
+    "predecessor": null,
+    "entitySince": null,
+    "reason": "2024 年开业，未满 4 年"
+  }
+]

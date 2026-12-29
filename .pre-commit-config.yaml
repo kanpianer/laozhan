@@ -1,0 +1,25 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-json
+      - id: check-yaml
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.8.4
+    hooks:
+      - id: ruff
+        args: [--fix]
+  - repo: local
+    hooks:
+      - id: validate-data
+        name: validate laozhan data
+        entry: python3 scripts/validate_data.py
+        language: system
+        pass_filenames: false
+      - id: unit-tests
+        name: laozhan unit tests
+        entry: python3 -m unittest discover -s tests
+        language: system
+        pass_filenames: false
