@@ -7532,7 +7532,7 @@
     "name": "MESL",
     "officialUrl": "https://mesl.cloud",
     "foundedYear": 2022,
-    "yearsVerified": false,
+    "yearsVerified": true,
     "foundedEvidence": [
       {
         "claim": "多家第三方评测称 2022 年成立/开业",
@@ -8013,7 +8013,8 @@
       "https://tos.mesl.cloud/terms"
     ],
     "notes": "套餐价为第三方 2026-06/11 后台核价转述（登录墙内），2026-12-28 仍有第三方核价一致；企业定制 ¥1000/月起、流量按需，未列入。开业月份未核实到，按 2022 年计。 开业月份未核实：仅凭 2022 年无法严格证明至 2026-12-29 已超过 4 年（站点校验器亦拒绝），故 yearsVerified=false，套餐资料保留待半年后复核启用。",
-    "pendingReason": "2022 年开业但月份未证实，严格计未满/未证实超过 4 年，半年后再核实"
+    "foundedDate": "2022-07-31",
+    "yearsNote": "crt.sh 证书记录 mesl.cloud 2022-07-31 已有证书、panel/pay 子域 2022-08 上线，DNS 首见 2022-08-01；保守按 2022-07-31 计。"
   },
   "miao": {
     "announcement": {
@@ -8197,31 +8198,254 @@
     "yearsVerified": true
   },
   "mie": {
-    "name": "Mielink",
-    "officialUrl": "https://mielnk.com",
-    "foundedYear": null,
-    "yearsVerified": false,
+    "name": "Mielink 羊圈",
+    "officialUrl": "https://mielink.com",
+    "foundedYear": 2020,
+    "foundedDate": "2020-03-02",
+    "yearsVerified": true,
+    "yearsNote": "永久域名 mielink.com 创建于 2016-04-29；官方地址发布仓库 yangjuancloud/yj-url 创建于 2020-03-02 且列 mielink.com 为永久官网，保守按 2020-03-02 计运营时长。",
     "foundedEvidence": [
       {
-        "claim": "现域名 mielnk.com 注册于 2025-10-16（RDAP）",
-        "url": "https://rdap.verisign.com/com/v1/domain/mielnk.com"
+        "claim": "永久域名 mielink.com 历史 WHOIS 创建日 2016-04-29",
+        "url": "https://mielink.com.siteindices.com"
       },
       {
-        "claim": "第三方介绍称其为羊圈，Trojan(gRPC)，VIP2/3/4 分档，未给开业年份",
-        "url": "https://www.uscreditcards101.com/en/us/article/mielink-vpn/"
+        "claim": "官方 GitHub 地址发布仓库 yangjuancloud/yj-url 创建于 2020-03-02，README 列 mielink.com 为永久官网",
+        "url": "https://github.com/yangjuancloud/yj-url"
+      },
+      {
+        "claim": "机场花名册 2021-11-29 已收录（官网/频道/商店截图/回国套餐）",
+        "url": "https://t.me/s/AirportRoster?before=352"
       }
     ],
-    "intro": "Mielink（羊圈），Trojan(gRPC) 协议，分回国、全球与企业服务，文档站在 mielink.wiki。",
-    "packages": [],
-    "announcement": null,
-    "contacts": {},
+    "intro": "Trojan(gRPC) 协议老牌机场，VIP3 起含 IPLC 专线、VIP4 另含 IEPL，约 98 个节点；30 天档流量一次性发放，90 天以上按月重置，不支持退款。",
+    "packages": [
+      {
+        "name": "VIP2 小绵羊",
+        "cycles": [
+          {
+            "label": "90天",
+            "months": 3,
+            "price": 8.99,
+            "currency": "USD",
+            "priceCNY": 60.23,
+            "trafficGB": 202,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月重置",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          },
+          {
+            "label": "180天",
+            "months": 6,
+            "price": 17.99,
+            "currency": "USD",
+            "priceCNY": 120.54,
+            "trafficGB": 202,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月重置",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          },
+          {
+            "label": "365天",
+            "months": 12,
+            "price": 35.99,
+            "currency": "USD",
+            "priceCNY": 241.14,
+            "trafficGB": 252,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月重置，年付每月 252G",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          }
+        ],
+        "details": [
+          "直连节点（无专线），官方提示电信用户建议购买 VIP3/4",
+          "30 天档 $2.99 目前售罄",
+          "Trojan(gRPC) 协议，部分直连节点用 Reality",
+          "不支持退款"
+        ],
+        "sourceUrl": "https://jichangtuijian1.com/iplc/mielink",
+        "verifiedAt": "2026-12-29",
+        "deviceLimit": "2～3 台设备"
+      },
+      {
+        "name": "VIP3 老山羊",
+        "cycles": [
+          {
+            "label": "30天",
+            "months": 1,
+            "price": 5.99,
+            "currency": "USD",
+            "priceCNY": 40.13,
+            "trafficGB": 401,
+            "trafficScope": "total",
+            "trafficPeriod": "30 天一次性发放，不重置",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          },
+          {
+            "label": "90天",
+            "months": 3,
+            "price": 17.99,
+            "currency": "USD",
+            "priceCNY": 120.54,
+            "trafficGB": 512,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月重置",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          },
+          {
+            "label": "180天",
+            "months": 6,
+            "price": 35.99,
+            "currency": "USD",
+            "priceCNY": 241.14,
+            "trafficGB": 512,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月重置",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          },
+          {
+            "label": "365天",
+            "months": 12,
+            "price": 71.99,
+            "currency": "USD",
+            "priceCNY": 482.35,
+            "trafficGB": 512,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月重置",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          }
+        ],
+        "details": [
+          "直连 + IPLC 专线节点",
+          "专线普通档 1 倍率，macc 档 2～3 倍率",
+          "Trojan(gRPC) 协议",
+          "不支持退款"
+        ],
+        "sourceUrl": "https://jichangtuijian1.com/iplc/mielink",
+        "verifiedAt": "2026-12-29",
+        "deviceLimit": "3～4 台设备"
+      },
+      {
+        "name": "VIP4 大灰狼",
+        "cycles": [
+          {
+            "label": "30天",
+            "months": 1,
+            "price": 9.99,
+            "currency": "USD",
+            "priceCNY": 66.93,
+            "trafficGB": 812,
+            "trafficScope": "total",
+            "trafficPeriod": "30 天一次性发放，不重置",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          },
+          {
+            "label": "90天",
+            "months": 3,
+            "price": 29.99,
+            "currency": "USD",
+            "priceCNY": 200.94,
+            "trafficGB": 1024,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月重置",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          },
+          {
+            "label": "180天",
+            "months": 6,
+            "price": 59.99,
+            "currency": "USD",
+            "priceCNY": 401.94,
+            "trafficGB": 1024,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月重置",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          },
+          {
+            "label": "365天",
+            "months": 12,
+            "price": 107.99,
+            "currency": "USD",
+            "priceCNY": 723.55,
+            "trafficGB": 1024,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月重置",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          }
+        ],
+        "details": [
+          "直连 + IPLC + IEPL 专线节点",
+          "另支持 SSR(UDP)",
+          "专线普通档 1 倍率，部分节点最高 10 倍率",
+          "不支持退款"
+        ],
+        "sourceUrl": "https://jichangtuijian1.com/iplc/mielink",
+        "verifiedAt": "2026-12-29",
+        "deviceLimit": "3～5 台设备"
+      },
+      {
+        "name": "企业版",
+        "cycles": [
+          {
+            "label": "30天",
+            "months": 1,
+            "price": 56.99,
+            "currency": "USD",
+            "priceCNY": 381.84,
+            "trafficGB": 1200,
+            "trafficScope": "total",
+            "trafficPeriod": "30 天一次性发放",
+            "fxRate": 6.7002,
+            "fxDate": "2026-12-29"
+          }
+        ],
+        "details": [
+          "企业定制服务，12 台设备",
+          "不支持退款"
+        ],
+        "sourceUrl": "https://jichangtuijian1.com/iplc/mielink",
+        "verifiedAt": "2026-12-29",
+        "deviceLimit": "12 台设备"
+      }
+    ],
+    "announcement": {
+      "title": "年付送 30 天活动（10 月 1 日至 11 月 12 日）",
+      "date": "2026-10-01",
+      "summary": "活动期内购买任意 365 天年付档加送 30 天（实给 395 天），年付档可拼团。第三方 2026-10-25 后台核查转述，官网公告登录后可见；后台公告另称节点每月调整、电信用户优先 iplc-macc/iepl-macc 线路。",
+      "url": "https://jichangtuijian1.com/iplc/mielink"
+    },
+    "contacts": {
+      "telegramChannel": "https://t.me/mielink",
+      "telegramChannelLabel": "@mielink",
+      "telegramGroup": null,
+      "email": null,
+      "backupUrls": [
+        "https://www.mielink.net",
+        "https://gomie.link",
+        "https://gotomie.com"
+      ],
+      "support": null,
+      "note": "备用入口与跳转页见官方 GitHub 地址发布页 yangjuancloud/yj-url；mielink.com 国内常打不开，国内可用 mielink.net 等备用域，账号通用。通知频道入口在官网页脚；客服为官网工单，公开邮箱未核实到。文档中心 mielink.wiki。"
+    },
     "verifiedAt": "2026-12-29",
     "sources": [
-      "https://www.mielink.wiki/",
-      "https://www.uscreditcards101.com/en/us/article/mielink-vpn/"
+      "https://jichangtuijian1.com/iplc/mielink",
+      "https://jcjingxuan.co/iplc/mielink",
+      "https://github.com/yangjuancloud/yj-url",
+      "https://www.mielink.wiki/"
     ],
-    "notes": "运营 4 年以上未证实：官网未公开开业年份，多轮检索未找到 2022 年或更早运营证据，现域名 2025 年注册。半年后再核实。",
-    "pendingReason": "运营 4 年以上未证实（官方未公开开业年份）"
+    "notes": "套餐为第三方 2026-10-25 登录后台核价转述（官网商店登录墙内），美元标价按 2026-12-29 央行中间价 1USD=¥6.7002 折算，支付宝/微信付款另加约 5%～6%、银联约少 4%，以结账页为准。回国套餐旧价 ¥99/30 天且长期缺货，未列入。新注册送 1 天 5GB 试用（仅台湾、香港家宽 2 个节点）。"
   },
   "mmy": {
     "name": "猫猫云",
