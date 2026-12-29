@@ -112,7 +112,7 @@ h1{margin:0;font-size:clamp(44px,9vw,72px);line-height:1.1;letter-spacing:.04em;
 .visit{display:inline-flex;align-items:center;gap:4px;padding:8px 16px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;font-size:14.5px;white-space:nowrap}
 .visit:hover{opacity:.88}
 .dots{display:flex;justify-content:center;gap:2px;margin:2px auto 0;max-width:100%;flex-wrap:nowrap;overflow:hidden}
-.dots button{width:14px;height:28px;flex:none;padding:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.dots button{width:14px;height:28px;flex:1 1 0;min-width:0;max-width:14px;padding:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .dots button::after{content:"";width:8px;height:8px;border-radius:99px;background:var(--line-strong);transition:width .25s ease,background .25s ease}
 .dots button[aria-current="true"]::after{width:24px;background:var(--ink)}
 .counter{text-align:center;color:var(--muted);font-size:13px;margin:10px 0 0;font-variant-numeric:tabular-nums}
