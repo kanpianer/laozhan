@@ -514,7 +514,6 @@ function renderDetail() {
   const years = yearsLabel(site);
   const official = safeUrl(site.officialUrl);
   $("detailHead").innerHTML = `
-    <h2>${esc(site.name)}</h2>
     <p class="intro">${esc(site.intro || "")}</p>
     <div class="meta">
       ${site.foundedYear ? `<span>创立 <strong>${esc(site.foundedYear)}</strong> 年 · <strong>${esc(years)}</strong></span>` : ""}
