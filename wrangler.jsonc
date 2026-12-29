@@ -1,8 +1,0 @@
-{
-  // 老站导航：纯静态站，Cloudflare Workers 静态资源托管
-  "name": "laozhan",
-  "compatibility_date": "2026-12-29",
-  "assets": {
-    "directory": "."
-  }
-}
