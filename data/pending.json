@@ -143,6 +143,17 @@
     "recheckAt": "2027-06-29"
   },
   {
+    "slug": "mmy",
+    "name": "猫猫云",
+    "foundedYear": 2022,
+    "foundedDate": "2022-11-07",
+    "predecessor": null,
+    "entitySince": null,
+    "reason": "运营时长核查：2022-11-07 后频道沉默101天删帖，连续运营可证未满4年，站长决定剔除，半年后再核实",
+    "checkedAt": "2026-12-29",
+    "recheckAt": "2027-06-29"
+  },
+  {
     "slug": "niva",
     "name": "NIVA Network",
     "foundedYear": 2026,
@@ -227,6 +238,17 @@
     "predecessor": null,
     "entitySince": null,
     "reason": "运营 4 年以上未证实：官方未公开开业年份，域名 ssone.io 2023-12-13 注册（约 3 年）；一家 SEO 评测站称 2021 年成立，但无佐证",
+    "checkedAt": "2026-12-29",
+    "recheckAt": "2027-06-29"
+  },
+  {
+    "slug": "wjkc",
+    "name": "网际快车",
+    "foundedYear": 2021,
+    "foundedDate": null,
+    "predecessor": null,
+    "entitySince": null,
+    "reason": "运营时长核查：2021成立说法无同期信源，可定年痕迹集中2024-12起约2年，站长决定剔除，半年后再核实",
     "checkedAt": "2026-12-29",
     "recheckAt": "2027-06-29"
   },

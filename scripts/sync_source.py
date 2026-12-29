@@ -73,7 +73,7 @@ def _plus_six_months(iso: str | None) -> str | None:
     return date(year, month, day).isoformat()
 
 
-# 站长指定排序：rancho、EdNovas云、网际快车、白月光、Bitz Net 依次居中；
+# 站长指定排序：rancho、EdNovas云、白月光、Bitz Net 居中（网际快车、猫猫云已剔除）；
 # 未列出的新站排在最后（保持数据源顺序）。
 SITE_ORDER = ['glados', 'tag', 'oix', 'cmy', 'jms', 'miao', 'ba', 'rancho', 'edn', 'wjkc', 'byg', 'bitz', 'cl', 'easy', 'godetia', 'wgc', 'cherry', 'ftq', 'mmy', 'kjx']
 
