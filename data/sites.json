@@ -459,7 +459,7 @@
             "临界值=公平使用积分倍率（非设备数）；设备数未公开",
             "高级节点（IXP/Fusion等）需对应套餐+官方客户端，第三方订阅不可用"
           ],
-          "sourceUrl": "https://oixcloud.com",
+          "sourceUrl": "https://oixcloud.com/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -517,12 +517,12 @@
             "临界值=公平使用积分倍率（非设备数）；设备数未公开",
             "高级节点（IXP/Fusion等）需对应套餐+官方客户端，第三方订阅不可用"
           ],
-          "sourceUrl": "https://oixcloud.com",
+          "sourceUrl": "https://oixcloud.com/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
         {
-          "name": "Pass Bronze（售罄）",
+          "name": "Pass Bronze",
           "cycles": [
             {
               "label": "月付",
@@ -566,7 +566,7 @@
             }
           ],
           "details": [
-            "单端200Mbps；临界值6；含Edge、Home ISP、CIA、IXP、Fusion；2026-12-10商店标售罄",
+            "单端200Mbps；临界值6；含Edge、Home ISP、CIA、IXP、Fusion；2026-12-29商店在售（此前售罄）",
             "所有套餐含流量转发、流媒体访问、AI服务访问（官网商店页）",
             "个人使用、不可共享；条款严禁共享/出租/转售、严禁P2P/BT下载做种",
             "流量为整段周期高速额度（非每月重置）；上传+下载计入并乘节点倍率；高速用尽后有效期内进入低速模式（低速流量∞）",
@@ -575,7 +575,7 @@
             "临界值=公平使用积分倍率（非设备数）；设备数未公开",
             "高级节点（IXP/Fusion等）需对应套餐+官方客户端，第三方订阅不可用"
           ],
-          "sourceUrl": "https://oixcloud.com",
+          "sourceUrl": "https://oixcloud.com/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -618,7 +618,7 @@
               "price": 576,
               "currency": "CNY",
               "priceCNY": 576,
-              "trafficGB": 2500,
+              "trafficGB": 2400,
               "trafficScope": "total",
               "trafficPeriod": "整个周期"
             }
@@ -633,7 +633,7 @@
             "临界值=公平使用积分倍率（非设备数）；设备数未公开",
             "高级节点（IXP/Fusion等）需对应套餐+官方客户端，第三方订阅不可用"
           ],
-          "sourceUrl": "https://oixcloud.com",
+          "sourceUrl": "https://oixcloud.com/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -691,7 +691,7 @@
             "临界值=公平使用积分倍率（非设备数）；设备数未公开",
             "高级节点（IXP/Fusion等）需对应套餐+官方客户端，第三方订阅不可用"
           ],
-          "sourceUrl": "https://oixcloud.com",
+          "sourceUrl": "https://oixcloud.com/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -749,7 +749,7 @@
             "临界值=公平使用积分倍率（非设备数）；设备数未公开",
             "高级节点（IXP/Fusion等）需对应套餐+官方客户端，第三方订阅不可用"
           ],
-          "sourceUrl": "https://oixcloud.com",
+          "sourceUrl": "https://oixcloud.com/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -807,7 +807,7 @@
             "临界值=公平使用积分倍率（非设备数）；设备数未公开",
             "高级节点（IXP/Fusion等）需对应套餐+官方客户端，第三方订阅不可用"
           ],
-          "sourceUrl": "https://oixcloud.com",
+          "sourceUrl": "https://oixcloud.com/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -845,7 +845,7 @@
             "临界值=公平使用积分倍率（非设备数）；设备数未公开",
             "高级节点（IXP/Fusion等）需对应套餐+官方客户端，第三方订阅不可用"
           ],
-          "sourceUrl": "https://oixcloud.com",
+          "sourceUrl": "https://oixcloud.com/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -873,7 +873,7 @@
             "临界值=公平使用积分倍率（非设备数）；设备数未公开",
             "高级节点（IXP/Fusion等）需对应套餐+官方客户端，第三方订阅不可用"
           ],
-          "sourceUrl": "https://oixcloud.com",
+          "sourceUrl": "https://oixcloud.com/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -901,7 +901,7 @@
             "临界值=公平使用积分倍率（非设备数）；设备数未公开",
             "高级节点（IXP/Fusion等）需对应套餐+官方客户端，第三方订阅不可用"
           ],
-          "sourceUrl": "https://oixcloud.com",
+          "sourceUrl": "https://oixcloud.com/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         }
@@ -1059,7 +1059,7 @@
       "contacts": {
         "telegramChannel": null,
         "telegramGroup": null,
-        "email": null,
+        "email": "support@cmy.network",
         "backupUrls": [
           "https://gotocmy.com",
           "https://caomeijump.com",
@@ -1143,7 +1143,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -1208,7 +1208,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -1273,7 +1273,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -1338,7 +1338,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -1403,7 +1403,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -1468,7 +1468,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -1533,7 +1533,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -1562,7 +1562,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -1627,7 +1627,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -1692,7 +1692,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -1757,7 +1757,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "3 台设备"
         },
@@ -1822,7 +1822,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -1887,7 +1887,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -1952,7 +1952,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -2017,7 +2017,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "3 台设备"
         },
@@ -2082,7 +2082,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -2147,7 +2147,7 @@
             "支持支付宝等（以结算页为准）；客服为会员中心工单，无公开Telegram/邮箱核实到",
             "IP被封由官方更换、刷新订阅"
           ],
-          "sourceUrl": "https://justmysocks.net",
+          "sourceUrl": "https://justmysocks.net/members/cart.php",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         }
@@ -2179,10 +2179,10 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "2020年9月开业的白菜价大流量机场，月付¥4.99起每月1TB，分A/E两组同价。2023年曾有节点标红、反馈迟缓的记录，2026-09完成面板与协议更新。",
+      "intro": "2020年9月开业的白菜价大流量机场，月付¥4.99起每月1000G，现分C/D两组（同流量同价，区别以官网节点说明为准）。2023年曾有节点标红、反馈迟缓的记录，2026-09完成面板与协议更新。",
       "packages": [
         {
-          "name": "【一点点流量订阅】A组",
+          "name": "【亿点点流量订阅】D组 1000G",
           "cycles": [
             {
               "label": "月付",
@@ -2190,29 +2190,29 @@
               "price": 4.99,
               "currency": "CNY",
               "priceCNY": 4.99,
-              "trafficGB": 1024,
+              "trafficGB": 1000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "季付",
               "months": 3,
-              "price": 13.99,
+              "price": 14.99,
               "currency": "CNY",
-              "priceCNY": 13.99,
-              "trafficGB": 1024,
+              "priceCNY": 14.99,
+              "trafficGB": 1000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "半年付",
               "months": 6,
-              "price": 26.99,
+              "price": 27.99,
               "currency": "CNY",
-              "priceCNY": 26.99,
-              "trafficGB": 1024,
+              "priceCNY": 27.99,
+              "trafficGB": 1000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "年付",
@@ -2220,42 +2220,23 @@
               "price": 49.9,
               "currency": "CNY",
               "priceCNY": 49.9,
-              "trafficGB": 1024,
+              "trafficGB": 1000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
-            },
-            {
-              "label": "两年付",
-              "months": 24,
-              "price": 90.8,
-              "currency": "CNY",
-              "priceCNY": 90.8,
-              "trafficGB": 1024,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
-            },
-            {
-              "label": "三年付",
-              "months": 36,
-              "price": 166.6,
-              "currency": "CNY",
-              "priceCNY": 166.6,
-              "trafficGB": 1024,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             }
           ],
-          "deviceLimit": "不限设备",
           "details": [
-            "每月1024GB流量",
-            "官方标注不限速、不限设备（2021年旧公告曾限3个IP同时在线，以现行公告为准）",
-            "2026-09换协议更新后需更新订阅、使用新版客户端"
+            "每月1000G流量",
+            "官网原文称“应该没有的宽带速率限制”“可能没有限制的设备连接”（无数字上限）",
+            "年付为月付10倍（便宜两个月）；无两年/三年付",
+            "2026-12-29 登录官网商店直读"
           ],
-          "sourceUrl": "https://jichangxiaobai.com/yupu/dajichang/",
-          "verifiedAt": "2026-12-29"
+          "sourceUrl": "https://xn--mesr8b36x.com/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "不限设备（官网原文“可能没有限制”）"
         },
         {
-          "name": "【有点多流量订阅】A组",
+          "name": "【亿点点流量订阅】C组 2000G",
           "cycles": [
             {
               "label": "月付",
@@ -2263,29 +2244,29 @@
               "price": 6.99,
               "currency": "CNY",
               "priceCNY": 6.99,
-              "trafficGB": 2048,
+              "trafficGB": 2000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "季付",
               "months": 3,
-              "price": 19.99,
+              "price": 20.99,
               "currency": "CNY",
-              "priceCNY": 19.99,
-              "trafficGB": 2048,
+              "priceCNY": 20.99,
+              "trafficGB": 2000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "半年付",
               "months": 6,
-              "price": 38.99,
+              "price": 39.99,
               "currency": "CNY",
-              "priceCNY": 38.99,
-              "trafficGB": 2048,
+              "priceCNY": 39.99,
+              "trafficGB": 2000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "年付",
@@ -2293,128 +2274,23 @@
               "price": 69.9,
               "currency": "CNY",
               "priceCNY": 69.9,
-              "trafficGB": 2048,
+              "trafficGB": 2000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             }
           ],
-          "deviceLimit": "不限设备",
           "details": [
-            "每月2048GB流量",
-            "官方标注不限速、不限设备（2021年旧公告曾限3个IP同时在线，以现行公告为准）",
-            "2026-09换协议更新后需更新订阅、使用新版客户端"
+            "每月2000G流量",
+            "官网原文称“应该没有的宽带速率限制”“可能没有限制的设备连接”（无数字上限）",
+            "年付为月付10倍（便宜两个月）；无两年/三年付",
+            "2026-12-29 登录官网商店直读"
           ],
-          "sourceUrl": "https://jichangxiaobai.com/yupu/dajichang/",
-          "verifiedAt": "2026-12-29"
+          "sourceUrl": "https://xn--mesr8b36x.com/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "不限设备（官网原文“可能没有限制”）"
         },
         {
-          "name": "【亿点点流量订阅】A组",
-          "cycles": [
-            {
-              "label": "月付",
-              "months": 1,
-              "price": 9.99,
-              "currency": "CNY",
-              "priceCNY": 9.99,
-              "trafficGB": 4096,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
-            },
-            {
-              "label": "季付",
-              "months": 3,
-              "price": 28.99,
-              "currency": "CNY",
-              "priceCNY": 28.99,
-              "trafficGB": 4096,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
-            },
-            {
-              "label": "半年付",
-              "months": 6,
-              "price": 56.99,
-              "currency": "CNY",
-              "priceCNY": 56.99,
-              "trafficGB": 4096,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
-            },
-            {
-              "label": "年付",
-              "months": 12,
-              "price": 99.9,
-              "currency": "CNY",
-              "priceCNY": 99.9,
-              "trafficGB": 4096,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
-            }
-          ],
-          "deviceLimit": "不限设备",
-          "details": [
-            "每月4096GB流量",
-            "官方标注不限速、不限设备（2021年旧公告曾限3个IP同时在线，以现行公告为准）",
-            "2026-09换协议更新后需更新订阅、使用新版客户端"
-          ],
-          "sourceUrl": "https://jichangxiaobai.com/yupu/dajichang/",
-          "verifiedAt": "2026-12-29"
-        },
-        {
-          "name": "【一点点流量订阅】E组",
-          "cycles": [
-            {
-              "label": "月付",
-              "months": 1,
-              "price": 4.99,
-              "currency": "CNY",
-              "priceCNY": 4.99,
-              "trafficGB": 1024,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
-            },
-            {
-              "label": "季付",
-              "months": 3,
-              "price": 13.99,
-              "currency": "CNY",
-              "priceCNY": 13.99,
-              "trafficGB": 1024,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
-            },
-            {
-              "label": "半年付",
-              "months": 6,
-              "price": 26.99,
-              "currency": "CNY",
-              "priceCNY": 26.99,
-              "trafficGB": 1024,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
-            },
-            {
-              "label": "年付",
-              "months": 12,
-              "price": 49.9,
-              "currency": "CNY",
-              "priceCNY": 49.9,
-              "trafficGB": 1024,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
-            }
-          ],
-          "deviceLimit": "不限设备",
-          "details": [
-            "每月1024GB流量",
-            "官方标注不限速、不限设备（2021年旧公告曾限3个IP同时在线，以现行公告为准）",
-            "2026-09换协议更新后需更新订阅、使用新版客户端"
-          ],
-          "sourceUrl": "https://jichangxiaobai.com/yupu/dajichang/",
-          "verifiedAt": "2026-12-29"
-        },
-        {
-          "name": "【有点多流量订阅】E组",
+          "name": "【亿点点流量订阅】D组 2000G",
           "cycles": [
             {
               "label": "月付",
@@ -2422,29 +2298,29 @@
               "price": 6.99,
               "currency": "CNY",
               "priceCNY": 6.99,
-              "trafficGB": 2048,
+              "trafficGB": 2000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "季付",
               "months": 3,
-              "price": 19.99,
+              "price": 20.99,
               "currency": "CNY",
-              "priceCNY": 19.99,
-              "trafficGB": 2048,
+              "priceCNY": 20.99,
+              "trafficGB": 2000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "半年付",
               "months": 6,
-              "price": 38.99,
+              "price": 39.99,
               "currency": "CNY",
-              "priceCNY": 38.99,
-              "trafficGB": 2048,
+              "priceCNY": 39.99,
+              "trafficGB": 2000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "年付",
@@ -2452,22 +2328,23 @@
               "price": 69.9,
               "currency": "CNY",
               "priceCNY": 69.9,
-              "trafficGB": 2048,
+              "trafficGB": 2000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             }
           ],
-          "deviceLimit": "不限设备",
           "details": [
-            "每月2048GB流量",
-            "官方标注不限速、不限设备（2021年旧公告曾限3个IP同时在线，以现行公告为准）",
-            "2026-09换协议更新后需更新订阅、使用新版客户端"
+            "每月2000G流量",
+            "官网原文称“应该没有的宽带速率限制”“可能没有限制的设备连接”（无数字上限）",
+            "年付为月付10倍（便宜两个月）；无两年/三年付",
+            "2026-12-29 登录官网商店直读"
           ],
-          "sourceUrl": "https://jichangxiaobai.com/yupu/dajichang/",
-          "verifiedAt": "2026-12-29"
+          "sourceUrl": "https://xn--mesr8b36x.com/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "不限设备（官网原文“可能没有限制”）"
         },
         {
-          "name": "【亿点点流量订阅】E组",
+          "name": "【亿点点流量订阅】C组 4000G",
           "cycles": [
             {
               "label": "月付",
@@ -2475,9 +2352,9 @@
               "price": 9.99,
               "currency": "CNY",
               "priceCNY": 9.99,
-              "trafficGB": 4096,
+              "trafficGB": 4000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "季付",
@@ -2485,9 +2362,9 @@
               "price": 28.99,
               "currency": "CNY",
               "priceCNY": 28.99,
-              "trafficGB": 4096,
+              "trafficGB": 4000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "半年付",
@@ -2495,9 +2372,9 @@
               "price": 56.99,
               "currency": "CNY",
               "priceCNY": 56.99,
-              "trafficGB": 4096,
+              "trafficGB": 4000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             },
             {
               "label": "年付",
@@ -2505,19 +2382,74 @@
               "price": 99.9,
               "currency": "CNY",
               "priceCNY": 99.9,
-              "trafficGB": 4096,
+              "trafficGB": 4000,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月重置"
+              "trafficPeriod": "每月"
             }
           ],
-          "deviceLimit": "不限设备",
           "details": [
-            "每月4096GB流量",
-            "官方标注不限速、不限设备（2021年旧公告曾限3个IP同时在线，以现行公告为准）",
-            "2026-09换协议更新后需更新订阅、使用新版客户端"
+            "每月4000G流量",
+            "官网原文称“应该没有的宽带速率限制”“可能没有限制的设备连接”（无数字上限）",
+            "年付为月付10倍（便宜两个月）；无两年/三年付",
+            "2026-12-29 登录官网商店直读"
           ],
-          "sourceUrl": "https://jichangxiaobai.com/yupu/dajichang/",
-          "verifiedAt": "2026-12-29"
+          "sourceUrl": "https://xn--mesr8b36x.com/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "不限设备（官网原文“可能没有限制”）"
+        },
+        {
+          "name": "【亿点点流量订阅】D组 4000G",
+          "cycles": [
+            {
+              "label": "月付",
+              "months": 1,
+              "price": 9.99,
+              "currency": "CNY",
+              "priceCNY": 9.99,
+              "trafficGB": 4000,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            },
+            {
+              "label": "季付",
+              "months": 3,
+              "price": 28.99,
+              "currency": "CNY",
+              "priceCNY": 28.99,
+              "trafficGB": 4000,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            },
+            {
+              "label": "半年付",
+              "months": 6,
+              "price": 56.99,
+              "currency": "CNY",
+              "priceCNY": 56.99,
+              "trafficGB": 4000,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            },
+            {
+              "label": "年付",
+              "months": 12,
+              "price": 99.9,
+              "currency": "CNY",
+              "priceCNY": 99.9,
+              "trafficGB": 4000,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            }
+          ],
+          "details": [
+            "每月4000G流量",
+            "官网原文称“应该没有的宽带速率限制”“可能没有限制的设备连接”（无数字上限）",
+            "年付为月付10倍（便宜两个月）；无两年/三年付",
+            "2026-12-29 登录官网商店直读"
+          ],
+          "sourceUrl": "https://xn--mesr8b36x.com/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "不限设备（官网原文“可能没有限制”）"
         }
       ],
       "announcement": {
@@ -2576,9 +2508,9 @@
             {
               "label": "年付",
               "months": 12,
-              "price": 270,
+              "price": 288,
               "currency": "CNY",
-              "priceCNY": 270,
+              "priceCNY": 288,
               "trafficGB": 50,
               "trafficScope": "monthly",
               "trafficPeriod": "每月"
@@ -2586,9 +2518,9 @@
             {
               "label": "两年付",
               "months": 24,
-              "price": 494.4,
+              "price": 528,
               "currency": "CNY",
-              "priceCNY": 494.4,
+              "priceCNY": 528,
               "trafficGB": 50,
               "trafficScope": "monthly",
               "trafficPeriod": "每月"
@@ -2596,9 +2528,9 @@
             {
               "label": "三年付",
               "months": 36,
-              "price": 750,
+              "price": 720,
               "currency": "CNY",
-              "priceCNY": 750,
+              "priceCNY": 720,
               "trafficGB": 50,
               "trafficScope": "monthly",
               "trafficPeriod": "每月"
@@ -2612,7 +2544,7 @@
             "节点可切换Trojan/Snell/SS2022（Snell限速200M、累计有效套餐满30天可切换，2026-11/12频道公告）",
             "无月付，季付起"
           ],
-          "sourceUrl": "https://www.tigerfind.app/c/enet_public",
+          "sourceUrl": "https://www.omqpguha.com/#/subscription",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -2632,9 +2564,9 @@
             {
               "label": "半年付",
               "months": 6,
-              "price": 270,
+              "price": 276,
               "currency": "CNY",
-              "priceCNY": 270,
+              "priceCNY": 276,
               "trafficGB": 300,
               "trafficScope": "monthly",
               "trafficPeriod": "每月"
@@ -2642,9 +2574,9 @@
             {
               "label": "年付",
               "months": 12,
-              "price": 522,
+              "price": 504,
               "currency": "CNY",
-              "priceCNY": 522,
+              "priceCNY": 504,
               "trafficGB": 300,
               "trafficScope": "monthly",
               "trafficPeriod": "每月"
@@ -2652,9 +2584,9 @@
             {
               "label": "两年付",
               "months": 24,
-              "price": 984,
+              "price": 912,
               "currency": "CNY",
-              "priceCNY": 984,
+              "priceCNY": 912,
               "trafficGB": 300,
               "trafficScope": "monthly",
               "trafficPeriod": "每月"
@@ -2662,9 +2594,9 @@
             {
               "label": "三年付",
               "months": 36,
-              "price": 1344,
+              "price": 1296,
               "currency": "CNY",
-              "priceCNY": 1344,
+              "priceCNY": 1296,
               "trafficGB": 300,
               "trafficScope": "monthly",
               "trafficPeriod": "每月"
@@ -2680,7 +2612,7 @@
             "送Emby",
             "含韩国、马来西亚、英国家宽（2026-10-01官方公告经第三方转述）"
           ],
-          "sourceUrl": "https://www.tigerfind.app/c/enet_public",
+          "sourceUrl": "https://www.omqpguha.com/#/subscription",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -2727,7 +2659,7 @@
             "限时套餐，年付起",
             "与Plus同线路（第三方记载）"
           ],
-          "sourceUrl": "https://www.tigerfind.app/c/enet_public",
+          "sourceUrl": "https://www.omqpguha.com/#/subscription",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -2747,9 +2679,9 @@
             {
               "label": "季付",
               "months": 3,
-              "price": 345.6,
+              "price": 346,
               "currency": "CNY",
-              "priceCNY": 345.6,
+              "priceCNY": 346,
               "trafficGB": 1024,
               "trafficScope": "monthly",
               "trafficPeriod": "每月"
@@ -2805,7 +2737,7 @@
             "Plus走CN2/9929/CMIN2，其他套餐走CN2/10099/CMI（2026-10-01公告经第三方转述）",
             "含日本、美国家宽"
           ],
-          "sourceUrl": "https://www.tigerfind.app/c/enet_public",
+          "sourceUrl": "https://www.omqpguha.com/#/subscription",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -3433,136 +3365,449 @@
       "intro": "低调老牌深港 IEPL 专线机场，全套餐同节点、只差流量，Shadowsocks 协议，有官方客户端；月付 ¥18/100GB 起，按订单日重置流量，限时套餐送 Emby。",
       "packages": [
         {
+          "name": "100GB 套餐",
           "cycles": [
             {
-              "currency": "CNY",
               "label": "月付",
               "months": 1,
               "price": 18,
+              "currency": "CNY",
               "priceCNY": 18,
               "trafficGB": 100,
-              "trafficPeriod": "每月，订单日重置",
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
             },
             {
+              "label": "季付",
+              "months": 3,
+              "price": 52,
               "currency": "CNY",
+              "priceCNY": 52,
+              "trafficGB": 100,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "半年付",
+              "months": 6,
+              "price": 100,
+              "currency": "CNY",
+              "priceCNY": 100,
+              "trafficGB": 100,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
               "label": "年付",
               "months": 12,
               "price": 188,
+              "currency": "CNY",
               "priceCNY": 188,
               "trafficGB": 100,
-              "trafficPeriod": "每月，订单日重置",
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
             }
           ],
           "details": [
             "高达 1000Mbps 速率",
-            "20+ 深港 IEPL 线路，全套餐同节点",
+            "20+ 深港 IEPL 线路",
             "解锁多国流媒体",
-            "流量重置包半价",
-            "年付折合约 ¥15.6/月"
+            "2026-12-29 登录官网商店直读"
           ],
-          "deviceLimit": "未公开",
-          "name": "100GB 套餐",
-          "sourceUrl": "https://www.hq.al/p/miaona/",
-          "verifiedAt": "2026-12-29"
+          "sourceUrl": "https://miaona.app/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "未公开"
         },
         {
+          "name": "300GB 套餐",
           "cycles": [
             {
-              "currency": "CNY",
               "label": "月付",
               "months": 1,
-              "price": 38,
-              "priceCNY": 38,
+              "price": 45,
+              "currency": "CNY",
+              "priceCNY": 45,
               "trafficGB": 300,
-              "trafficPeriod": "每月，订单日重置",
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "季付",
+              "months": 3,
+              "price": 130,
+              "currency": "CNY",
+              "priceCNY": 130,
+              "trafficGB": 300,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "半年付",
+              "months": 6,
+              "price": 250,
+              "currency": "CNY",
+              "priceCNY": 250,
+              "trafficGB": 300,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "年付",
+              "months": 12,
+              "price": 450,
+              "currency": "CNY",
+              "priceCNY": 450,
+              "trafficGB": 300,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
             }
           ],
           "details": [
             "高达 1000Mbps 速率",
-            "20+ 深港 IEPL 线路，全套餐同节点",
+            "20+ 深港 IEPL 线路",
             "解锁多国流媒体",
-            "流量重置包半价",
-            "年付折合约 ¥31.6/月（年付总价未核实，未列年付周期）"
+            "2026-12-29 登录官网商店直读"
           ],
-          "deviceLimit": "未公开",
-          "name": "300GB 套餐",
-          "sourceUrl": "https://www.hq.al/p/miaona/",
-          "verifiedAt": "2026-12-29"
+          "sourceUrl": "https://miaona.app/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "未公开"
         },
         {
+          "name": "500GB 套餐",
           "cycles": [
             {
-              "currency": "CNY",
               "label": "月付",
               "months": 1,
               "price": 50,
+              "currency": "CNY",
               "priceCNY": 50,
               "trafficGB": 500,
-              "trafficPeriod": "每月，订单日重置",
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "季付",
+              "months": 3,
+              "price": 145,
+              "currency": "CNY",
+              "priceCNY": 145,
+              "trafficGB": 500,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "半年付",
+              "months": 6,
+              "price": 280,
+              "currency": "CNY",
+              "priceCNY": 280,
+              "trafficGB": 500,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "年付",
+              "months": 12,
+              "price": 500,
+              "currency": "CNY",
+              "priceCNY": 500,
+              "trafficGB": 500,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
             }
           ],
           "details": [
             "高达 1000Mbps 速率",
-            "20+ 深港 IEPL 线路，全套餐同节点",
+            "20+ 深港 IEPL 线路",
             "解锁多国流媒体",
-            "流量重置包半价",
-            "年付折合约 ¥41.6/月（年付总价未核实，未列年付周期）"
+            "2026-12-29 登录官网商店直读"
           ],
-          "deviceLimit": "未公开",
-          "name": "500GB 套餐",
-          "sourceUrl": "https://www.hq.al/p/miaona/",
-          "verifiedAt": "2026-12-29"
+          "sourceUrl": "https://miaona.app/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "未公开"
         },
         {
+          "name": "1024GB 套餐",
           "cycles": [
             {
-              "currency": "CNY",
               "label": "月付",
               "months": 1,
-              "price": 78,
-              "priceCNY": 78,
+              "price": 158,
+              "currency": "CNY",
+              "priceCNY": 158,
               "trafficGB": 1024,
-              "trafficPeriod": "每月，订单日重置",
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "季付",
+              "months": 3,
+              "price": 458,
+              "currency": "CNY",
+              "priceCNY": 458,
+              "trafficGB": 1024,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "半年付",
+              "months": 6,
+              "price": 888,
+              "currency": "CNY",
+              "priceCNY": 888,
+              "trafficGB": 1024,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "年付",
+              "months": 12,
+              "price": 1688,
+              "currency": "CNY",
+              "priceCNY": 1688,
+              "trafficGB": 1024,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
             }
           ],
           "details": [
             "高达 1000Mbps 速率",
-            "20+ 深港 IEPL 线路，全套餐同节点",
+            "20+ 深港 IEPL 线路",
             "解锁多国流媒体",
-            "年付折合约 ¥65/月（第三方口径，年付总价未核实，未列年付周期）"
+            "2026-12-29 登录官网商店直读"
           ],
-          "deviceLimit": "未公开",
-          "name": "1024GB 套餐",
-          "sourceUrl": "https://www.hq.al/p/miaona/",
-          "verifiedAt": "2026-12-29"
+          "sourceUrl": "https://miaona.app/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "未公开"
         },
         {
+          "name": "1688GB 套餐",
           "cycles": [
             {
+              "label": "月付",
+              "months": 1,
+              "price": 258,
               "currency": "CNY",
+              "priceCNY": 258,
+              "trafficGB": 1688,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "季付",
+              "months": 3,
+              "price": 748,
+              "currency": "CNY",
+              "priceCNY": 748,
+              "trafficGB": 1688,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "半年付",
+              "months": 6,
+              "price": 1458,
+              "currency": "CNY",
+              "priceCNY": 1458,
+              "trafficGB": 1688,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "年付",
+              "months": 12,
+              "price": 2758,
+              "currency": "CNY",
+              "priceCNY": 2758,
+              "trafficGB": 1688,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            }
+          ],
+          "details": [
+            "高达 1000Mbps 速率",
+            "20+ 深港 IEPL 线路",
+            "解锁多国流媒体",
+            "2026-12-29 登录官网商店直读"
+          ],
+          "sourceUrl": "https://miaona.app/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "未公开"
+        },
+        {
+          "name": "3072GB 套餐",
+          "cycles": [
+            {
+              "label": "月付",
+              "months": 1,
+              "price": 458,
+              "currency": "CNY",
+              "priceCNY": 458,
+              "trafficGB": 3072,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "季付",
+              "months": 3,
+              "price": 1338,
+              "currency": "CNY",
+              "priceCNY": 1338,
+              "trafficGB": 3072,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "半年付",
+              "months": 6,
+              "price": 2598,
+              "currency": "CNY",
+              "priceCNY": 2598,
+              "trafficGB": 3072,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "年付",
+              "months": 12,
+              "price": 4958,
+              "currency": "CNY",
+              "priceCNY": 4958,
+              "trafficGB": 3072,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            }
+          ],
+          "details": [
+            "高达 1000Mbps 速率",
+            "20+ 深港 IEPL 线路",
+            "解锁多国流媒体",
+            "2026-12-29 登录官网商店直读"
+          ],
+          "sourceUrl": "https://miaona.app/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "未公开"
+        },
+        {
+          "name": "5120GB 套餐",
+          "cycles": [
+            {
+              "label": "月付",
+              "months": 1,
+              "price": 758,
+              "currency": "CNY",
+              "priceCNY": 758,
+              "trafficGB": 5120,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "季付",
+              "months": 3,
+              "price": 2218,
+              "currency": "CNY",
+              "priceCNY": 2218,
+              "trafficGB": 5120,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "半年付",
+              "months": 6,
+              "price": 4318,
+              "currency": "CNY",
+              "priceCNY": 4318,
+              "trafficGB": 5120,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            },
+            {
+              "label": "年付",
+              "months": 12,
+              "price": 8258,
+              "currency": "CNY",
+              "priceCNY": 8258,
+              "trafficGB": 5120,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月（订单日重置）"
+            }
+          ],
+          "details": [
+            "高达 1000Mbps 速率",
+            "20+ 深港 IEPL 线路",
+            "解锁多国流媒体",
+            "2026-12-29 登录官网商店直读"
+          ],
+          "sourceUrl": "https://miaona.app/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "未公开"
+        },
+        {
+          "name": "独享家宽 1024GB/月",
+          "cycles": [
+            {
+              "label": "月付",
+              "months": 1,
+              "price": 300,
+              "currency": "CNY",
+              "priceCNY": 300,
+              "trafficGB": 1024,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            },
+            {
+              "label": "季付",
+              "months": 3,
+              "price": 870,
+              "currency": "CNY",
+              "priceCNY": 870,
+              "trafficGB": 1024,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            }
+          ],
+          "details": [
+            "独享家宽出口，带宽100Mbps，1出口/3入口，无其他节点",
+            "下单后发工单部署",
+            "2026-12-29 登录官网商店直读"
+          ],
+          "sourceUrl": "https://miaona.app/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "未公开"
+        },
+        {
+          "name": "纯净家宽（非独享·AI解锁）500GB/月",
+          "cycles": [
+            {
               "label": "月付",
               "months": 1,
               "price": 160,
+              "currency": "CNY",
               "priceCNY": 160,
               "trafficGB": 500,
-              "trafficPeriod": "每月",
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            },
+            {
+              "label": "季付",
+              "months": 3,
+              "price": 450,
+              "currency": "CNY",
+              "priceCNY": 450,
+              "trafficGB": 500,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             }
           ],
           "details": [
             "非独享家宽，主打 AI 解锁",
-            "带宽 100Mbps",
-            "下单后发工单开通"
+            "带宽 100Mbps，1出口/3入口",
+            "下单后发工单部署",
+            "2026-12-29 登录官网商店直读"
           ],
-          "deviceLimit": "未公开",
-          "name": "纯净家宽",
-          "sourceUrl": "https://www.hq.al/p/miaona/",
-          "verifiedAt": "2026-12-29"
+          "sourceUrl": "https://miaona.app/#/plan",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "未公开"
         }
       ],
       "announcement": {
@@ -3933,7 +4178,7 @@
       "intro": "专线+中转机场，自研 iOS/Android 客户端（Doggygo VPN）配 AnyTLS/Hysteria2 等协议，也支持 Clash Verge 等第三方订阅；后台节点总览 30 城 384 台服务器（2026-09 核查），标准档限速 100M、高级起不限速高速专线。注册强制邀请码，不支持退款。",
       "packages": [
         {
-          "name": "标准套餐",
+          "name": "基础套餐（原标准套餐）",
           "cycles": [
             {
               "label": null,
@@ -4132,17 +4377,18 @@
         "sourceUrl": "https://jichangtuijian1.com/pianyijichang/gougoujiasu"
       },
       "contacts": {
-        "telegramChannel": "https://t.me/+LJ6NVMVM148xYjcx",
-        "telegramChannelLabel": "狗狗加速通知频道（邀请链接，无公开 @ 名称）",
-        "telegramGroup": null,
-        "email": null,
+        "telegramChannel": "https://t.me/doggygo6",
+        "telegramChannelLabel": "@doggygo6",
+        "telegramGroup": "https://t.me/doggygo6_group",
+        "email": "doggygo6@gmail.com",
         "backupUrls": [
           "https://dog.dg6.me",
           "https://doggygo.xyz",
           "https://bitbucket.org/doggygo/url"
         ],
         "support": null,
-        "note": "TG 频道链接取自官网首页「TG频道」入口（2026-12-29 核实为狗狗加速通知频道）；官方群组与公开邮箱未核实到，不列非官方渠道。客服为官网在线客服/工单；团队档需加微信一对一咨询，微信号未在官网核实到故不列。bitbucket.org/doggygo/url 为官方防失联页，列永久网址狗狗加速.com（官方标注已被墙）、当前网址 dog.dg6.me、备用 doggygo.xyz 与任意字符.dg6.me；第三方 2026-09-16 实测四址国内均被 DNS 污染打不开，国内可用入口以官方频道公布为准。"
+        "note": "TG 频道链接取自官网首页「TG频道」入口（2026-12-29 核实为狗狗加速通知频道）；官方群组与公开邮箱未核实到，不列非官方渠道。客服为官网在线客服/工单；团队档需加微信一对一咨询，微信号未在官网核实到故不列。bitbucket.org/doggygo/url 为官方防失联页，列永久网址狗狗加速.com（官方标注已被墙）、当前网址 dog.dg6.me、备用 doggygo.xyz 与任意字符.dg6.me；第三方 2026-09-16 实测四址国内均被 DNS 污染打不开，国内可用入口以官方频道公布为准。",
+        "telegramGroupLabel": "@doggygo6_group"
       },
       "verifiedAt": "2026-12-29"
     },
@@ -4155,446 +4401,167 @@
       "foundedDate": "2022-07-31",
       "predecessor": null,
       "entitySince": null,
-      "intro": "IEPL/IPLC 专线机场，170+ 节点含 29 地家宽，另有新疆优化套餐；AnyTLS 协议，支持官方与第三方客户端。",
+      "intro": "IEPL专线机场，100+节点覆盖30+国家，官网公开月付¥10起；另有一次性流量包。",
       "packages": [
         {
-          "name": "Premium 50G",
+          "name": "Lite",
           "cycles": [
             {
-              "label": null,
-              "months": 12,
-              "price": 155,
+              "label": "月付",
+              "months": 1,
+              "price": 10,
               "currency": "CNY",
-              "priceCNY": 155,
+              "priceCNY": 10,
               "trafficGB": 50,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
+              "trafficPeriod": "每月"
             }
           ],
           "details": [
-            "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
-            "AnyTLS 协议，官方客户端与第三方客户端",
-            "流量每月按账单日重置"
+            "100+节点、30+国家，IEPL/付费对等互联",
+            "流媒体/AI解锁，4K",
+            "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
           ],
-          "sourceUrl": "https://jichangpick.biz/reviews/mesl",
+          "sourceUrl": "https://mesl.cloud/#plans",
           "verifiedAt": "2026-12-29",
-          "deviceLimit": "5 台设备"
+          "deviceLimit": "3 台设备"
         },
         {
-          "name": "Premium 100G",
+          "name": "Standard",
           "cycles": [
             {
-              "label": null,
-              "months": 3,
-              "price": 72,
+              "label": "月付",
+              "months": 1,
+              "price": 18,
               "currency": "CNY",
-              "priceCNY": 72,
+              "priceCNY": 18,
               "trafficGB": 100,
               "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
+              "trafficPeriod": "每月"
+            }
+          ],
+          "details": [
+            "100+节点、30+国家，IEPL/付费对等互联",
+            "流媒体/AI解锁，4K",
+            "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
+          ],
+          "sourceUrl": "https://mesl.cloud/#plans",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "3 台设备"
+        },
+        {
+          "name": "Pro",
+          "cycles": [
             {
-              "label": null,
-              "months": 6,
-              "price": 142,
+              "label": "月付",
+              "months": 1,
+              "price": 28,
               "currency": "CNY",
-              "priceCNY": 142,
+              "priceCNY": 28,
+              "trafficGB": 200,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            }
+          ],
+          "details": [
+            "100+节点、30+国家，IEPL/付费对等互联",
+            "流媒体/AI解锁，4K",
+            "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
+          ],
+          "sourceUrl": "https://mesl.cloud/#plans",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "5 台设备"
+        },
+        {
+          "name": "Max",
+          "cycles": [
+            {
+              "label": "月付",
+              "months": 1,
+              "price": 48,
+              "currency": "CNY",
+              "priceCNY": 48,
+              "trafficGB": 400,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            }
+          ],
+          "details": [
+            "100+节点、30+国家，IEPL/付费对等互联",
+            "流媒体/AI解锁，4K",
+            "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
+          ],
+          "sourceUrl": "https://mesl.cloud/#plans",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "5 台设备"
+        },
+        {
+          "name": "Ultra",
+          "cycles": [
+            {
+              "label": "月付",
+              "months": 1,
+              "price": 88,
+              "currency": "CNY",
+              "priceCNY": 88,
+              "trafficGB": 1000,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            }
+          ],
+          "details": [
+            "100+节点、30+国家，IEPL/付费对等互联",
+            "流媒体/AI解锁，4K",
+            "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
+          ],
+          "sourceUrl": "https://mesl.cloud/#plans",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "10 台设备"
+        },
+        {
+          "name": "Infinity",
+          "cycles": [
+            {
+              "label": "月付",
+              "months": 1,
+              "price": 168,
+              "currency": "CNY",
+              "priceCNY": 168,
+              "trafficGB": 2500,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            }
+          ],
+          "details": [
+            "100+节点、30+国家，IEPL/付费对等互联",
+            "流媒体/AI解锁，4K",
+            "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
+          ],
+          "sourceUrl": "https://mesl.cloud/#plans",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "10 台设备"
+        },
+        {
+          "name": "One-time pack 一次性流量包",
+          "cycles": [
+            {
+              "label": "365天",
+              "months": 12,
+              "price": 40,
+              "currency": "CNY",
+              "priceCNY": 40,
               "trafficGB": 100,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 12,
-              "price": 256,
-              "currency": "CNY",
-              "priceCNY": 256,
-              "trafficGB": 100,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
+              "trafficScope": "total",
+              "trafficPeriod": "365天共"
             }
           ],
           "details": [
-            "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
-            "AnyTLS 协议，官方客户端与第三方客户端",
-            "流量每月按账单日重置"
+            "100GB，365天有效，不按月重置",
+            "2026-12-29 官网公开定价页直读"
           ],
-          "sourceUrl": "https://jichangpick.biz/reviews/mesl",
+          "sourceUrl": "https://mesl.cloud/#plans",
           "verifiedAt": "2026-12-29",
-          "deviceLimit": "5 台设备"
-        },
-        {
-          "name": "Premium 200G",
-          "cycles": [
-            {
-              "label": null,
-              "months": 1,
-              "price": 50,
-              "currency": "CNY",
-              "priceCNY": 50,
-              "trafficGB": 200,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 3,
-              "price": 140,
-              "currency": "CNY",
-              "priceCNY": 140,
-              "trafficGB": 200,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 6,
-              "price": 256,
-              "currency": "CNY",
-              "priceCNY": 256,
-              "trafficGB": 200,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 12,
-              "price": 499,
-              "currency": "CNY",
-              "priceCNY": 499,
-              "trafficGB": 200,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            }
-          ],
-          "details": [
-            "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
-            "AnyTLS 协议，官方客户端与第三方客户端",
-            "流量每月按账单日重置"
-          ],
-          "sourceUrl": "https://jichangpick.biz/reviews/mesl",
-          "verifiedAt": "2026-12-29",
-          "deviceLimit": "5 台设备"
-        },
-        {
-          "name": "Premium 300G",
-          "cycles": [
-            {
-              "label": null,
-              "months": 1,
-              "price": 70,
-              "currency": "CNY",
-              "priceCNY": 70,
-              "trafficGB": 300,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 3,
-              "price": 205,
-              "currency": "CNY",
-              "priceCNY": 205,
-              "trafficGB": 300,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 6,
-              "price": 380,
-              "currency": "CNY",
-              "priceCNY": 380,
-              "trafficGB": 300,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 12,
-              "price": 760,
-              "currency": "CNY",
-              "priceCNY": 760,
-              "trafficGB": 300,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            }
-          ],
-          "details": [
-            "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
-            "AnyTLS 协议，官方客户端与第三方客户端",
-            "流量每月按账单日重置"
-          ],
-          "sourceUrl": "https://jichangpick.biz/reviews/mesl",
-          "verifiedAt": "2026-12-29",
-          "deviceLimit": "5 台设备"
-        },
-        {
-          "name": "Premium 500G",
-          "cycles": [
-            {
-              "label": null,
-              "months": 1,
-              "price": 110,
-              "currency": "CNY",
-              "priceCNY": 110,
-              "trafficGB": 500,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 3,
-              "price": 320,
-              "currency": "CNY",
-              "priceCNY": 320,
-              "trafficGB": 500,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 6,
-              "price": 630,
-              "currency": "CNY",
-              "priceCNY": 630,
-              "trafficGB": 500,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 12,
-              "price": 1200,
-              "currency": "CNY",
-              "priceCNY": 1200,
-              "trafficGB": 500,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            }
-          ],
-          "details": [
-            "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
-            "AnyTLS 协议，官方客户端与第三方客户端",
-            "流量每月按账单日重置"
-          ],
-          "sourceUrl": "https://jichangpick.biz/reviews/mesl",
-          "verifiedAt": "2026-12-29",
-          "deviceLimit": "5 台设备"
-        },
-        {
-          "name": "Premium 1024G",
-          "cycles": [
-            {
-              "label": null,
-              "months": 1,
-              "price": 210,
-              "currency": "CNY",
-              "priceCNY": 210,
-              "trafficGB": 1024,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 3,
-              "price": 610,
-              "currency": "CNY",
-              "priceCNY": 610,
-              "trafficGB": 1024,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 6,
-              "price": 1200,
-              "currency": "CNY",
-              "priceCNY": 1200,
-              "trafficGB": 1024,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 12,
-              "price": 2299,
-              "currency": "CNY",
-              "priceCNY": 2299,
-              "trafficGB": 1024,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            }
-          ],
-          "details": [
-            "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
-            "AnyTLS 协议，官方客户端与第三方客户端",
-            "流量每月按账单日重置"
-          ],
-          "sourceUrl": "https://jichangpick.biz/reviews/mesl",
-          "verifiedAt": "2026-12-29",
-          "deviceLimit": "5 台设备"
-        },
-        {
-          "name": "Premium Team",
-          "cycles": [
-            {
-              "label": null,
-              "months": 1,
-              "price": 599,
-              "currency": "CNY",
-              "priceCNY": 599,
-              "trafficGB": 3072,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 3,
-              "price": 1699,
-              "currency": "CNY",
-              "priceCNY": 1699,
-              "trafficGB": 3072,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 6,
-              "price": 3299,
-              "currency": "CNY",
-              "priceCNY": 3299,
-              "trafficGB": 3072,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 12,
-              "price": 6300,
-              "currency": "CNY",
-              "priceCNY": 6300,
-              "trafficGB": 3072,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            }
-          ],
-          "details": [
-            "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
-            "AnyTLS 协议，官方客户端与第三方客户端",
-            "流量每月按账单日重置"
-          ],
-          "sourceUrl": "https://jichangpick.biz/reviews/mesl",
-          "verifiedAt": "2026-12-29",
-          "deviceLimit": "20 台设备"
-        },
-        {
-          "name": "新疆优化 100G",
-          "cycles": [
-            {
-              "label": null,
-              "months": 1,
-              "price": 35,
-              "currency": "CNY",
-              "priceCNY": 35,
-              "trafficGB": 100,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 3,
-              "price": 95,
-              "currency": "CNY",
-              "priceCNY": 95,
-              "trafficGB": 100,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 6,
-              "price": 185,
-              "currency": "CNY",
-              "priceCNY": 185,
-              "trafficGB": 100,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 12,
-              "price": 365,
-              "currency": "CNY",
-              "priceCNY": 365,
-              "trafficGB": 100,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            }
-          ],
-          "details": [
-            "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
-            "AnyTLS 协议，官方客户端与第三方客户端",
-            "流量每月按账单日重置",
-            "新疆及受限地区优化"
-          ],
-          "sourceUrl": "https://jichangpick.biz/reviews/mesl",
-          "verifiedAt": "2026-12-29",
-          "deviceLimit": "5 台设备"
-        },
-        {
-          "name": "新疆优化 200G",
-          "cycles": [
-            {
-              "label": null,
-              "months": 1,
-              "price": 60,
-              "currency": "CNY",
-              "priceCNY": 60,
-              "trafficGB": 200,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 3,
-              "price": 165,
-              "currency": "CNY",
-              "priceCNY": 165,
-              "trafficGB": 200,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 6,
-              "price": 315,
-              "currency": "CNY",
-              "priceCNY": 315,
-              "trafficGB": 200,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            },
-            {
-              "label": null,
-              "months": 12,
-              "price": 600,
-              "currency": "CNY",
-              "priceCNY": 600,
-              "trafficGB": 200,
-              "trafficScope": "monthly",
-              "trafficPeriod": "每月按账单日重置"
-            }
-          ],
-          "details": [
-            "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
-            "AnyTLS 协议，官方客户端与第三方客户端",
-            "流量每月按账单日重置",
-            "新疆及受限地区优化"
-          ],
-          "sourceUrl": "https://jichangpick.biz/reviews/mesl",
-          "verifiedAt": "2026-12-29",
-          "deviceLimit": "5 台设备"
+          "deviceLimit": "未公开"
         }
       ],
       "announcement": {
@@ -4604,14 +4571,17 @@
         "url": "https://vpsvane.com/en/reviews/mesl-airport-review/"
       },
       "contacts": {
-        "telegramChannel": null,
+        "telegramChannel": "https://t.me/meslcloud",
+        "telegramChannelLabel": "@meslcloud",
         "telegramGroup": null,
-        "email": "support@meslcloud.com",
+        "email": "support@mesl.cloud",
         "backupUrls": [
-          "https://getmesl.com"
+          "https://getmesl.com",
+          "https://console.meslcloud.net",
+          "https://help.mesl.cloud"
         ],
         "support": null,
-        "note": "2023-09 已宣布退出 Telegram 并关闭频道群组；发布页 getmesl.com，面板 mesl.cloud。任务所给 makemesl.com 为 2026-01 注册的新域名。 客服为官网工单/邮件。"
+        "note": "2026-12-29 官网明示：邮箱 support@mesl.cloud、Telegram @meslcloud、帮助中心 help.mesl.cloud、控制台 console.meslcloud.net。客服为官网工单/邮件。"
       },
       "verifiedAt": "2026-12-29"
     },
@@ -4626,6 +4596,30 @@
       "entitySince": null,
       "intro": "2020年底开业的老机场，机场主在加拿大，同时卖国内出国与海外回国两类套餐，节点国家多、有官方客户端；入口域名多且国内多被污染，退款暂停。",
       "packages": [
+        {
+          "name": "探囊（出国·接近售罄）",
+          "cycles": [
+            {
+              "label": "月付",
+              "months": 1,
+              "price": 18,
+              "currency": "CNY",
+              "priceCNY": 18,
+              "trafficGB": 50,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            }
+          ],
+          "details": [
+            "5台设备",
+            "13个地区",
+            "商店标注 ALMOST SOLD OUT（接近售罄）",
+            "2026-12-29 登录官网商店直读（多周期仅标折扣百分比，长周期确切价以结算页为准）"
+          ],
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "5 台设备"
+        },
         {
           "name": "轻风（出国）",
           "cycles": [
@@ -4679,7 +4673,7 @@
             "支付另收手续费（按通道3%~15%，2026-09第三方记载）",
             "仅美日新台港韩、30+节点、无家宽"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -4726,7 +4720,7 @@
             "支付另收手续费（按通道3%~15%，2026-09第三方记载）",
             "仅美日新台港韩、30+节点、无家宽"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -4784,7 +4778,7 @@
             "80+国家、100+节点（套餐说明口径）",
             "三网优化、IX隧道中转"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -4822,7 +4816,7 @@
             "80+国家、100+节点（套餐说明口径）",
             "三网优化、IX隧道中转"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -4850,7 +4844,7 @@
             "80+国家、100+节点（套餐说明口径）",
             "三网优化、IX隧道中转"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -4878,7 +4872,7 @@
             "仅美日新台港韩、30+节点、无家宽",
             "限量、售完即止、仅节假日开放（2026-12-08结算页仍可选年付）"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -4906,7 +4900,7 @@
             "仅美日新台港韩、30+节点、无家宽",
             "限量、售完即止、仅节假日开放（2026-12-08结算页仍可选年付）"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -4933,7 +4927,7 @@
             "支付另收手续费（按通道3%~15%，2026-09第三方记载）",
             "一年总量包"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -4946,7 +4940,7 @@
               "price": 500,
               "currency": "CNY",
               "priceCNY": 500,
-              "trafficGB": 500,
+              "trafficGB": 600,
               "trafficScope": "total",
               "trafficPeriod": "说明写一年共500GB、每月不重置、一年过期；结算页显示600GB/每月，两处不一致"
             }
@@ -4961,7 +4955,7 @@
             "一年总量包",
             "流量口径说明与结算页不一致，见trafficPeriod"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -5017,7 +5011,7 @@
             "流量每月重置",
             "退款暂停"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -5063,7 +5057,7 @@
             "流量每月重置",
             "退款暂停"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -5109,7 +5103,7 @@
             "流量每月重置",
             "退款暂停"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -5135,7 +5129,7 @@
             "流量每月重置",
             "退款暂停"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -5161,7 +5155,31 @@
             "流量每月重置",
             "退款暂停"
           ],
-          "sourceUrl": "https://airportvpn.top/posts/ednovas-review/",
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "5 台设备"
+        },
+        {
+          "name": "窥（出国·售罄）",
+          "cycles": [
+            {
+              "label": "月付",
+              "months": 1,
+              "price": 10,
+              "currency": "CNY",
+              "priceCNY": 10,
+              "trafficGB": 25,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
+            }
+          ],
+          "details": [
+            "5台设备",
+            "13个地区",
+            "商店标注 SOLD OUT（售罄）",
+            "2026-12-29 登录官网商店直读"
+          ],
+          "sourceUrl": "https://www.ednovas.org/#/stage/buysubs",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         }
@@ -5173,8 +5191,8 @@
         "url": "https://t.me/s/ednovasyun1"
       },
       "contacts": {
-        "telegramChannel": "https://t.me/ednovasyun1",
-        "telegramGroup": "https://t.me/ednovasyun",
+        "telegramChannel": "https://t.me/ednovasnews",
+        "telegramGroup": "https://t.me/ednovaschat",
         "email": null,
         "backupUrls": [
           "https://domain.wmzcy.com",
@@ -5185,7 +5203,9 @@
           "https://domain.ednovas.blog"
         ],
         "support": null,
-        "note": "国内直连入口与联系方式见2026-09第三方逐个实测；另有二十多个后台域名国内多被DNS污染。公开邮箱未核实到。客服：Telegram私聊机场主 @ednovas / 工单"
+        "note": "国内直连入口与联系方式见2026-09第三方逐个实测；另有二十多个后台域名国内多被DNS污染。公开邮箱未核实到。客服：Telegram私聊机场主 @ednovas / 工单",
+        "telegramChannelLabel": "@ednovasnews",
+        "telegramGroupLabel": "@ednovaschat"
       },
       "verifiedAt": "2026-12-29"
     },
@@ -5204,51 +5224,55 @@
           "name": "小包",
           "cycles": [
             {
-              "label": null,
+              "label": "季付",
               "months": 3,
-              "price": 66,
+              "price": 110,
               "currency": "CNY",
-              "priceCNY": 66,
+              "priceCNY": 110,
               "trafficGB": 100,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "半年付",
               "months": 6,
-              "price": 125.4,
+              "price": 198,
               "currency": "CNY",
-              "priceCNY": 125.4,
+              "priceCNY": 198,
               "trafficGB": 100,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "年付",
               "months": 12,
-              "price": 237.6,
+              "price": 396,
               "currency": "CNY",
-              "priceCNY": 237.6,
+              "priceCNY": 396,
               "trafficGB": 100,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "两年付",
               "months": 24,
-              "price": 448.8,
+              "price": 792,
               "currency": "CNY",
-              "priceCNY": 448.8,
+              "priceCNY": 792,
               "trafficGB": 100,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             }
           ],
           "details": [
             "同时在线 5 台设备",
             "流量每月重置",
-            "IEPL 专线；2026-09-13 起默认订阅只含 VLESS 节点",
-            "半年付 95 折码 BYG05OFFHA、年付 9 折码 BYG10OFFAN、两年付 85 折码 BYG15OFFTY，须在结账页手动输入（本页半年/年/两年价为输码后价）",
-            "不支持试用、不支持退款",
-            "更新订阅时不要开代理"
+            "IEPL 专线，76+国家/103+节点，Shadowsocks协议",
+            "优惠码：半年付95折 BYG05OFFHA、年付9折 BYG10OFFAN、两年付85折 BYG15OFFTY（须结账手动输入，本页为输码前价）",
+            "不支持退款；新疆地区不建议购买",
+            "2026-12-29 登录官网商店直读"
           ],
-          "sourceUrl": "https://www.bygcloud.com",
+          "sourceUrl": "https://www.bygcloud.com/store",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -5256,51 +5280,55 @@
           "name": "中包",
           "cycles": [
             {
-              "label": null,
+              "label": "季付",
               "months": 3,
-              "price": 126,
+              "price": 210,
               "currency": "CNY",
-              "priceCNY": 126,
+              "priceCNY": 210,
               "trafficGB": 250,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "半年付",
               "months": 6,
-              "price": 239.4,
+              "price": 378,
               "currency": "CNY",
-              "priceCNY": 239.4,
+              "priceCNY": 378,
               "trafficGB": 250,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "年付",
               "months": 12,
-              "price": 453.6,
+              "price": 756,
               "currency": "CNY",
-              "priceCNY": 453.6,
+              "priceCNY": 756,
               "trafficGB": 250,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "两年付",
               "months": 24,
-              "price": 856.8,
+              "price": 1512,
               "currency": "CNY",
-              "priceCNY": 856.8,
+              "priceCNY": 1512,
               "trafficGB": 250,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             }
           ],
           "details": [
             "同时在线 5 台设备",
             "流量每月重置",
-            "IEPL 专线；2026-09-13 起默认订阅只含 VLESS 节点",
-            "半年付 95 折码 BYG05OFFHA、年付 9 折码 BYG10OFFAN、两年付 85 折码 BYG15OFFTY，须在结账页手动输入（本页半年/年/两年价为输码后价）",
-            "不支持试用、不支持退款",
-            "更新订阅时不要开代理"
+            "IEPL 专线，76+国家/103+节点，Shadowsocks协议",
+            "优惠码：半年付95折 BYG05OFFHA、年付9折 BYG10OFFAN、两年付85折 BYG15OFFTY（须结账手动输入，本页为输码前价）",
+            "不支持退款；新疆地区不建议购买",
+            "2026-12-29 登录官网商店直读"
           ],
-          "sourceUrl": "https://www.bygcloud.com",
+          "sourceUrl": "https://www.bygcloud.com/store",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -5308,51 +5336,55 @@
           "name": "大包",
           "cycles": [
             {
-              "label": null,
+              "label": "季付",
               "months": 3,
-              "price": 156,
+              "price": 261,
               "currency": "CNY",
-              "priceCNY": 156,
+              "priceCNY": 261,
               "trafficGB": 400,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "半年付",
               "months": 6,
-              "price": 296.4,
+              "price": 470,
               "currency": "CNY",
-              "priceCNY": 296.4,
+              "priceCNY": 470,
               "trafficGB": 400,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "年付",
               "months": 12,
-              "price": 561.6,
+              "price": 940,
               "currency": "CNY",
-              "priceCNY": 561.6,
+              "priceCNY": 940,
               "trafficGB": 400,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "两年付",
               "months": 24,
-              "price": 1060.8,
+              "price": 1880,
               "currency": "CNY",
-              "priceCNY": 1060.8,
+              "priceCNY": 1880,
               "trafficGB": 400,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             }
           ],
           "details": [
             "同时在线 5 台设备",
             "流量每月重置",
-            "IEPL 专线；2026-09-13 起默认订阅只含 VLESS 节点",
-            "半年付 95 折码 BYG05OFFHA、年付 9 折码 BYG10OFFAN、两年付 85 折码 BYG15OFFTY，须在结账页手动输入（本页半年/年/两年价为输码后价）",
-            "不支持试用、不支持退款",
-            "更新订阅时不要开代理"
+            "IEPL 专线，76+国家/103+节点，Shadowsocks协议",
+            "优惠码：半年付95折 BYG05OFFHA、年付9折 BYG10OFFAN、两年付85折 BYG15OFFTY（须结账手动输入，本页为输码前价）",
+            "不支持退款；新疆地区不建议购买",
+            "2026-12-29 登录官网商店直读"
           ],
-          "sourceUrl": "https://www.bygcloud.com",
+          "sourceUrl": "https://www.bygcloud.com/store",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -5360,51 +5392,55 @@
           "name": "超大包",
           "cycles": [
             {
-              "label": null,
+              "label": "季付",
               "months": 3,
-              "price": 216,
+              "price": 361,
               "currency": "CNY",
-              "priceCNY": 216,
+              "priceCNY": 361,
               "trafficGB": 750,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "半年付",
               "months": 6,
-              "price": 410.4,
+              "price": 650,
               "currency": "CNY",
-              "priceCNY": 410.4,
+              "priceCNY": 650,
               "trafficGB": 750,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "年付",
               "months": 12,
-              "price": 777.6,
+              "price": 1300,
               "currency": "CNY",
-              "priceCNY": 777.6,
+              "priceCNY": 1300,
               "trafficGB": 750,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "两年付",
               "months": 24,
-              "price": 1468.8,
+              "price": 2600,
               "currency": "CNY",
-              "priceCNY": 1468.8,
+              "priceCNY": 2600,
               "trafficGB": 750,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             }
           ],
           "details": [
             "同时在线 5 台设备",
             "流量每月重置",
-            "IEPL 专线；2026-09-13 起默认订阅只含 VLESS 节点",
-            "半年付 95 折码 BYG05OFFHA、年付 9 折码 BYG10OFFAN、两年付 85 折码 BYG15OFFTY，须在结账页手动输入（本页半年/年/两年价为输码后价）",
-            "不支持试用、不支持退款",
-            "更新订阅时不要开代理"
+            "IEPL 专线，76+国家/103+节点，Shadowsocks协议",
+            "优惠码：半年付95折 BYG05OFFHA、年付9折 BYG10OFFAN、两年付85折 BYG15OFFTY（须结账手动输入，本页为输码前价）",
+            "不支持退款；新疆地区不建议购买",
+            "2026-12-29 登录官网商店直读"
           ],
-          "sourceUrl": "https://www.bygcloud.com",
+          "sourceUrl": "https://www.bygcloud.com/store",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -5412,51 +5448,55 @@
           "name": "不差钱",
           "cycles": [
             {
-              "label": null,
+              "label": "季付",
               "months": 3,
-              "price": 231,
+              "price": 388,
               "currency": "CNY",
-              "priceCNY": 231,
+              "priceCNY": 388,
               "trafficGB": 900,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "半年付",
               "months": 6,
-              "price": 438.9,
+              "price": 698,
               "currency": "CNY",
-              "priceCNY": 438.9,
+              "priceCNY": 698,
               "trafficGB": 900,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "年付",
               "months": 12,
-              "price": 831.6,
+              "price": 1396,
               "currency": "CNY",
-              "priceCNY": 831.6,
+              "priceCNY": 1396,
               "trafficGB": 900,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             },
             {
-              "label": null,
+              "label": "两年付",
               "months": 24,
-              "price": 1570.8,
+              "price": 2792,
               "currency": "CNY",
-              "priceCNY": 1570.8,
+              "priceCNY": 2792,
               "trafficGB": 900,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             }
           ],
           "details": [
             "同时在线 5 台设备",
             "流量每月重置",
-            "IEPL 专线；2026-09-13 起默认订阅只含 VLESS 节点",
-            "半年付 95 折码 BYG05OFFHA、年付 9 折码 BYG10OFFAN、两年付 85 折码 BYG15OFFTY，须在结账页手动输入（本页半年/年/两年价为输码后价）",
-            "不支持试用、不支持退款",
-            "更新订阅时不要开代理"
+            "IEPL 专线，76+国家/103+节点，Shadowsocks协议",
+            "优惠码：半年付95折 BYG05OFFHA、年付9折 BYG10OFFAN、两年付85折 BYG15OFFTY（须结账手动输入，本页为输码前价）",
+            "不支持退款；新疆地区不建议购买",
+            "2026-12-29 登录官网商店直读"
           ],
-          "sourceUrl": "https://www.bygcloud.com",
+          "sourceUrl": "https://www.bygcloud.com/store",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -5464,21 +5504,23 @@
           "name": "旗舰包",
           "cycles": [
             {
-              "label": null,
+              "label": "年付",
               "months": 12,
-              "price": 2500,
+              "price": 3750,
               "currency": "CNY",
-              "priceCNY": 2500,
+              "priceCNY": 3750,
               "trafficGB": 2500,
-              "trafficScope": "monthly"
+              "trafficScope": "monthly",
+              "trafficPeriod": "每月"
             }
           ],
           "details": [
             "同时在线 10 台设备",
             "流量每月重置",
-            "仅年付"
+            "商店各周期页签均显示¥3750（两年页签¥7500），按年付列示，下单前以结算页为准",
+            "2026-12-29 登录官网商店直读"
           ],
-          "sourceUrl": "https://www.bygcloud.com",
+          "sourceUrl": "https://www.bygcloud.com/store",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "10 台设备"
         },
@@ -5488,18 +5530,19 @@
             {
               "label": "两年流量包",
               "months": 24,
-              "price": 250,
+              "price": 375,
               "currency": "CNY",
-              "priceCNY": 250,
+              "priceCNY": 375,
               "trafficGB": 500,
-              "trafficScope": "total"
+              "trafficScope": "total",
+              "trafficPeriod": "两年共"
             }
           ],
           "details": [
             "两年内共 500GB，不按月重置",
-            "不能用优惠码"
+            "2026-12-29 登录官网商店直读（商店页签文案另有“半年共”字样，下单前以结算页为准）"
           ],
-          "sourceUrl": "https://www.bygcloud.com",
+          "sourceUrl": "https://www.bygcloud.com/store",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -5509,18 +5552,19 @@
             {
               "label": "两年流量包",
               "months": 24,
-              "price": 400,
+              "price": 600,
               "currency": "CNY",
-              "priceCNY": 400,
+              "priceCNY": 600,
               "trafficGB": 1000,
-              "trafficScope": "total"
+              "trafficScope": "total",
+              "trafficPeriod": "两年共"
             }
           ],
           "details": [
             "两年内共 1000GB，不按月重置",
-            "不能用优惠码"
+            "2026-12-29 登录官网商店直读（商店页签文案另有“半年共”字样，下单前以结算页为准）"
           ],
-          "sourceUrl": "https://www.bygcloud.com",
+          "sourceUrl": "https://www.bygcloud.com/store",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         }
@@ -5611,7 +5655,7 @@
             "不限本人设备，禁止共享账号与订阅",
             "第三方客户端更新订阅前需在用户首页激活订阅（10 分钟有效）"
           ],
-          "sourceUrl": "https://www.webitz.net",
+          "sourceUrl": "https://enf.webitz.net/#/plan",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -5630,36 +5674,36 @@
             {
               "label": null,
               "months": 6,
-              "price": 229.99,
+              "price": 219.99,
               "currency": "CNY",
-              "priceCNY": 229.99,
+              "priceCNY": 219.99,
               "trafficGB": 400,
               "trafficScope": "monthly"
             },
             {
               "label": null,
               "months": 12,
-              "price": 429.99,
+              "price": 419.99,
               "currency": "CNY",
-              "priceCNY": 429.99,
+              "priceCNY": 419.99,
               "trafficGB": 400,
               "trafficScope": "monthly"
             },
             {
               "label": null,
               "months": 24,
-              "price": 764.99,
+              "price": 759.99,
               "currency": "CNY",
-              "priceCNY": 764.99,
+              "priceCNY": 759.99,
               "trafficGB": 400,
               "trafficScope": "monthly"
             },
             {
               "label": null,
               "months": 36,
-              "price": 999.99,
+              "price": 1019.99,
               "currency": "CNY",
-              "priceCNY": 999.99,
+              "priceCNY": 1019.99,
               "trafficGB": 400,
               "trafficScope": "monthly"
             }
@@ -5670,7 +5714,7 @@
             "流量每月重置",
             "不限本人设备，禁止共享账号与订阅"
           ],
-          "sourceUrl": "https://www.webitz.net",
+          "sourceUrl": "https://enf.webitz.net/#/plan",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         },
@@ -5729,7 +5773,7 @@
             "流量每月重置",
             "不限本人设备，禁止共享账号与订阅"
           ],
-          "sourceUrl": "https://www.webitz.net",
+          "sourceUrl": "https://enf.webitz.net/#/plan",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         }
@@ -6590,7 +6634,7 @@
             "附Emby影视库（需客户端+非中国IP）",
             "自家客户端一键连接"
           ],
-          "sourceUrl": "https://jichangtuijian1.com/iplc/cherryvpn",
+          "sourceUrl": "https://cherryvpn.net/#/shop",
           "verifiedAt": "2026-12-29"
         },
         {
@@ -6602,7 +6646,7 @@
               "price": 28,
               "currency": "CNY",
               "priceCNY": 28,
-              "trafficGB": 300,
+              "trafficGB": 500,
               "trafficScope": "monthly",
               "trafficPeriod": "每月重置"
             },
@@ -6612,7 +6656,7 @@
               "price": 90,
               "currency": "CNY",
               "priceCNY": 90,
-              "trafficGB": 300,
+              "trafficGB": 500,
               "trafficScope": "monthly",
               "trafficPeriod": "每月重置"
             },
@@ -6622,7 +6666,7 @@
               "price": 288,
               "currency": "CNY",
               "priceCNY": 288,
-              "trafficGB": 300,
+              "trafficGB": 500,
               "trafficScope": "monthly",
               "trafficPeriod": "每月重置"
             }
@@ -6635,7 +6679,7 @@
             "季付比月付×3还贵，建议月付或年付",
             "附Emby影视库（需客户端+非中国IP）"
           ],
-          "sourceUrl": "https://jichangtuijian1.com/iplc/cherryvpn",
+          "sourceUrl": "https://cherryvpn.net/#/shop",
           "verifiedAt": "2026-12-29"
         },
         {
@@ -6647,17 +6691,17 @@
               "price": 40,
               "currency": "CNY",
               "priceCNY": 40,
-              "trafficGB": 450,
+              "trafficGB": 1000,
               "trafficScope": "monthly",
               "trafficPeriod": "每月重置"
             },
             {
               "label": "季付",
               "months": 3,
-              "price": 121,
+              "price": 114,
               "currency": "CNY",
-              "priceCNY": 121,
-              "trafficGB": 450,
+              "priceCNY": 114,
+              "trafficGB": 1000,
               "trafficScope": "monthly",
               "trafficPeriod": "每月重置"
             },
@@ -6667,7 +6711,7 @@
               "price": 432,
               "currency": "CNY",
               "priceCNY": 432,
-              "trafficGB": 450,
+              "trafficGB": 1000,
               "trafficScope": "monthly",
               "trafficPeriod": "每月重置"
             }
@@ -6679,7 +6723,7 @@
             "节点全1倍率，最高1500Mbps，不限设备",
             "附Emby影视库（需客户端+非中国IP）"
           ],
-          "sourceUrl": "https://jichangtuijian1.com/iplc/cherryvpn",
+          "sourceUrl": "https://cherryvpn.net/#/shop",
           "verifiedAt": "2026-12-29"
         }
       ],
@@ -6923,7 +6967,7 @@
         "telegramChannel": "https://t.me/mielink",
         "telegramChannelLabel": "@mielink",
         "telegramGroup": null,
-        "email": null,
+        "email": "contact@mielink.me",
         "backupUrls": [
           "https://www.mielink.net",
           "https://gomie.link",
@@ -6946,27 +6990,70 @@
       "intro": "科技熊工作室的 IEPL 专线机场，专线加海外中转备线双链路，钻石档起含 AI/流媒体解锁专线；新用户有 ¥1 一天试用，套餐流量每 30 天重置。",
       "packages": [
         {
+          "name": "试用会员",
+          "cycles": [
+            {
+              "label": "1天",
+              "months": 0.0333,
+              "price": 1,
+              "currency": "CNY",
+              "priceCNY": 1,
+              "trafficGB": 2,
+              "trafficScope": "total",
+              "trafficPeriod": "1天共"
+            }
+          ],
+          "details": [
+            "1天2GB，到期清零",
+            "最多1个IP，20Mbps",
+            "2026-12-29 登录官网商店直读"
+          ],
+          "sourceUrl": "https://kjx.club/user/shop",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "1 个 IP"
+        },
+        {
           "name": "白金会员",
           "cycles": [
             {
               "label": "30天",
-              "months": 1,
+              "months": 1.0,
               "price": 34.99,
               "currency": "CNY",
               "priceCNY": 34.99,
               "trafficGB": 140,
               "trafficScope": "monthly",
-              "trafficPeriod": "30天重置"
+              "trafficPeriod": "每30天重置"
+            },
+            {
+              "label": "90天",
+              "months": 3.0,
+              "price": 101.97,
+              "currency": "CNY",
+              "priceCNY": 101.97,
+              "trafficGB": 140,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每30天重置"
+            },
+            {
+              "label": "180天",
+              "months": 6.0,
+              "price": 191.94,
+              "currency": "CNY",
+              "priceCNY": 191.94,
+              "trafficGB": 140,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每30天重置"
             },
             {
               "label": "360天",
-              "months": 12,
+              "months": 12.0,
               "price": 359.88,
               "currency": "CNY",
               "priceCNY": 359.88,
               "trafficGB": 140,
               "trafficScope": "monthly",
-              "trafficPeriod": "30天重置"
+              "trafficPeriod": "每30天重置"
             }
           ],
           "details": [
@@ -6975,7 +7062,7 @@
             "流量每 30 天重置，用完限速 1Mbps 不断网",
             "同档续购叠加时长；换档按比例折抵余额（降级扣 3%）"
           ],
-          "sourceUrl": "https://kejibear.cloud/",
+          "sourceUrl": "https://kjx.club/user/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "3 台设备"
         },
@@ -6984,23 +7071,43 @@
           "cycles": [
             {
               "label": "30天",
-              "months": 1,
+              "months": 1.0,
               "price": 49.99,
               "currency": "CNY",
               "priceCNY": 49.99,
               "trafficGB": 300,
               "trafficScope": "monthly",
-              "trafficPeriod": "30天重置"
+              "trafficPeriod": "每30天重置"
+            },
+            {
+              "label": "90天",
+              "months": 3.0,
+              "price": 143.97,
+              "currency": "CNY",
+              "priceCNY": 143.97,
+              "trafficGB": 300,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每30天重置"
+            },
+            {
+              "label": "180天",
+              "months": 6.0,
+              "price": 263.94,
+              "currency": "CNY",
+              "priceCNY": 263.94,
+              "trafficGB": 300,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每30天重置"
             },
             {
               "label": "360天",
-              "months": 12,
+              "months": 12.0,
               "price": 479.88,
               "currency": "CNY",
               "priceCNY": 479.88,
               "trafficGB": 300,
               "trafficScope": "monthly",
-              "trafficPeriod": "30天重置"
+              "trafficPeriod": "每30天重置"
             }
           ],
           "details": [
@@ -7009,7 +7116,7 @@
             "AI / 流媒体解锁专线，可加购独享 IP",
             "流量每 30 天重置，用完限速 1Mbps 不断网"
           ],
-          "sourceUrl": "https://kejibear.cloud/",
+          "sourceUrl": "https://kjx.club/user/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -7018,23 +7125,43 @@
           "cycles": [
             {
               "label": "30天",
-              "months": 1,
+              "months": 1.0,
               "price": 99.99,
               "currency": "CNY",
               "priceCNY": 99.99,
               "trafficGB": 2048,
               "trafficScope": "monthly",
-              "trafficPeriod": "30天重置"
+              "trafficPeriod": "每30天重置"
+            },
+            {
+              "label": "90天",
+              "months": 3.0,
+              "price": 269.97,
+              "currency": "CNY",
+              "priceCNY": 269.97,
+              "trafficGB": 2048,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每30天重置"
+            },
+            {
+              "label": "180天",
+              "months": 6.0,
+              "price": 479.94,
+              "currency": "CNY",
+              "priceCNY": 479.94,
+              "trafficGB": 2048,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每30天重置"
             },
             {
               "label": "360天",
-              "months": 12,
+              "months": 12.0,
               "price": 839.88,
               "currency": "CNY",
               "priceCNY": 839.88,
               "trafficGB": 2048,
               "trafficScope": "monthly",
-              "trafficPeriod": "30天重置"
+              "trafficPeriod": "每30天重置"
             }
           ],
           "details": [
@@ -7043,7 +7170,7 @@
             "AI / 流媒体解锁，赠流媒体会员",
             "流量每 30 天重置，用完限速 1Mbps 不断网"
           ],
-          "sourceUrl": "https://kejibear.cloud/",
+          "sourceUrl": "https://kjx.club/user/shop",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "8 台设备"
         }
@@ -7123,7 +7250,7 @@
             "禁 BT、迅雷等 P2P 下载及下载/传播版权内容，违规终止账号不补偿",
             "支持支付宝、微信支付及 USDT，付款后即时开通（官网）"
           ],
-          "sourceUrl": "https://order.yizhihongxing.org/",
+          "sourceUrl": "https://yizhihongxing.com/",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "5 台设备"
         },
@@ -7170,7 +7297,7 @@
             "禁 BT、迅雷等 P2P 下载及下载/传播版权内容，违规终止账号不补偿",
             "年付 ¥499/500G 每月/不限设备为官网首页现价；2 年 ¥899、3 年 ¥1198 为多家第三方 2026-09 面板核价与 2026-11/12 快照一致转述，下单以客户中心结算页为准"
           ],
-          "sourceUrl": "https://haiwanhelp.com/tuijian/yizhihongxing/",
+          "sourceUrl": "https://yizhihongxing.com/",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "不限设备"
         }
@@ -7389,7 +7516,7 @@
             "仅限个人使用，禁止分享和 BT 下载；设备台数官网未公开",
             "季付无折扣（月付×3），半年付月付×5，年付月付×8"
           ],
-          "sourceUrl": "https://jichangtuijian1.com/pianyijichang/agentneo",
+          "sourceUrl": "https://agentneo.tech/dashboard/plan",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -7444,7 +7571,7 @@
             "仅限个人使用，禁止分享和 BT 下载；设备台数官网未公开",
             "季付无折扣（月付×3），半年付月付×5，年付月付×8"
           ],
-          "sourceUrl": "https://jichangtuijian1.com/pianyijichang/agentneo",
+          "sourceUrl": "https://agentneo.tech/dashboard/plan",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -7499,7 +7626,7 @@
             "仅限个人使用，禁止分享和 BT 下载；设备台数官网未公开",
             "季付无折扣（月付×3），半年付月付×5，年付月付×8"
           ],
-          "sourceUrl": "https://jichangtuijian1.com/pianyijichang/agentneo",
+          "sourceUrl": "https://agentneo.tech/dashboard/plan",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         },
@@ -7554,7 +7681,7 @@
             "仅限个人使用，禁止分享和 BT 下载；设备台数官网未公开",
             "季付无折扣（月付×3），半年付月付×5，年付月付×8"
           ],
-          "sourceUrl": "https://jichangtuijian1.com/pianyijichang/agentneo",
+          "sourceUrl": "https://agentneo.tech/dashboard/plan",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "未公开"
         }
@@ -7675,7 +7802,7 @@
             "流量每31天重置，附加服务须搭配基础服务",
             "官网主站拦截代理IP（403），需关代理直连访问；已停手机号登录，改邮箱登录（第三方2026-12-29实测转述）"
           ],
-          "sourceUrl": "https://jichangtuijian1.com/iplc/nexitally",
+          "sourceUrl": "https://nxonearth.com/",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "2 台设备"
         },
@@ -7698,9 +7825,32 @@
             "独立500GB/31天，开放[Premium]节点",
             "日本/美国/韩国Anycast网络 + 中美金融专线"
           ],
-          "sourceUrl": "https://jichangtuijian1.com/iplc/nexitally",
+          "sourceUrl": "https://nxonearth.com/",
           "verifiedAt": "2026-12-29",
           "deviceLimit": "随基础服务（2 台，加Group Access后5台）"
+        },
+        {
+          "name": "Group Access（附加服务）",
+          "cycles": [
+            {
+              "label": "31天",
+              "months": 1.0333,
+              "price": 47.41,
+              "currency": "CNY",
+              "priceCNY": 47.41,
+              "trafficGB": 500,
+              "trafficScope": "monthly",
+              "trafficPeriod": "每31天"
+            }
+          ],
+          "details": [
+            "附加服务，不能单独购买，须先有基础服务",
+            "扩设备（基础2台，加Group Access后5台）",
+            "2026-12-29 官网公开页直读"
+          ],
+          "sourceUrl": "https://nxonearth.com/",
+          "verifiedAt": "2026-12-29",
+          "deviceLimit": "随基础服务（加后5台）"
         },
         {
           "name": "Business Access Lite",
