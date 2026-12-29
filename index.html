@@ -569,7 +569,11 @@ function flipPlans(card, mutate) {
   const b = before.get(card);
   const anchor = b.left - gridRect.left < 24 ? "left"
     : gridRect.right - b.right < 24 ? "right" : "center";
+  const hadFocus = card.contains(document.activeElement);
   mutate();
+  if (hadFocus && !card.contains(document.activeElement)) {
+    card.focus({preventScroll: true});
+  }
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   cards.forEach((el) => {
     const from = before.get(el);
