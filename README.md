@@ -11,30 +11,30 @@
 | 3 | oixCloud | 2018（前身 DlerCloud） | ¥20 起 | [oixcloud.com](https://oixcloud.com) |
 | 4 | CMYNetwork | 2019 | ¥40.13 起 | [www.cmynetwork.com](https://www.cmynetwork.com) |
 | 5 | Just My Socks | 2019 | ¥39.4 起 | [justmysocks.net](https://justmysocks.net) |
-| 6 | Miaona! | 2020 | ¥18 起 | [miaona.app](https://miaona.app) |
-| 7 | 大机场 | 2020 | ¥4.99 起 | [xn--mesr8b36x.com](https://xn--mesr8b36x.com) |
-| 8 | rancho（牧场物语） | 2021 | ¥68 起 | [mccloud.gay](https://mccloud.gay) |
-| 9 | MESL | 2022-07-31 | ¥35 起 | [mesl.cloud](https://mesl.cloud) |
-| 10 | EdNovas云 | 2020 | ¥30 起 | [www.ednovas.org](https://www.ednovas.org) |
-| 11 | 白月光 | 2021 | ¥66 起 | [www.bygcloud.com](https://www.bygcloud.com) |
-| 12 | Bitz Net | 2021 | ¥69.99 起 | [www.webitz.net](https://www.webitz.net) |
-| 13 | CitrusLab | 2021 | ¥12.9 起 | [cotota.app](https://cotota.app) |
-| 14 | EasyInternet | 2021 | ¥84 起 | [int52.com](https://int52.com) |
-| 15 | Godetia | 2021 | ¥25 起 | [ssltd.xyz](https://ssltd.xyz/) |
-| 16 | WgetCloud | 2021 | ¥297 起 | [wgetcloud.ltd](https://wgetcloud.ltd) |
-| 17 | Cherry Link | 2022-04-28 | ¥15 起 | [chyvpn.com](https://chyvpn.com) |
-| 18 | FTQ | 2022-10-03 | ¥29.99 起 | [wwa.ftquser.com](https://wwa.ftquser.com/) |
-| 19 | Mielink 羊圈 | 2020-03-02 | ¥40.13 起 | [mielink.com](https://mielink.com) |
-| 20 | 科技熊 | 2022-08-31 | ¥34.99 起 | [kjx.club](https://kjx.club) |
-| 21 | 一枝红杏 | 2015-05-28 | ¥99 起 | [yizhihongxing.com](https://yizhihongxing.com) |
-| 22 | 魅影极速 Maying | 2017 | ¥180 起 | [www.maying.co](https://www.maying.co) |
-| 23 | AgentNEO | 2018-03-11 | ¥18 起 | [agentneo.tech](https://agentneo.tech) |
-| 24 | 薯条 CNIX | 2018 | ¥30 起 | [nozomi.wtf](https://nozomi.wtf) |
-| 25 | Nexitally 奶昔 | 2019-03-31 | ¥74.55 起 | [nxonearth.com](https://nxonearth.com) |
-| 26 | AmyTelecom按摩院 | 2020-02-01 | ¥57.75 起 | [www.amytele.co](https://www.amytele.co) |
-| 27 | FlowerCloud 花云 | 2020-08-30 | ¥39 起 | [flowercloud.net](https://flowercloud.net) |
-| 28 | 魔戒 MoJie | 2020-11-13 | ¥1 起 | [mojie.me](https://mojie.me) |
-| 29 | 狗狗加速 Doggygo | 2021-05-23 | ¥16.9 起 | [狗狗加速.com](https://狗狗加速.com) |
+| 6 | 大机场 | 2020 | ¥4.99 起 | [大机场.com](https://xn--mesr8b36x.com) |
+| 7 | EasyInternet | 2021 | ¥84 起 | [int52.com](https://int52.com) |
+| 8 | Godetia | 2021 | ¥25 起 | [ssltd.xyz](https://ssltd.xyz/) |
+| 9 | WgetCloud | 2021 | ¥297 起 | [wgetcloud.ltd](https://wgetcloud.ltd) |
+| 10 | Miaona! | 2020 | ¥18 起 | [miaona.app](https://miaona.app) |
+| 11 | rancho（牧场物语） | 2021 | ¥68 起 | [mccloud.gay](https://mccloud.gay) |
+| 12 | 魔戒 MoJie | 2020-11-13 | ¥1 起 | [mojie.me](https://mojie.me) |
+| 13 | 狗狗加速 Doggygo | 2021-05-23 | ¥16.9 起 | [狗狗加速.com](https://狗狗加速.com) |
+| 14 | MESL | 2022-07-31 | ¥35 起 | [mesl.cloud](https://mesl.cloud) |
+| 15 | EdNovas云 | 2020 | ¥30 起 | [www.ednovas.org](https://www.ednovas.org) |
+| 16 | 白月光 | 2021 | ¥66 起 | [www.bygcloud.com](https://www.bygcloud.com) |
+| 17 | Bitz Net | 2021 | ¥69.99 起 | [www.webitz.net](https://www.webitz.net) |
+| 18 | 薯条 CNIX | 2018 | ¥30 起 | [nozomi.wtf](https://nozomi.wtf) |
+| 19 | CitrusLab | 2021 | ¥12.9 起 | [cotota.app](https://cotota.app) |
+| 20 | FTQ | 2022-10-03 | ¥29.99 起 | [wwa.ftquser.com](https://wwa.ftquser.com/) |
+| 21 | Cherry Link | 2022-04-28 | ¥15 起 | [chyvpn.com](https://chyvpn.com) |
+| 22 | Mielink 羊圈 | 2020-03-02 | ¥40.13 起 | [mielink.com](https://mielink.com) |
+| 23 | 科技熊 | 2022-08-31 | ¥34.99 起 | [kjx.club](https://kjx.club) |
+| 24 | 一枝红杏 | 2015-05-28 | ¥99 起 | [yizhihongxing.com](https://yizhihongxing.com) |
+| 25 | 魅影极速 Maying | 2017 | ¥180 起 | [www.maying.co](https://www.maying.co) |
+| 26 | AgentNEO | 2018-03-11 | ¥18 起 | [agentneo.tech](https://agentneo.tech) |
+| 27 | Nexitally 奶昔 | 2019-03-31 | ¥74.55 起 | [nxonearth.com](https://nxonearth.com) |
+| 28 | AmyTelecom按摩院 | 2020-02-01 | ¥57.75 起 | [www.amytele.co](https://www.amytele.co) |
+| 29 | FlowerCloud 花云 | 2020-08-30 | ¥39 起 | [flowercloud.net](https://flowercloud.net) |
 
 ## 收录规则
 
