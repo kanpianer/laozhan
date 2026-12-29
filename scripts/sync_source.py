@@ -88,7 +88,8 @@ def build(source: dict, details: dict, today: date) -> tuple[dict, list[dict]]:
             "slug": slug,
             "name": detail.get("name") or clean_name(entry.get("title", slug)),
             # 访问/购买走家宽导航短链 jiakuan.link/<slug>；简介里的官网显示真实官网。
-            "visitUrl": f"https://jiakuan.link/{slug}",
+            # 站长手工收录站可在 details 里指定 visitUrl（短链或官网）。
+            "visitUrl": detail.get("visitUrl") or f"https://jiakuan.link/{slug}",
             "officialUrl": detail.get("officialUrl"),
             "foundedYear": detail.get("foundedYear"),
             "foundedDate": detail.get("foundedDate"),
@@ -113,6 +114,41 @@ def build(source: dict, details: dict, today: date) -> tuple[dict, list[dict]]:
             "entitySince": detail.get("entitySince"),
                     "reason": detail.get("pendingReason", "运营年限未核实到 4 年以上"),
                     # 半年内检测过且未满 4 年的，半年后再核实。
+                    "checkedAt": detail.get("verifiedAt"),
+                    "recheckAt": detail.get("recheckAt") or _plus_six_months(detail.get("verifiedAt")),
+                }
+            )
+    # 站长手工收录、不在数据源名单里的机场（details 中 manual=true）。
+    for slug, detail in details.items():
+        if slug in source or not detail.get("manual"):
+            continue
+        site = {
+            "slug": slug,
+            "name": detail.get("name", slug),
+            "visitUrl": detail.get("visitUrl") or detail.get("officialUrl"),
+            "officialUrl": detail.get("officialUrl"),
+            "foundedYear": detail.get("foundedYear"),
+            "foundedDate": detail.get("foundedDate"),
+            "predecessor": detail.get("predecessor"),
+            "entitySince": detail.get("entitySince"),
+            "intro": detail.get("intro", ""),
+            "packages": detail.get("packages", []),
+            "announcement": detail.get("announcement"),
+            "contacts": detail.get("contacts", {}),
+            "verifiedAt": detail.get("verifiedAt"),
+        }
+        if is_verified(detail, today):
+            sites.append(site)
+        else:
+            pending.append(
+                {
+                    "slug": slug,
+                    "name": site["name"],
+                    "foundedYear": detail.get("foundedYear"),
+                    "foundedDate": detail.get("foundedDate"),
+                    "predecessor": detail.get("predecessor"),
+                    "entitySince": detail.get("entitySince"),
+                    "reason": detail.get("pendingReason", "运营年限未核实到 4 年以上"),
                     "checkedAt": detail.get("verifiedAt"),
                     "recheckAt": detail.get("recheckAt") or _plus_six_months(detail.get("verifiedAt")),
                 }

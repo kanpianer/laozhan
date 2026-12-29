@@ -2,7 +2,7 @@
 
 一些运营 4 年以上的老牌机场。极简静态导航站：居中卡片轮播选择机场，下方查看介绍、套餐（人民币价与每 GB 价）、最新公告与联系方式。
 
-## 收录机场（20 家，更新于 2026-12-29）
+## 收录机场（29 家，更新于 2026-12-29）
 
 | # | 机场 | 创立 | 起步价 | 官网 |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@
 | 4 | CMYNetwork | 2019 | ¥40.13 起 | [www.cmynetwork.com](https://www.cmynetwork.com) |
 | 5 | Just My Socks | 2019 | ¥39.4 起 | [justmysocks.net](https://justmysocks.net) |
 | 6 | Miaona! | 2020 | ¥18 起 | [miaona.app](https://miaona.app) |
-| 7 | 大机场 | 2020 | ¥4.99 起 | [大机场.com](https://xn--mesr8b36x.com) |
+| 7 | 大机场 | 2020 | ¥4.99 起 | [xn--mesr8b36x.com](https://xn--mesr8b36x.com) |
 | 8 | rancho（牧场物语） | 2021 | ¥68 起 | [mccloud.gay](https://mccloud.gay) |
 | 9 | MESL | 2022-07-31 | ¥35 起 | [mesl.cloud](https://mesl.cloud) |
 | 10 | EdNovas云 | 2020 | ¥30 起 | [www.ednovas.org](https://www.ednovas.org) |
@@ -26,10 +26,19 @@
 | 18 | FTQ | 2022-10-03 | ¥29.99 起 | [wwa.ftquser.com](https://wwa.ftquser.com/) |
 | 19 | Mielink 羊圈 | 2020-03-02 | ¥40.13 起 | [mielink.com](https://mielink.com) |
 | 20 | 科技熊 | 2022-08-31 | ¥34.99 起 | [kjx.club](https://kjx.club) |
+| 21 | 一枝红杏 | 2015-05-28 | ¥99 起 | [yizhihongxing.com](https://yizhihongxing.com) |
+| 22 | 魅影极速 Maying | 2017 | ¥180 起 | [www.maying.co](https://www.maying.co) |
+| 23 | AgentNEO | 2018-03-11 | ¥18 起 | [agentneo.tech](https://agentneo.tech) |
+| 24 | 薯条 CNIX | 2018 | ¥30 起 | [nozomi.wtf](https://nozomi.wtf) |
+| 25 | Nexitally 奶昔 | 2019-03-31 | ¥74.55 起 | [nxonearth.com](https://nxonearth.com) |
+| 26 | AmyTelecom按摩院 | 2020-02-01 | ¥57.75 起 | [www.amytele.co](https://www.amytele.co) |
+| 27 | FlowerCloud 花云 | 2020-08-30 | ¥39 起 | [flowercloud.net](https://flowercloud.net) |
+| 28 | 魔戒 MoJie | 2020-11-13 | ¥1 起 | [mojie.me](https://mojie.me) |
+| 29 | 狗狗加速 Doggygo | 2021-05-23 | ¥16.9 起 | [狗狗加速.com](https://狗狗加速.com) |
 
 ## 收录规则
 
-- 名单来源：[kanpianer/jk.bxkp.org](https://github.com/kanpianer/jk.bxkp.org) 的 `links-map.json`（`noble` 老站 + `airport` 机场分类）。
+- 名单来源：[kanpianer/jk.bxkp.org](https://github.com/kanpianer/jk.bxkp.org) 的 `links-map.json`（`noble` 老站 + `airport` 机场分类），及站长手工收录（论坛多信源核实）。
 - 仅收录经多信源核实运营超过 4 年的机场；未达标的在 `data/pending.json`，半年后复核。
 - 改名/换手按新主体计年限（oixCloud 为站长例外，标注前身 DlerCloud）。
 - 访问与购买链接走 `https://jiakuan.link/<slug>`；套餐价统一人民币，外币按央行中间价折算并标注。
