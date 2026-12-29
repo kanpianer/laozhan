@@ -5,12 +5,12 @@
 ## 数据从哪来
 
 - **站点名单**：[`kanpianer/jk.bxkp.org`](https://github.com/kanpianer/jk.bxkp.org) 根目录
-  `links-map.json` 中 `category == "noble"`（老站推荐）的条目，不含 `old` 锚点条目。
+  `links-map.json` 中 `category` 为 `noble`（老站）与 `airport`（机场）的条目，不含锚点条目。
   访问官网与官网链接统一使用家宽导航短链 `https://jiakuan.link/<slug>`。
 - **套餐 / 公告 / 联系方式 / 创立年份**：`data/details.json`，由 AI 每周逐站核实维护，
   每条带 `foundedEvidence`、`sources` 与核实日期。查不到的标空，不编数。
 - **只收录运营 4 年以上的**：`yearsVerified` 为真且创立时间距今超过 4 年的站点才发布到
-  页面；未满或未证实的列在 `data/pending.json`，不上页面。改名换手的默认按新主体计年限；站长明确收录的例外（如 oixCloud）
+  页面；未满或未证实的列在 `data/pending.json`，不上页面；半年内检测过且未满 4 年的标注 `recheckAt`（检测日 + 6 个月），到期前每周核实跳过、到期后再核实。改名换手的默认按新主体计年限；站长明确收录的例外（如 oixCloud）
   须在卡片与详情标注前身（DlerCloud）与接手年份。
 
 ## 自动更新

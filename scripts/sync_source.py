@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Sync the 老站 (noble) category from kanpianer/jk.bxkp.org into this site.
+"""Sync the 老站 (noble) + 机场 (airport) categories from kanpianer/jk.bxkp.org into this site.
 
 Source of truth for the site list: links-map.json in kanpianer/jk.bxkp.org,
-entries with category == "noble" (老站推荐), excluding the "old" anchor entry.
+entries with category in ("noble", "airport"), excluding anchor entries.
 Curated details (founding year, packages, announcement, contacts) live in
 data/details.json and are maintained by the weekly AI verification.
 Only sites whose >4-year operation is verified are published; the rest are
@@ -58,10 +58,25 @@ def is_verified(detail: dict, today: date) -> bool:
     return isinstance(founded, int) and today.year - founded > MIN_YEARS
 
 
+def _plus_six_months(iso: str | None) -> str | None:
+    if not iso:
+        return None
+    try:
+        d = date.fromisoformat(iso)
+    except ValueError:
+        return None
+    month = d.month + 6
+    year = d.year + (month - 1) // 12
+    month = (month - 1) % 12 + 1
+    day = min(d.day, [31, 29 if year % 4 == 0 and (year % 100 or year % 400 == 0) else 28,
+                      31, 30, 31, 30, 31, 31, 30, 31, 30, 31][month - 1])
+    return date(year, month, day).isoformat()
+
+
 def build(source: dict, details: dict, today: date) -> tuple[dict, list[dict]]:
     sites, pending = [], []
     for slug, entry in source.items():
-        if entry.get("category") != "noble" or slug in ANCHOR_SLUGS:
+        if entry.get("category") not in ("noble", "airport") or slug in ANCHOR_SLUGS:
             continue
         detail = details.get(slug, {})
         site = {
@@ -92,6 +107,9 @@ def build(source: dict, details: dict, today: date) -> tuple[dict, list[dict]]:
             "predecessor": detail.get("predecessor"),
             "entitySince": detail.get("entitySince"),
                     "reason": detail.get("pendingReason", "运营年限未核实到 4 年以上"),
+                    # 半年内检测过且未满 4 年的，半年后再核实。
+                    "checkedAt": detail.get("verifiedAt"),
+                    "recheckAt": detail.get("recheckAt") or _plus_six_months(detail.get("verifiedAt")),
                 }
             )
     sites.sort(key=lambda s: (s["foundedYear"] or 9999, s["name"]))
