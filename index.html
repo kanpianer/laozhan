@@ -135,6 +135,8 @@ h2{font-size:24px;margin:0 0 6px}
 .p-restore{display:none;position:absolute;top:5px;left:50%;transform:translateX(-50%);align-items:center;padding:4px;border:0;background:transparent;color:var(--muted);cursor:pointer;z-index:1}
 .p-restore:hover{color:var(--ink)}
 .plan.expanded .p-restore{display:flex}
+.p-restore-bottom{top:auto;bottom:5px}
+.p-restore-bottom svg{transform:scaleY(-1)}
 .buy{position:absolute;top:16px;right:16px;padding:6px 18px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;font-size:14px;z-index:1}
 .buy:hover{opacity:.88}
 .plan .p-price{font-size:30px;font-weight:820;line-height:1.15;font-variant-numeric:tabular-nums}
@@ -482,6 +484,7 @@ function planCard(plan, site) {
       ${fx ? `<p class="p-source">人民币价按 ${esc(fx.fxDate || "")} 汇率 1 ${esc(fx.currency)} = ¥${esc(fx.fxRate)} 换算，实付以官网当日汇率为准。</p>` : ""}
       <p class="p-source">${source ? `来源：<a href="${esc(source)}" target="_blank" rel="noopener">官网套餐页</a>` : ""}${plan.verifiedAt ? (source ? " · " : "") + "核实于 " + esc(plan.verifiedAt) : ""}</p>
     </div>
+    <button type="button" class="p-restore p-restore-bottom" aria-label="复原套餐卡"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v5H3M16 3v5h5M8 21v-5H3M16 21v-5h5"/></svg></button>
   </article>`;
 }
 
@@ -539,7 +542,7 @@ function renderDetail() {
           card.classList.contains("expanded") ? collapsePlans() : expandPlan(card);
         }
       });
-      card.querySelector(".p-restore").addEventListener("click", (e) => { e.stopPropagation(); collapsePlans(); });
+      card.querySelectorAll(".p-restore").forEach((btn) => btn.addEventListener("click", (e) => { e.stopPropagation(); collapsePlans(); }));
     });
   } else {
     plansEl.innerHTML = `<div class="empty">官网套餐需登录后查看，或正在核实中。${official ? `可先到<a href="${esc(official)}" target="_blank" rel="noopener">官网</a>查看。` : ""}</div>`;
