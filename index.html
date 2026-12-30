@@ -155,7 +155,7 @@ h2{font-size:24px;margin:0 0 6px}
 }
 .cycle-switch button[aria-pressed="true"]{color:var(--bg)}
 .plan .p-details{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:16px;cursor:auto}
-.plan.expanded .p-details{display:block}
+.plan.expanded .p-details,.plan.collapsing .p-details{display:block}
 .plan .p-details ul{margin:0;padding-left:1.25em}
 .plan .p-details li{margin:4px 0}
 .plan table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;font-variant-numeric:tabular-nums}
@@ -569,48 +569,58 @@ function renderDetail() {
     : `<div class="empty">暂无可公开核实的联系方式${official ? `，请通过<a href="${esc(official)}" target="_blank" rel="noopener">官网</a>联系` : ""}。</div>`;
 }
 
-/* 挤压展开/收回动画（FLIP）：
-   - 被点卡：左列固定左上角向右下、右列固定右上角向左下、中间顶边不动向左右下；
-   - 被挤压的其他卡：从旧位置平滑滑到新位置，不再瞬间跳位；
-   - 详情内容淡入。全部同一条缓动曲线，展开与收回互为反向。 */
+/* 挤压展开/收回动画：
+   - 不用 scale 缩放（内容会被压扁/拉伸），改为真实宽高动画：
+     卡片宽高从旧尺寸平滑过渡到新尺寸，内容随布局自然舒展/收拢，
+     标题、价格、周期切换、购买按钮都顺滑移动到新位置；
+   - 左列固定左上角向右下、右列固定右上角向左下、中间顶边不动向左右下
+     （translate 与 width 同步插值，锚边保持不动）；
+   - 被挤压的其他卡用 FLIP 从旧位置平滑滑到新位置；
+   - 收回时详情保持显示直到动画结束，再隐藏，避免内容瞬间消失。 */
 const PLAN_EASE = "cubic-bezier(.22,.61,.36,1)";
-const PLAN_MS = 420;
-function flipPlans(card, mutate) {
+const PLAN_MS = 480;
+function flipPlans(card, mutate, expanding) {
   const grid = card.parentElement;
   const cards = [...grid.children];
-  const gridRect = grid.getBoundingClientRect();
   const before = new Map(cards.map((el) => [el, el.getBoundingClientRect()]));
-  const b = before.get(card);
-  const anchor = b.left - gridRect.left < 24 ? "left"
-    : gridRect.right - b.right < 24 ? "right" : "center";
   const hadFocus = card.contains(document.activeElement);
+  if (!expanding) card.classList.add("collapsing");
   mutate();
   if (hadFocus && !card.contains(document.activeElement)) {
     card.focus({preventScroll: true});
   }
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    card.classList.remove("collapsing");
+    return;
+  }
   cards.forEach((el) => {
+    el.getAnimations().forEach((a) => a.cancel());
     const from = before.get(el);
     const to = el.getBoundingClientRect();
     const dx = from.left - to.left, dy = from.top - to.top;
     if (el === card) {
-      const sx = from.width / to.width, sy = from.height / to.height;
-      const originX = anchor === "left" ? 0 : anchor === "right" ? to.width : to.width / 2;
-      const tx = dx - originX * (1 - sx);
-      el.style.transformOrigin = anchor === "left" ? "top left"
-        : anchor === "right" ? "top right" : "top center";
+      el.style.overflow = "hidden";
       el.style.zIndex = "2";
+      el.style.width = from.width + "px";
+      el.style.height = from.height + "px";
+      el.style.justifySelf = "start";
       const anim = el.animate(
-        [{transform: `translate(${tx}px, ${dy}px) scale(${sx}, ${sy})`},
-         {transform: "none"}],
+        [{transform: `translate(${dx}px, ${dy}px)`, width: from.width + "px", height: from.height + "px"},
+         {transform: "none", width: to.width + "px", height: to.height + "px"}],
         {duration: PLAN_MS, easing: PLAN_EASE}
       );
-      anim.onfinish = () => { el.style.zIndex = ""; };
+      const done = () => {
+        el.style.overflow = ""; el.style.zIndex = "";
+        el.style.width = ""; el.style.height = ""; el.style.justifySelf = "";
+        el.classList.remove("collapsing");
+      };
+      anim.onfinish = done;
+      anim.oncancel = done;
       const details = el.querySelector(".p-details");
-      if (details && el.classList.contains("expanded")) {
+      if (details && expanding) {
         details.animate(
-          [{opacity: 0, transform: "translateY(6px)"}, {opacity: 1, transform: "none"}],
-          {duration: PLAN_MS * 0.8, delay: PLAN_MS * 0.15, easing: "ease-out", fill: "backwards"}
+          [{opacity: 0}, {opacity: 1}],
+          {duration: PLAN_MS * 0.7, delay: PLAN_MS * 0.2, easing: "ease-out", fill: "backwards"}
         );
       }
     } else if (Math.abs(dx) > 0.5 || Math.abs(dy) > 0.5) {
@@ -632,7 +642,7 @@ function expandPlan(card) {
     if (rowFirst && rowFirst !== card) grid.insertBefore(card, rowFirst);
     card.classList.add("expanded");
     card.setAttribute("aria-expanded", "true");
-  });
+  }, true);
 }
 function collapsePlans() {
   document.querySelectorAll(".plan.expanded").forEach((card) => {
@@ -645,7 +655,7 @@ function collapsePlans() {
         const ref = [...grid.children].filter((el) => el !== card)[home];
         grid.insertBefore(card, ref || null);
       }
-    });
+    }, false);
   });
 }
 document.addEventListener("click", (e) => {
