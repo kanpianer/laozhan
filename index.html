@@ -125,7 +125,7 @@ h2{font-size:24px;margin:0 0 6px}
 .meta span{padding:3px 12px;border-radius:999px;background:var(--surface2);color:var(--muted);font-size:13.5px}
 .meta strong{color:var(--ink)}
 
-/* 套餐卡：虚线框，与网站卡区分；点开瞬间放大并挤压其他元素，点外部收缩。 */
+/* 套餐卡：虚线框，与网站卡区分；点开真实宽高舒展并挤压其他元素，点外部收缩。 */
 .plans{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;align-items:start}
 .plan{
   position:relative;will-change:transform;
@@ -135,7 +135,7 @@ h2{font-size:24px;margin:0 0 6px}
 .plan .p-name{font-size:19px;font-weight:760;margin:0 84px 8px 0}
 .p-restore{display:none;position:absolute;top:5px;left:50%;transform:translateX(-50%);align-items:center;padding:4px;border:0;background:transparent;color:var(--muted);cursor:pointer;z-index:1}
 .p-restore:hover{color:var(--ink)}
-.plan.expanded .p-restore{display:flex}
+.plan.expanded .p-restore,.plan.collapsing .p-restore{display:flex}
 .p-restore-bottom{top:auto;bottom:5px}
 .p-restore-bottom svg{transform:scaleY(-1)}
 .buy{position:absolute;top:16px;right:16px;padding:6px 18px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;font-size:14px;z-index:1}
@@ -575,71 +575,150 @@ function renderDetail() {
      标题、价格、周期切换、购买按钮都顺滑移动到新位置；
    - 左列固定左上角向右下、右列固定右上角向左下、中间顶边不动向左右下
      （translate 与 width 同步插值，锚边保持不动）；
-   - 被挤压的其他卡用 FLIP 从旧位置平滑滑到新位置；
-   - 收回时详情保持显示直到动画结束，再隐藏，避免内容瞬间消失。 */
+   - 宽高动画同时用 margin 反向补偿，卡片在网格中的占位恒等于终点占位，
+     其他卡的布局位置全程不变，只用 FLIP translate 平滑让位，不跳位不过冲；
+   - 收回的终点按默认卡（详情隐藏）测量，详情在收缩过程中保持显示、
+     被卡片下缘逐行裁切并在后半程淡出，收到底时正好消失，不瞬间跳没；
+   - 标题/价格/流量等默认内容在窄卡与整行宽度下行数不同（换行跳变），
+     其高度与卡片宽高同步插值，下方内容顺滑移动而不是整段跳位；
+   - 点另一张卡时，旧卡收回与新卡展开在同一次动画里联动，动画中卡片
+     用不透明底色且展开卡在上层，重叠时不透字；中途反向点击也从
+     当前尺寸接着动，不回弹。 */
 const PLAN_EASE = "cubic-bezier(.22,.61,.36,1)";
 const PLAN_MS = 480;
+const PLAN_FLOW = ".p-name, .p-price, .p-traffic, .p-pergb";
+function clearPlanInline(el) {
+  el.style.overflow = ""; el.style.zIndex = ""; el.style.background = "";
+  el.style.width = ""; el.style.height = ""; el.style.justifySelf = "";
+  el.style.marginRight = ""; el.style.marginBottom = "";
+  el.querySelectorAll(PLAN_FLOW).forEach((n) => {
+    n.style.height = ""; n.style.overflow = "";
+  });
+}
+function restorePlanHome(card) {
+  const grid = card.parentElement;
+  const home = Number(card.dataset.homeIndex);
+  if (!Number.isNaN(home)) {
+    const ref = [...grid.children].filter((el) => el !== card)[home];
+    grid.insertBefore(card, ref || null);
+  }
+}
 function flipPlans(card, mutate, expanding) {
   const grid = card.parentElement;
   const cards = [...grid.children];
+  // 本次要做宽高动画的卡：目标卡，加上正在展开/收回的其他卡
+  //（切换展开时旧卡同步收回；中途打断的动画从当前尺寸接续）。
+  const targets = new Map([[card, expanding]]);
+  cards.forEach((el) => {
+    if (el !== card && (el.classList.contains("collapsing") ||
+        (expanding && el.classList.contains("expanded")))) {
+      targets.set(el, false);
+    }
+  });
   const before = new Map(cards.map((el) => [el, el.getBoundingClientRect()]));
+  const flowBefore = new Map([...targets.keys()].map((el) => [el,
+    new Map([...el.querySelectorAll(PLAN_FLOW)].map((n) =>
+      [n, n.getBoundingClientRect().height]))]));
   const hadFocus = card.contains(document.activeElement);
-  if (!expanding) card.classList.add("collapsing");
   mutate();
   if (hadFocus && !card.contains(document.activeElement)) {
     card.focus({preventScroll: true});
   }
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    card.classList.remove("collapsing");
-    return;
-  }
+  // 取消旧动画并清掉旧的内联尺寸，再量终点布局：
+  // 收回卡此时详情已隐藏，量到的是默认卡尺寸；展开卡量到的是完整尺寸。
   cards.forEach((el) => {
     el.getAnimations().forEach((a) => a.cancel());
+    el.querySelectorAll(".p-details, .p-restore, " + PLAN_FLOW).forEach((n) =>
+      n.getAnimations().forEach((a) => a.cancel()));
+    if (targets.has(el)) clearPlanInline(el);
+  });
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    targets.forEach((_, el) => el.classList.remove("collapsing"));
+    return;
+  }
+  const after = new Map(cards.map((el) => [el, el.getBoundingClientRect()]));
+  const flowAfter = new Map([...targets.keys()].map((el) => [el,
+    new Map([...el.querySelectorAll(PLAN_FLOW)].map((n) =>
+      [n, n.getBoundingClientRect().height]))]));
+  // 量完终点再让收回卡的详情保持显示，靠裁切+淡出收走。
+  targets.forEach((exp, el) => el.classList.toggle("collapsing", !exp));
+  cards.forEach((el) => {
     const from = before.get(el);
-    const to = el.getBoundingClientRect();
+    const to = after.get(el);
     const dx = from.left - to.left, dy = from.top - to.top;
-    if (el === card) {
-      el.style.overflow = "hidden";
-      el.style.zIndex = "2";
-      el.style.width = from.width + "px";
-      el.style.height = from.height + "px";
-      el.style.justifySelf = "start";
-      const anim = el.animate(
-        [{transform: `translate(${dx}px, ${dy}px)`, width: from.width + "px", height: from.height + "px"},
-         {transform: "none", width: to.width + "px", height: to.height + "px"}],
-        {duration: PLAN_MS, easing: PLAN_EASE}
-      );
-      const done = () => {
-        el.style.overflow = ""; el.style.zIndex = "";
-        el.style.width = ""; el.style.height = ""; el.style.justifySelf = "";
-        el.classList.remove("collapsing");
-      };
-      anim.onfinish = done;
-      anim.oncancel = done;
-      const details = el.querySelector(".p-details");
-      if (details && expanding) {
-        details.animate(
-          [{opacity: 0}, {opacity: 1}],
-          {duration: PLAN_MS * 0.7, delay: PLAN_MS * 0.2, easing: "ease-out", fill: "backwards"}
+    if (!targets.has(el)) {
+      if (Math.abs(dx) > 0.5 || Math.abs(dy) > 0.5) {
+        el.animate(
+          [{transform: `translate(${dx}px, ${dy}px)`}, {transform: "none"}],
+          {duration: PLAN_MS, easing: PLAN_EASE}
         );
       }
-    } else if (Math.abs(dx) > 0.5 || Math.abs(dy) > 0.5) {
-      el.animate(
-        [{transform: `translate(${dx}px, ${dy}px)`}, {transform: "none"}],
+      return;
+    }
+    const exp = targets.get(el);
+    const token = (el._planToken = (el._planToken || 0) + 1);
+    el.style.overflow = "hidden";
+    el.style.zIndex = exp ? "3" : "2";
+    el.style.background = "var(--bg)";
+    el.style.justifySelf = "start";
+    el.style.width = from.width + "px";
+    el.style.height = from.height + "px";
+    el.style.marginRight = (to.width - from.width) + "px";
+    el.style.marginBottom = (to.height - from.height) + "px";
+    const anim = el.animate(
+      [{transform: `translate(${dx}px, ${dy}px)`,
+        width: from.width + "px", height: from.height + "px",
+        marginRight: (to.width - from.width) + "px",
+        marginBottom: (to.height - from.height) + "px"},
+       {transform: "none",
+        width: to.width + "px", height: to.height + "px",
+        marginRight: "0px", marginBottom: "0px"}],
+      {duration: PLAN_MS, easing: PLAN_EASE}
+    );
+    const done = () => {
+      if (el._planToken !== token) return; // 已被下一次动画接管
+      clearPlanInline(el);
+      el.classList.remove("collapsing");
+    };
+    anim.onfinish = done;
+    anim.oncancel = done;
+    flowBefore.get(el).forEach((fromH, n) => {
+      const toH = flowAfter.get(el).get(n);
+      if (Math.abs(toH - fromH) <= 0.5) return;
+      n.style.height = fromH + "px";
+      n.style.overflow = "hidden";
+      n.animate(
+        [{height: fromH + "px"}, {height: toH + "px"}],
         {duration: PLAN_MS, easing: PLAN_EASE}
       );
-    }
+    });
+    el.querySelectorAll(".p-details, .p-restore").forEach((n) => {
+      n.animate(
+        exp ? [{opacity: 0}, {opacity: 1}] : [{opacity: 1}, {opacity: 0}],
+        exp
+          ? {duration: PLAN_MS * 0.7, delay: PLAN_MS * 0.2, easing: "ease-out", fill: "backwards"}
+          : {duration: PLAN_MS * 0.5, delay: PLAN_MS * 0.5, easing: "ease-in", fill: "both"}
+      );
+    });
   });
 }
 function expandPlan(card) {
-  collapsePlans();
   const grid = card.parentElement;
-  const rowTop = card.offsetTop;
-  const rowFirst = [...grid.children].find((el) => el.offsetTop === rowTop);
-  card.dataset.homeIndex = [...grid.children].indexOf(card);
   flipPlans(card, () => {
-    // 移到本行行首再占整行，顶边才不下移；同行其他卡被挤到下一行。
+    // 先把已展开的其他卡收回原位（仅 DOM），再按收回后的布局
+    // 记录本卡原位并移到本行行首占整行，顶边才不下移；
+    // 同行其他卡被挤到下一行。两张卡的宽高动画在 flipPlans 里联动。
+    document.querySelectorAll(".plan.expanded").forEach((old) => {
+      if (old === card) return;
+      old.classList.remove("expanded");
+      old.setAttribute("aria-expanded", "false");
+      restorePlanHome(old);
+    });
+    const rowTop = card.offsetTop;
+    const rowFirst = [...grid.children].find((el) => el.offsetTop === rowTop);
+    card.dataset.homeIndex = [...grid.children].indexOf(card);
     if (rowFirst && rowFirst !== card) grid.insertBefore(card, rowFirst);
+    card.classList.remove("collapsing");
     card.classList.add("expanded");
     card.setAttribute("aria-expanded", "true");
   }, true);
@@ -649,12 +728,7 @@ function collapsePlans() {
     flipPlans(card, () => {
       card.classList.remove("expanded");
       card.setAttribute("aria-expanded", "false");
-      const grid = card.parentElement;
-      const home = Number(card.dataset.homeIndex);
-      if (!Number.isNaN(home)) {
-        const ref = [...grid.children].filter((el) => el !== card)[home];
-        grid.insertBefore(card, ref || null);
-      }
+      restorePlanHome(card);
     }, false);
   });
 }
