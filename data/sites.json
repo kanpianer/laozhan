@@ -10,7 +10,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "2017年老牌技术流机场，自研面板、协议最全（含WireGuard），直连为主、便宜大流量；注册送试用、教育邮箱免费1年、签到积分换时长。官方明确不支持BT和大量下载，Netflix不保证。",
+      "intro": "少有的提供极度慷慨的试用流量和时长的机场，价格适中，节点可用率极高。请用Gmail注册。",
       "packages": [
         {
           "name": "Basic 基础版",
@@ -224,7 +224,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "TAG 为高端 IEPL 专线机场，以 250+ 节点覆盖 100+ 国家/地区、大量家宽/原生 IP 与 Starlink 落地著称，Shadowsocks 协议。国内站仅限中国大陆使用（海外及新疆、港澳台不可用，海外需另买国际站）；订阅链接生成后仅 5 分钟有效；TG 群需购买套餐后加入。各来源开业年份为 2016/2018/2020 前后，均已运营 4 年以上。",
+      "intro": "高端机场，不差钱就选ta，330+节点，覆盖全球 100+ 个国家，6个套餐，分月、季、半年、年付。",
       "packages": [
         {
           "name": "Bronze 计划",
@@ -403,7 +403,7 @@
       "foundedDate": null,
       "predecessor": "DlerCloud",
       "entitySince": 2026,
-      "intro": "前身是 DlerCloud（2018 年起运营），2026 年改名 oixCloud 由新主体接手。Edge/Home ISP/CIA/IXP/Fusion/GIA 多级线路，主打 Pass 套餐。",
+      "intro": "曾用名：墙洞 Dler，OpenClash官方推荐并内置。技术流，套餐类型丰富，解锁主流AI服务。",
       "packages": [
         {
           "name": "Pass Iron",
@@ -934,7 +934,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "红莓网络，老牌 Trojan/SSR 专线机场，美元计价、支付宝按当日汇率折算；高速流量用完有无限低速流量兜底，任何形式不退款。",
+      "intro": "套餐和 Mielink 一致，两个品牌一个团队，延时短，带宽足，卡顿感低。提供免费 5G 两天试用套餐。",
       "packages": [
         {
           "name": "Air 入门",
@@ -1080,7 +1080,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "老牌现成代理订阅（非VPS），洛杉矶/伦敦/香港/东京四地，VLESS/Reality为主，IP被封官方更换。",
+      "intro": "搬瓦工亲儿子，多年运营，稳定为王，套餐众多。看不懂套餐信息问AI，ta懂。",
       "packages": [
         {
           "name": "LA 500",
@@ -2179,7 +2179,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "2020年9月开业的白菜价大流量机场，月付¥4.99起每月1000G，现分C/D两组（同流量同价，区别以官网节点说明为准）。2023年曾有节点标红、反馈迟缓的记录，2026-09完成面板与协议更新。",
+      "intro": "大流量高性价比机场。只有两个套餐：6.99元 2048G，9.99 4096G。便宜的都不要抱太大期待。",
       "packages": [
         {
           "name": "【亿点点流量订阅】D组 1000G",
@@ -2480,7 +2480,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "小众偏稳定向专线机场（ENET），不限设备，Base/Plus送Emby，含部分家宽节点；入门两档无月付，订阅需IP白名单。",
+      "intro": "少有的Snell协议，低延迟，大宽带，可看 8K 视频（流量不多不建议），赠Emby影视服。有独立IP。",
       "packages": [
         {
           "name": "Lite",
@@ -2816,7 +2816,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "Godetia（送春花），全IPLC专线、多线BGP入口、仅Shadowsocks协议，20多个特殊地区节点与部分家宽节点，付费送Emby。⚠️官网及订阅域在中国大陆被DNS污染，国内需先有其他代理才能访问官网。",
+      "intro": "全IPLC专线，多线BGP入口，智能路由，全地区流媒体解锁，有南极、埃及、尼日尼亚等地区节点。",
       "packages": [
         {
           "name": "365天流量套餐",
@@ -3230,7 +3230,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "WgetCloud（原 GaCloud，面板称全球加速）为高端专线机场，个人套餐仅季付/年付、无月付无试用，仅提供 Trojan 协议；按公网 IP 计在线数并限并发连接。年付折合月价更低且每 30 天流量更高。官方声明不在任何社交软件运营、无 TG 群，入口只认 wgetcloud.ltd（永久跳转）与 wgetcloud.org。",
+      "intro": "成立5年。从套餐价格和可怜的流量，优秀的口碑，再加上有人持续用它，看得出来这家是真高端。",
       "packages": [
         {
           "name": "基础专线服务",
@@ -3362,7 +3362,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "低调老牌深港 IEPL 专线机场，全套餐同节点、只差流量，Shadowsocks 协议，有官方客户端；月付 ¥18/100GB 起，按订单日重置流量，限时套餐送 Emby。",
+      "intro": "全月付套餐，延时和速度可圈可点，丢包率极低，和联通性极高。稳定5年以上的专线机场。",
       "packages": [
         {
           "name": "100GB 套餐",
@@ -3839,7 +3839,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "IEPL 专线机场，前身牧场物语，含 ISP 住宅 IP 节点，任意套餐赠 Emby 影音服务；价格偏高，低价套餐已取消。",
+      "intro": "肥羊大佬官方社群推荐，稳定运行多年不倒，提供Emby影音服务，支持套餐定制。新疆地区勿买。",
       "packages": [
         {
           "name": "512GB 档",
@@ -4401,7 +4401,7 @@
       "foundedDate": "2022-07-31",
       "predecessor": null,
       "entitySince": null,
-      "intro": "IEPL/IPLC 专线机场，170+ 节点含 29 地家宽，另有新疆优化套餐；AnyTLS 协议，支持官方与第三方客户端。",
+      "intro": "中高端机场典范，自有全平台客户端，包括路由器，同时支持第三方客户端。170+ 全球优质节点。",
       "packages": [
         {
           "name": "Premium 50G",
@@ -4870,7 +4870,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "2020年底开业的老机场，机场主在加拿大，同时卖国内出国与海外回国两类套餐，节点国家多、有官方客户端；入口域名多且国内多被污染，退款暂停。",
+      "intro": "自有影视网站和Emby的成人服，买它基本实现看片自由，提供从国外翻回国的套餐，还有学生优惠。",
       "packages": [
         {
           "name": "探囊（出国·接近售罄）",
@@ -5494,7 +5494,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "IEPL 专线机场，冷门地区节点多（76+ 国家和地区、102+ 节点）；无月付，季付起，只提供订阅链接、不支持退款。",
+      "intro": "每天 2:30–8:00，数十个节点启用 0.2 倍闲时流量计费，夜猫子首选。解锁常见流媒体、ChatGPT 等。",
       "packages": [
         {
           "name": "小包",
@@ -5873,7 +5873,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "全专线机场，广东 IEPL 入口，自有 Windows/macOS/Android 客户端；无月付，季付起，注册送 24 小时 5GB 试用。",
+      "intro": "最先一批应用SD-WAN技术的机场，已稳定运行多年，目前还没有衰落的迹象。",
       "packages": [
         {
           "name": "边缘访问",
@@ -6252,7 +6252,7 @@
       "foundedDate": null,
       "predecessor": null,
       "entitySince": null,
-      "intro": "橘子机场，周期套餐都送 Emby 影视，自有 Breeze 客户端，也支持 Clash、Shadowrocket 等第三方客户端；全球 47 个国家和地区节点。",
+      "intro": "开业超5年，自研协议和客户端：Kiri。提供定向流向转通用流量服务，Emby影库，解锁流媒体、AI。",
       "packages": [
         {
           "name": "基础版",
@@ -6615,7 +6615,7 @@
       "foundedDate": "2022-10-03",
       "predecessor": null,
       "entitySince": null,
-      "intro": "FTQ（原乐米奥、红杏、佛跳墙），专线机场，套餐主打8Gbps不限速专线与晚高峰速率保障、主流流媒体解锁。",
+      "intro": "曾用名：红杏。有1GB流量试用，超10年机场运营经验，还是有点东西的。",
       "packages": [
         {
           "name": "Mini",
@@ -6866,7 +6866,7 @@
       "foundedDate": "2022-04-28",
       "predecessor": null,
       "entitySince": null,
-      "intro": "2022年4月已被收录的Cherry VPN，后台与客户端称Cherry Link，中继+IEPL专线、节点多，附Emby影视库。2026年4月推出自家客户端一键连接。",
+      "intro": "50万资源Emby媒体库，流媒体、AI解锁（一般不包括Claude稳定使用），全球70+节点。",
       "packages": [
         {
           "name": "Lite",
@@ -7032,7 +7032,7 @@
       "foundedDate": "2020-03-02",
       "predecessor": null,
       "entitySince": null,
-      "intro": "Trojan(gRPC) 协议老牌机场，VIP3 起含 IPLC 专线、VIP4 另含 IEPL，约 98 个节点；30 天档流量一次性发放，90 天以上按月重置，不支持退款。",
+      "intro": "高端机场 CMYNetwork 分站，有翻回国的套餐，超量后维持无限低速流量，本站长曾经的主力机场。",
       "packages": [
         {
           "name": "VIP2 小绵羊",
@@ -7263,7 +7263,7 @@
       "foundedDate": "2022-08-31",
       "predecessor": null,
       "entitySince": null,
-      "intro": "科技熊工作室的 IEPL 专线机场，专线加海外中转备线双链路，钻石档起含 AI/流媒体解锁专线；新用户有 ¥1 一天试用，套餐流量每 30 天重置。",
+      "intro": "AI解锁专线，有1元1G1天试用套餐，支持独立家宽IP，¥121/月起，跨境业务比较省心。",
       "packages": [
         {
           "name": "试用会员",
