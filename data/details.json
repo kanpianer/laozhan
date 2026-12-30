@@ -7641,167 +7641,446 @@
         "url": "https://github.com/limbopro/Paolujichang"
       }
     ],
-    "intro": "IEPL专线机场，100+节点覆盖30+国家，官网公开月付¥10起；另有一次性流量包。",
+    "intro": "IEPL/IPLC 专线机场，170+ 节点含 29 地家宽，另有新疆优化套餐；AnyTLS 协议，支持官方与第三方客户端。",
     "packages": [
       {
-        "name": "Lite",
+        "name": "Premium 50G",
         "cycles": [
           {
-            "label": "月付",
-            "months": 1,
-            "price": 10,
+            "label": null,
+            "months": 12,
+            "price": 155,
             "currency": "CNY",
-            "priceCNY": 10,
+            "priceCNY": 155,
             "trafficGB": 50,
             "trafficScope": "monthly",
-            "trafficPeriod": "每月"
+            "trafficPeriod": "每月按账单日重置"
           }
         ],
         "details": [
-          "100+节点、30+国家，IEPL/付费对等互联",
-          "流媒体/AI解锁，4K",
-          "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
+          "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
+          "AnyTLS 协议，官方客户端与第三方客户端",
+          "流量每月按账单日重置"
         ],
-        "sourceUrl": "https://mesl.cloud/#plans",
+        "sourceUrl": "https://jichangpick.biz/reviews/mesl",
         "verifiedAt": "2026-12-29",
-        "deviceLimit": "3 台设备"
+        "deviceLimit": "5 台设备"
       },
       {
-        "name": "Standard",
+        "name": "Premium 100G",
         "cycles": [
           {
-            "label": "月付",
-            "months": 1,
-            "price": 18,
+            "label": null,
+            "months": 3,
+            "price": 72,
             "currency": "CNY",
-            "priceCNY": 18,
+            "priceCNY": 72,
             "trafficGB": 100,
             "trafficScope": "monthly",
-            "trafficPeriod": "每月"
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 6,
+            "price": 142,
+            "currency": "CNY",
+            "priceCNY": 142,
+            "trafficGB": 100,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 12,
+            "price": 256,
+            "currency": "CNY",
+            "priceCNY": 256,
+            "trafficGB": 100,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
           }
         ],
         "details": [
-          "100+节点、30+国家，IEPL/付费对等互联",
-          "流媒体/AI解锁，4K",
-          "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
+          "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
+          "AnyTLS 协议，官方客户端与第三方客户端",
+          "流量每月按账单日重置"
         ],
-        "sourceUrl": "https://mesl.cloud/#plans",
+        "sourceUrl": "https://jichangpick.biz/reviews/mesl",
         "verifiedAt": "2026-12-29",
-        "deviceLimit": "3 台设备"
+        "deviceLimit": "5 台设备"
       },
       {
-        "name": "Pro",
+        "name": "Premium 200G",
         "cycles": [
           {
-            "label": "月付",
+            "label": null,
             "months": 1,
-            "price": 28,
+            "price": 50,
             "currency": "CNY",
-            "priceCNY": 28,
+            "priceCNY": 50,
             "trafficGB": 200,
             "trafficScope": "monthly",
-            "trafficPeriod": "每月"
-          }
-        ],
-        "details": [
-          "100+节点、30+国家，IEPL/付费对等互联",
-          "流媒体/AI解锁，4K",
-          "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
-        ],
-        "sourceUrl": "https://mesl.cloud/#plans",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "5 台设备"
-      },
-      {
-        "name": "Max",
-        "cycles": [
+            "trafficPeriod": "每月按账单日重置"
+          },
           {
-            "label": "月付",
-            "months": 1,
-            "price": 48,
+            "label": null,
+            "months": 3,
+            "price": 140,
             "currency": "CNY",
-            "priceCNY": 48,
-            "trafficGB": 400,
+            "priceCNY": 140,
+            "trafficGB": 200,
             "trafficScope": "monthly",
-            "trafficPeriod": "每月"
-          }
-        ],
-        "details": [
-          "100+节点、30+国家，IEPL/付费对等互联",
-          "流媒体/AI解锁，4K",
-          "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
-        ],
-        "sourceUrl": "https://mesl.cloud/#plans",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "5 台设备"
-      },
-      {
-        "name": "Ultra",
-        "cycles": [
+            "trafficPeriod": "每月按账单日重置"
+          },
           {
-            "label": "月付",
-            "months": 1,
-            "price": 88,
+            "label": null,
+            "months": 6,
+            "price": 256,
             "currency": "CNY",
-            "priceCNY": 88,
-            "trafficGB": 1000,
+            "priceCNY": 256,
+            "trafficGB": 200,
             "trafficScope": "monthly",
-            "trafficPeriod": "每月"
-          }
-        ],
-        "details": [
-          "100+节点、30+国家，IEPL/付费对等互联",
-          "流媒体/AI解锁，4K",
-          "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
-        ],
-        "sourceUrl": "https://mesl.cloud/#plans",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "10 台设备"
-      },
-      {
-        "name": "Infinity",
-        "cycles": [
+            "trafficPeriod": "每月按账单日重置"
+          },
           {
-            "label": "月付",
-            "months": 1,
-            "price": 168,
-            "currency": "CNY",
-            "priceCNY": 168,
-            "trafficGB": 2500,
-            "trafficScope": "monthly",
-            "trafficPeriod": "每月"
-          }
-        ],
-        "details": [
-          "100+节点、30+国家，IEPL/付费对等互联",
-          "流媒体/AI解锁，4K",
-          "2026-12-29 官网公开定价页直读（登录商店未能进入，见备注）"
-        ],
-        "sourceUrl": "https://mesl.cloud/#plans",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "10 台设备"
-      },
-      {
-        "name": "One-time pack 一次性流量包",
-        "cycles": [
-          {
-            "label": "365天",
+            "label": null,
             "months": 12,
-            "price": 40,
+            "price": 499,
             "currency": "CNY",
-            "priceCNY": 40,
-            "trafficGB": 100,
-            "trafficScope": "total",
-            "trafficPeriod": "365天共"
+            "priceCNY": 499,
+            "trafficGB": 200,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
           }
         ],
         "details": [
-          "100GB，365天有效，不按月重置",
-          "2026-12-29 官网公开定价页直读"
+          "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
+          "AnyTLS 协议，官方客户端与第三方客户端",
+          "流量每月按账单日重置"
         ],
-        "sourceUrl": "https://mesl.cloud/#plans",
+        "sourceUrl": "https://jichangpick.biz/reviews/mesl",
         "verifiedAt": "2026-12-29",
-        "deviceLimit": "未公开"
+        "deviceLimit": "5 台设备"
+      },
+      {
+        "name": "Premium 300G",
+        "cycles": [
+          {
+            "label": null,
+            "months": 1,
+            "price": 70,
+            "currency": "CNY",
+            "priceCNY": 70,
+            "trafficGB": 300,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 3,
+            "price": 205,
+            "currency": "CNY",
+            "priceCNY": 205,
+            "trafficGB": 300,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 6,
+            "price": 380,
+            "currency": "CNY",
+            "priceCNY": 380,
+            "trafficGB": 300,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 12,
+            "price": 760,
+            "currency": "CNY",
+            "priceCNY": 760,
+            "trafficGB": 300,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          }
+        ],
+        "details": [
+          "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
+          "AnyTLS 协议，官方客户端与第三方客户端",
+          "流量每月按账单日重置"
+        ],
+        "sourceUrl": "https://jichangpick.biz/reviews/mesl",
+        "verifiedAt": "2026-12-29",
+        "deviceLimit": "5 台设备"
+      },
+      {
+        "name": "Premium 500G",
+        "cycles": [
+          {
+            "label": null,
+            "months": 1,
+            "price": 110,
+            "currency": "CNY",
+            "priceCNY": 110,
+            "trafficGB": 500,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 3,
+            "price": 320,
+            "currency": "CNY",
+            "priceCNY": 320,
+            "trafficGB": 500,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 6,
+            "price": 630,
+            "currency": "CNY",
+            "priceCNY": 630,
+            "trafficGB": 500,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 12,
+            "price": 1200,
+            "currency": "CNY",
+            "priceCNY": 1200,
+            "trafficGB": 500,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          }
+        ],
+        "details": [
+          "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
+          "AnyTLS 协议，官方客户端与第三方客户端",
+          "流量每月按账单日重置"
+        ],
+        "sourceUrl": "https://jichangpick.biz/reviews/mesl",
+        "verifiedAt": "2026-12-29",
+        "deviceLimit": "5 台设备"
+      },
+      {
+        "name": "Premium 1024G",
+        "cycles": [
+          {
+            "label": null,
+            "months": 1,
+            "price": 210,
+            "currency": "CNY",
+            "priceCNY": 210,
+            "trafficGB": 1024,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 3,
+            "price": 610,
+            "currency": "CNY",
+            "priceCNY": 610,
+            "trafficGB": 1024,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 6,
+            "price": 1200,
+            "currency": "CNY",
+            "priceCNY": 1200,
+            "trafficGB": 1024,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 12,
+            "price": 2299,
+            "currency": "CNY",
+            "priceCNY": 2299,
+            "trafficGB": 1024,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          }
+        ],
+        "details": [
+          "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
+          "AnyTLS 协议，官方客户端与第三方客户端",
+          "流量每月按账单日重置"
+        ],
+        "sourceUrl": "https://jichangpick.biz/reviews/mesl",
+        "verifiedAt": "2026-12-29",
+        "deviceLimit": "5 台设备"
+      },
+      {
+        "name": "Premium Team",
+        "cycles": [
+          {
+            "label": null,
+            "months": 1,
+            "price": 599,
+            "currency": "CNY",
+            "priceCNY": 599,
+            "trafficGB": 3072,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 3,
+            "price": 1699,
+            "currency": "CNY",
+            "priceCNY": 1699,
+            "trafficGB": 3072,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 6,
+            "price": 3299,
+            "currency": "CNY",
+            "priceCNY": 3299,
+            "trafficGB": 3072,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 12,
+            "price": 6300,
+            "currency": "CNY",
+            "priceCNY": 6300,
+            "trafficGB": 3072,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          }
+        ],
+        "details": [
+          "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
+          "AnyTLS 协议，官方客户端与第三方客户端",
+          "流量每月按账单日重置"
+        ],
+        "sourceUrl": "https://jichangpick.biz/reviews/mesl",
+        "verifiedAt": "2026-12-29",
+        "deviceLimit": "20 台设备"
+      },
+      {
+        "name": "新疆优化 100G",
+        "cycles": [
+          {
+            "label": null,
+            "months": 1,
+            "price": 35,
+            "currency": "CNY",
+            "priceCNY": 35,
+            "trafficGB": 100,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 3,
+            "price": 95,
+            "currency": "CNY",
+            "priceCNY": 95,
+            "trafficGB": 100,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 6,
+            "price": 185,
+            "currency": "CNY",
+            "priceCNY": 185,
+            "trafficGB": 100,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 12,
+            "price": 365,
+            "currency": "CNY",
+            "priceCNY": 365,
+            "trafficGB": 100,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          }
+        ],
+        "details": [
+          "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
+          "AnyTLS 协议，官方客户端与第三方客户端",
+          "流量每月按账单日重置",
+          "新疆及受限地区优化"
+        ],
+        "sourceUrl": "https://jichangpick.biz/reviews/mesl",
+        "verifiedAt": "2026-12-29",
+        "deviceLimit": "5 台设备"
+      },
+      {
+        "name": "新疆优化 200G",
+        "cycles": [
+          {
+            "label": null,
+            "months": 1,
+            "price": 60,
+            "currency": "CNY",
+            "priceCNY": 60,
+            "trafficGB": 200,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 3,
+            "price": 165,
+            "currency": "CNY",
+            "priceCNY": 165,
+            "trafficGB": 200,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 6,
+            "price": 315,
+            "currency": "CNY",
+            "priceCNY": 315,
+            "trafficGB": 200,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          },
+          {
+            "label": null,
+            "months": 12,
+            "price": 600,
+            "currency": "CNY",
+            "priceCNY": 600,
+            "trafficGB": 200,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月按账单日重置"
+          }
+        ],
+        "details": [
+          "BGP + IPLC/IEPL 专线，170+ 节点含多地家宽",
+          "AnyTLS 协议，官方客户端与第三方客户端",
+          "流量每月按账单日重置",
+          "新疆及受限地区优化"
+        ],
+        "sourceUrl": "https://jichangpick.biz/reviews/mesl",
+        "verifiedAt": "2026-12-29",
+        "deviceLimit": "5 台设备"
       }
     ],
     "announcement": {
@@ -7811,17 +8090,14 @@
       "url": "https://vpsvane.com/en/reviews/mesl-airport-review/"
     },
     "contacts": {
-      "telegramChannel": "https://t.me/meslcloud",
-      "telegramChannelLabel": "@meslcloud",
+      "telegramChannel": null,
       "telegramGroup": null,
-      "email": "support@mesl.cloud",
+      "email": "support@meslcloud.com",
       "backupUrls": [
-        "https://getmesl.com",
-        "https://console.meslcloud.net",
-        "https://help.mesl.cloud"
+        "https://getmesl.com"
       ],
       "support": null,
-      "note": "2026-12-29 官网明示：邮箱 support@mesl.cloud、Telegram @meslcloud、帮助中心 help.mesl.cloud、控制台 console.meslcloud.net。客服为官网工单/邮件。"
+      "note": "2023-09 已宣布退出 Telegram 并关闭频道群组；发布页 getmesl.com，面板 mesl.cloud。任务所给 makemesl.com 为 2026-01 注册的新域名。 客服为官网工单/邮件。"
     },
     "verifiedAt": "2026-12-29",
     "sources": [
@@ -7830,7 +8106,7 @@
       "https://1taoqi.com/mesl-guide/",
       "https://tos.mesl.cloud/terms"
     ],
-    "notes": "2026-12-29 官网公开定价页直读新套餐线（Lite¥10起），旧Premium/新疆优化档官网公开页已不见；登录跳转 panel.meslcloud.com 无对应保存登录，未能核登录商店价。 套餐价为第三方 2026-06/11 后台核价转述（登录墙内），2026-12-28 仍有第三方核价一致；企业定制 ¥1000/月起、流量按需，未列入。开业月份未核实到，按 2022 年计。 开业月份未核实：仅凭 2022 年无法严格证明至 2026-12-29 已超过 4 年（站点校验器亦拒绝），故 yearsVerified=false，套餐资料保留待半年后复核启用。",
+    "notes": "套餐价为第三方 2026-06/11 后台核价转述（登录墙内），2026-12-28 仍有第三方核价一致；企业定制 ¥1000/月起、流量按需，未列入。开业月份未核实到，按 2022 年计。 开业月份未核实：仅凭 2022 年无法严格证明至 2026-12-29 已超过 4 年（站点校验器亦拒绝），故 yearsVerified=false，套餐资料保留待半年后复核启用。",
     "foundedDate": "2022-07-31",
     "yearsNote": "crt.sh 证书记录 mesl.cloud 2022-07-31 已有证书、panel/pay 子域 2022-08 上线，DNS 首见 2022-08-01；保守按 2022-07-31 计。"
   },

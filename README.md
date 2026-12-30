@@ -19,7 +19,7 @@
 | 11 | rancho（牧场物语） | 2021 | ¥68 起 | [mccloud.gay](https://mccloud.gay) |
 | 12 | 魔戒 MoJie | 2020-11-13 | ¥1 起 | [mojie.me](https://mojie.me) |
 | 13 | 狗狗加速 Doggygo | 2021-05-23 | ¥16.9 起 | [狗狗加速.com](https://狗狗加速.com) |
-| 14 | MESL | 2022-07-31 | ¥10 起 | [mesl.cloud](https://mesl.cloud) |
+| 14 | MESL | 2022-07-31 | ¥35 起 | [mesl.cloud](https://mesl.cloud) |
 | 15 | EdNovas云 | 2020 | ¥18 起 | [www.ednovas.org](https://www.ednovas.org) |
 | 16 | 白月光 | 2021 | ¥110 起 | [www.bygcloud.com](https://www.bygcloud.com) |
 | 17 | Bitz Net | 2021 | ¥69.99 起 | [www.webitz.net](https://www.webitz.net) |
