@@ -559,7 +559,7 @@ function renderDetail() {
   const rows = [];
   const addLink = (k, label, url) => { if (safeUrl(url)) rows.push(`<li><span class="k">${k}</span><a href="${esc(url)}" target="_blank" rel="noopener">${esc(label || url)}</a></li>`); };
   addLink("Telegram 频道", c.telegramChannelLabel, c.telegramChannel);
-  addLink("Telegram 讨论群", c.telegramGroupLabel, c.telegramGroup);
+  addLink("Telegram 讨论", c.telegramGroupLabel, c.telegramGroup);
   if (c.email) rows.push(`<li><span class="k">邮箱</span><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></li>`);
   (c.backupUrls || []).forEach((u, i) => addLink(i === 0 ? "备用网址" : "", u, u));
   addLink("客服 / 工单", c.supportLabel, c.support);
