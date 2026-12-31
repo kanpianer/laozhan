@@ -21,9 +21,9 @@
 | 13 | 狗狗加速 Doggygo | 2021-05-23 | ¥16.9 起 | [狗狗加速.com](https://狗狗加速.com) |
 | 14 | MESL | 2022-07-31 | ¥35 起 | [mesl.cloud](https://mesl.cloud) |
 | 15 | EdNovas云 | 2020 | ¥18 起 | [www.ednovas.org](https://www.ednovas.org) |
-| 16 | 白月光 | 2021 | ¥110 起 | [www.bygcloud.com](https://www.bygcloud.com) |
+| 16 | 薯条 CNIX | 2018 | ¥30 起 | [nozomi.wtf](https://nozomi.wtf) |
 | 17 | Bitz Net | 2021 | ¥69.99 起 | [www.webitz.net](https://www.webitz.net) |
-| 18 | 薯条 CNIX | 2018 | ¥30 起 | [nozomi.wtf](https://nozomi.wtf) |
+| 18 | 白月光 | 2021 | ¥99 起 | [www.bygcloud.com](https://www.bygcloud.com) |
 | 19 | CitrusLab | 2021 | ¥12.9 起 | [cotota.app](https://cotota.app) |
 | 20 | FTQ | 2022-10-03 | ¥29.99 起 | [wwa.ftquser.com](https://wwa.ftquser.com/) |
 | 21 | Cherry Link | 2022-04-28 | ¥15 起 | [chyvpn.com](https://chyvpn.com) |
