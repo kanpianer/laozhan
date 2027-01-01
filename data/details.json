@@ -1721,7 +1721,12 @@
         "deviceLimit": "32 台设备"
       }
     ],
-    "announcement": null,
+    "announcement": {
+      "title": "🎄 2026 圣诞 · 年终回馈",
+      "date": "2026-12-03",
+      "summary": "官网后台公告：2026 圣诞年终回馈活动（2027-01-01 后台核实）。",
+      "url": "https://portal.ftq679.com"
+    },
     "contacts": {
       "backupUrls": [
         "https://portal.ftq679.com"
@@ -6155,10 +6160,10 @@
       }
     ],
     "announcement": {
-      "title": "客户端版本升级提醒（0.8.9/0.8.93尽快升级）",
-      "date": "2026-10-29",
-      "summary": "官方公告提醒旧版客户端尽快升级，记录时最新版0.8.96；公告原文在登录后后台，此为第三方转述日期。",
-      "url": "https://jichangtuijian1.com/iplc/cherryvpn"
+      "title": "中继线路故障已修复",
+      "date": "2026-11-10",
+      "summary": "官方 Telegram：中继线路故障已修复。",
+      "url": "https://t.me/cherrylink_channel"
     },
     "contacts": {
       "telegramChannel": "https://t.me/cherrylink_channel",
@@ -10312,12 +10317,10 @@
   },
   "amytelecom": {
     "announcement": {
-      "content": "官方 Telegram 频道 2026-12-22 公告：目前有传输问题，部分用户去香港、新加坡、台湾会有影响，正在处理中；后续更新为当前问题已缓解。",
-      "date": "2026-12-22",
-      "sourceUrl": "https://t.me/s/amytelecom_official",
-      "summary": "官方 Telegram 频道 2026-12-22 公告：目前有传输问题，部分用户去香港、新加坡、台湾会有影响，正在处理中；后续更新为当前问题已缓解。",
-      "title": "传输问题影响香港、新加坡、台湾（已缓解）",
-      "url": "https://t.me/s/amytelecom_official"
+      "title": "供应商问题致南部节点卡顿/断联已修复",
+      "date": "2027-01-01",
+      "summary": "官方 Telegram：供应商问题导致南部节点卡顿/断联，现已修复。",
+      "url": "https://t.me/amytelecom_Official"
     },
     "contacts": {
       "backupUrls": [
@@ -11038,10 +11041,10 @@
       }
     ],
     "announcement": {
-      "title": "【安全提醒】订阅安全及 Windows 异常流量",
-      "date": "2026-12-30",
-      "summary": "官方 Telegram：不要分享订阅或使用第三方订阅转换站，泄露请重置；部分 Windows 用户异常流量可能与仿冒客户端/未授权插件/系统感染有关，请用官方客户端并杀毒。",
-      "url": "https://t.me/The_Lord_Rings/1069"
+      "title": "警惕钓鱼网站",
+      "date": "2027-01-01",
+      "summary": "官方 Telegram：警惕钓鱼网站，请认准官方渠道。",
+      "url": "https://t.me/The_Lord_Rings"
     },
     "contacts": {
       "telegramChannel": "https://t.me/The_Lord_Rings",
