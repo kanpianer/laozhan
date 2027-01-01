@@ -244,9 +244,9 @@
           {
             "label": "季付",
             "months": 3,
-            "price": 110,
+            "price": 99,
             "currency": "CNY",
-            "priceCNY": 110,
+            "priceCNY": 99,
             "trafficGB": 100,
             "trafficScope": "monthly",
             "trafficPeriod": "每月"
@@ -285,14 +285,15 @@
         "details": [
           "同时在线 5 台设备",
           "流量每月重置",
-          "IEPL 专线，76+国家/103+节点，Shadowsocks协议",
+          "IEPL 专线，74+国家/地区、101+节点，Shadowsocks协议",
+          "解锁 Netflix/Hulu/HBO/Disney+/TikTok/ChatGPT 等",
           "优惠码：半年付95折 BYG05OFFHA、年付9折 BYG10OFFAN、两年付85折 BYG15OFFTY（须结账手动输入，本页为输码前价）",
-          "不支持退款；新疆地区不建议购买",
-          "2026-12-29 登录官网商店直读"
+          "不支持退款；新疆地区不建议购买；不保证非三大运营商宽带可用",
+          "2026-12-31 登录官网商店直读"
         ],
         "sourceUrl": "https://www.bygcloud.com/store",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "5 台设备"
+        "verifiedAt": "2026-12-31",
+        "deviceLimit": "同时在线 5 台"
       },
       {
         "name": "中包",
@@ -300,9 +301,9 @@
           {
             "label": "季付",
             "months": 3,
-            "price": 210,
+            "price": 189,
             "currency": "CNY",
-            "priceCNY": 210,
+            "priceCNY": 189,
             "trafficGB": 250,
             "trafficScope": "monthly",
             "trafficPeriod": "每月"
@@ -341,14 +342,15 @@
         "details": [
           "同时在线 5 台设备",
           "流量每月重置",
-          "IEPL 专线，76+国家/103+节点，Shadowsocks协议",
+          "IEPL 专线，74+国家/地区、101+节点，Shadowsocks协议",
+          "解锁 Netflix/Hulu/HBO/Disney+/TikTok/ChatGPT 等",
           "优惠码：半年付95折 BYG05OFFHA、年付9折 BYG10OFFAN、两年付85折 BYG15OFFTY（须结账手动输入，本页为输码前价）",
-          "不支持退款；新疆地区不建议购买",
-          "2026-12-29 登录官网商店直读"
+          "不支持退款；新疆地区不建议购买；不保证非三大运营商宽带可用",
+          "2026-12-31 登录官网商店直读"
         ],
         "sourceUrl": "https://www.bygcloud.com/store",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "5 台设备"
+        "verifiedAt": "2026-12-31",
+        "deviceLimit": "同时在线 5 台"
       },
       {
         "name": "大包",
@@ -356,9 +358,9 @@
           {
             "label": "季付",
             "months": 3,
-            "price": 261,
+            "price": 235,
             "currency": "CNY",
-            "priceCNY": 261,
+            "priceCNY": 235,
             "trafficGB": 400,
             "trafficScope": "monthly",
             "trafficPeriod": "每月"
@@ -397,14 +399,15 @@
         "details": [
           "同时在线 5 台设备",
           "流量每月重置",
-          "IEPL 专线，76+国家/103+节点，Shadowsocks协议",
+          "IEPL 专线，74+国家/地区、101+节点，Shadowsocks协议",
+          "解锁 Netflix/Hulu/HBO/Disney+/TikTok/ChatGPT 等",
           "优惠码：半年付95折 BYG05OFFHA、年付9折 BYG10OFFAN、两年付85折 BYG15OFFTY（须结账手动输入，本页为输码前价）",
-          "不支持退款；新疆地区不建议购买",
-          "2026-12-29 登录官网商店直读"
+          "不支持退款；新疆地区不建议购买；不保证非三大运营商宽带可用",
+          "2026-12-31 登录官网商店直读"
         ],
         "sourceUrl": "https://www.bygcloud.com/store",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "5 台设备"
+        "verifiedAt": "2026-12-31",
+        "deviceLimit": "同时在线 5 台"
       },
       {
         "name": "超大包",
@@ -412,9 +415,9 @@
           {
             "label": "季付",
             "months": 3,
-            "price": 361,
+            "price": 325,
             "currency": "CNY",
-            "priceCNY": 361,
+            "priceCNY": 325,
             "trafficGB": 750,
             "trafficScope": "monthly",
             "trafficPeriod": "每月"
@@ -453,14 +456,15 @@
         "details": [
           "同时在线 5 台设备",
           "流量每月重置",
-          "IEPL 专线，76+国家/103+节点，Shadowsocks协议",
+          "IEPL 专线，74+国家/地区、101+节点，Shadowsocks协议",
+          "解锁 Netflix/Hulu/HBO/Disney+/TikTok/ChatGPT 等",
           "优惠码：半年付95折 BYG05OFFHA、年付9折 BYG10OFFAN、两年付85折 BYG15OFFTY（须结账手动输入，本页为输码前价）",
-          "不支持退款；新疆地区不建议购买",
-          "2026-12-29 登录官网商店直读"
+          "不支持退款；新疆地区不建议购买；不保证非三大运营商宽带可用",
+          "2026-12-31 登录官网商店直读"
         ],
         "sourceUrl": "https://www.bygcloud.com/store",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "5 台设备"
+        "verifiedAt": "2026-12-31",
+        "deviceLimit": "同时在线 5 台"
       },
       {
         "name": "不差钱",
@@ -468,9 +472,9 @@
           {
             "label": "季付",
             "months": 3,
-            "price": 388,
+            "price": 349,
             "currency": "CNY",
-            "priceCNY": 388,
+            "priceCNY": 349,
             "trafficGB": 900,
             "trafficScope": "monthly",
             "trafficPeriod": "每月"
@@ -509,14 +513,15 @@
         "details": [
           "同时在线 5 台设备",
           "流量每月重置",
-          "IEPL 专线，76+国家/103+节点，Shadowsocks协议",
+          "IEPL 专线，74+国家/地区、101+节点，Shadowsocks协议",
+          "解锁 Netflix/Hulu/HBO/Disney+/TikTok/ChatGPT 等",
           "优惠码：半年付95折 BYG05OFFHA、年付9折 BYG10OFFAN、两年付85折 BYG15OFFTY（须结账手动输入，本页为输码前价）",
-          "不支持退款；新疆地区不建议购买",
-          "2026-12-29 登录官网商店直读"
+          "不支持退款；新疆地区不建议购买；不保证非三大运营商宽带可用",
+          "2026-12-31 登录官网商店直读"
         ],
         "sourceUrl": "https://www.bygcloud.com/store",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "5 台设备"
+        "verifiedAt": "2026-12-31",
+        "deviceLimit": "同时在线 5 台"
       },
       {
         "name": "旗舰包",
@@ -530,20 +535,33 @@
             "trafficGB": 2500,
             "trafficScope": "monthly",
             "trafficPeriod": "每月"
+          },
+          {
+            "label": "两年付",
+            "months": 24,
+            "price": 7500,
+            "currency": "CNY",
+            "priceCNY": 7500,
+            "trafficGB": 2500,
+            "trafficScope": "monthly",
+            "trafficPeriod": "每月"
           }
         ],
         "details": [
-          "同时在线 10 台设备",
+          "同时在线 5 台设备",
           "流量每月重置",
-          "商店各周期页签均显示¥3750（两年页签¥7500），按年付列示，下单前以结算页为准",
-          "2026-12-29 登录官网商店直读"
+          "IEPL 专线，74+国家/地区、101+节点，Shadowsocks协议",
+          "解锁 Netflix/Hulu/HBO/Disney+/TikTok/ChatGPT 等",
+          "优惠码：半年付95折 BYG05OFFHA、年付9折 BYG10OFFAN、两年付85折 BYG15OFFTY（须结账手动输入，本页为输码前价）",
+          "不支持退款；新疆地区不建议购买；不保证非三大运营商宽带可用",
+          "2026-12-31 登录官网商店直读"
         ],
         "sourceUrl": "https://www.bygcloud.com/store",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "10 台设备"
+        "verifiedAt": "2026-12-31",
+        "deviceLimit": "同时在线 5 台"
       },
       {
-        "name": "流量包 500G",
+        "name": "①流量包（可单独购买）",
         "cycles": [
           {
             "label": "两年流量包",
@@ -557,15 +575,17 @@
           }
         ],
         "details": [
-          "两年内共 500GB，不按月重置",
-          "2026-12-29 登录官网商店直读（商店页签文案另有“半年共”字样，下单前以结算页为准）"
+          "两年共 500GB 流量，续费重购立即重置",
+          "同时在线 5 台设备",
+          "不支持退款；新疆地区不建议购买",
+          "2026-12-31 登录官网商店直读"
         ],
         "sourceUrl": "https://www.bygcloud.com/store",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "未公开"
+        "verifiedAt": "2026-12-31",
+        "deviceLimit": "同时在线 5 台"
       },
       {
-        "name": "流量包 1000G",
+        "name": "②流量包（可单独购买）",
         "cycles": [
           {
             "label": "两年流量包",
@@ -579,12 +599,14 @@
           }
         ],
         "details": [
-          "两年内共 1000GB，不按月重置",
-          "2026-12-29 登录官网商店直读（商店页签文案另有“半年共”字样，下单前以结算页为准）"
+          "两年共 1000GB 流量，续费重购立即重置",
+          "同时在线 5 台设备",
+          "不支持退款；新疆地区不建议购买",
+          "2026-12-31 登录官网商店直读"
         ],
         "sourceUrl": "https://www.bygcloud.com/store",
-        "verifiedAt": "2026-12-29",
-        "deviceLimit": "未公开"
+        "verifiedAt": "2026-12-31",
+        "deviceLimit": "同时在线 5 台"
       }
     ],
     "announcement": {
@@ -604,7 +626,7 @@
       "support": null,
       "note": "讨论群已私有化，通过官网加入；官网右下角有在线客服；公开邮箱未核实到。不带 www 的 bygcloud.com 国内被 DNS 污染，须用 www.bygcloud.com。"
     },
-    "verifiedAt": "2026-12-29",
+    "verifiedAt": "2026-12-31",
     "sources": [
       "https://jichangtuijian1.com/iplc/bygcloud",
       "https://jichangclub.com/baiyueguang-review/"

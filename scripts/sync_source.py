@@ -85,7 +85,7 @@ def recheck_at(detail: dict) -> str | None:
 
 # 站长指定排序：Miaona、rancho、魔戒、狗狗加速、MESL、EdNovas云、白月光、Bitz Net、薯条、CitrusLab、FTQ 居中；
 # 未列出的新站排在最后（保持数据源顺序）。
-SITE_ORDER = ['glados', 'tag', 'oix', 'cmy', 'jms', 'ba', 'easy', 'godetia', 'wgc', 'miao', 'rancho', 'mj', 'gg', 'mesl', 'edn', 'byg', 'bitz', 'st', 'cl', 'ftq', 'cherry', 'mie', 'kjx', 'yzhx', 'maying', 'an', 'nexitally', 'amytelecom', 'flowercloud']
+SITE_ORDER = ['glados', 'tag', 'oix', 'cmy', 'jms', 'ba', 'easy', 'godetia', 'wgc', 'miao', 'rancho', 'mj', 'gg', 'mesl', 'edn', 'st', 'bitz', 'byg', 'cl', 'ftq', 'cherry', 'mie', 'kjx', 'yzhx', 'maying', 'an', 'nexitally', 'amytelecom', 'flowercloud']
 
 
 def build(source: dict, details: dict, today: date) -> tuple[dict, list[dict]]:
